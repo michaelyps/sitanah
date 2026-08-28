@@ -1,0 +1,2001 @@
+nib,jenis_hak,luas_tanah,kecamatan,tahun_terbit,umur_sertifikat,jumlah_peralihan,status_blokir,kelengkapan_dokumen,riwayat_pengaduan,jenis_layanan_terakhir,jumlah_layanan,luas_tidak_wajar,risk_score,risk_label
+1371000000266,HGB,3608.89,Setiabudi,2005,21,0,0,83.1,0,Pengecekan Sertifikat,7,0,1,Rendah
+1371000001794,HM,400.63,Kebayoran Baru,2015,11,4,0,76.5,1,Peralihan Hak,7,0,6,Sedang
+1371000002398,HP,1729.06,Cilandak,1969,57,2,0,82.5,0,Balik Nama,4,0,3,Rendah
+1371000003584,HGB,1280.79,Tebet,1975,51,4,1,62.6,0,Pengecekan Sertifikat,0,0,9,Tinggi
+1371000004916,HM,229.83,Setiabudi,1962,64,5,0,46.6,0,Balik Nama,2,0,6,Sedang
+1371000005268,HPL,1521.07,Jagakarsa,1990,36,3,0,74.1,0,Pengecekan Sertifikat,2,0,4,Sedang
+1371000006484,HGB,2526.97,Kebayoran Lama,1991,35,2,0,79.1,0,Pengecekan Sertifikat,0,0,2,Rendah
+1371000007257,HGB,847.09,Cilandak,1961,65,2,0,94.3,0,Balik Nama,0,0,2,Rendah
+1371000008492,HM,2359.36,Tebet,2001,25,4,0,96.9,0,Pengecekan Sertifikat,4,0,2,Rendah
+1371000009370,HM,2578.86,Pancoran,1960,66,3,0,71.1,0,PTSL,0,0,5,Sedang
+1371000010923,HM,2292.2,Cilandak,2009,17,2,1,95.8,0,Penggabungan,0,0,5,Sedang
+1371000011372,HP,2124.56,Pancoran,2004,22,0,0,77.9,0,Hak Tanggungan,7,0,1,Rendah
+1371000012652,HGB,4655.86,Kebayoran Lama,2011,15,2,0,91.5,0,PTSL,4,0,1,Rendah
+1371000013222,HGU,46902.36,Kebayoran Baru,1967,59,4,0,92.8,0,PTSL,6,1,6,Sedang
+1371000014509,HM,405.42,Jagakarsa,2014,12,1,0,91.9,0,Penggabungan,1,0,1,Rendah
+1371000015850,HM,223.07,Tebet,1994,32,6,0,63.4,0,Penggabungan,2,0,5,Sedang
+1371000016704,HGB,1327.98,Kebayoran Lama,2014,12,1,1,75.1,0,Balik Nama,4,0,6,Sedang
+1371000017354,HM,2478.71,Tebet,2003,23,1,0,71.7,0,Peralihan Hak,5,0,3,Rendah
+1371000018973,HGU,63366.68,Pasar Minggu,2001,25,3,0,74.7,0,Penggabungan,2,1,7,Sedang
+1371000019821,HGB,3634.22,Kebayoran Baru,1962,64,3,0,72.9,0,Penggabungan,7,0,5,Sedang
+1371000020461,HGB,1186.32,Pesanggrahan,2003,23,2,0,88.1,0,Hak Tanggungan,5,0,2,Rendah
+1371000021975,HM,2685.19,Setiabudi,1988,38,5,0,42.7,1,Peralihan Hak,1,0,8,Tinggi
+1371000022268,HPL,442.13,Kebayoran Baru,2013,13,0,0,88.5,0,Balik Nama,0,0,1,Rendah
+1371000023398,HP,2641.23,Pancoran,2003,23,3,0,75.2,0,Peralihan Hak,0,0,3,Rendah
+1371000024936,HGB,4002.69,Cilandak,1964,62,2,0,63.0,0,Hak Tanggungan,6,0,4,Sedang
+1371000025972,HM,2619.7,Mampang Prapatan,2016,10,0,0,74.8,0,PTSL,6,0,2,Rendah
+1371000026839,HM,497.47,Pasar Minggu,1963,63,2,0,64.8,0,Hak Tanggungan,3,0,4,Sedang
+1371000027271,HM,394.54,Pesanggrahan,1978,48,0,0,69.2,0,Pemecahan,5,0,3,Rendah
+1371000028296,HM,2775.24,Jagakarsa,1973,53,4,0,68.4,0,Penggabungan,7,0,5,Sedang
+1371000029682,HGB,4535.41,Cilandak,2021,5,5,0,80.1,0,Pemecahan,1,0,3,Rendah
+1371000030150,HGB,2603.3,Kebayoran Baru,1969,57,5,0,53.2,0,Peralihan Hak,7,0,5,Sedang
+1371000031991,HPL,1395.16,Jagakarsa,2013,13,0,0,87.6,0,Hak Tanggungan,3,0,1,Rendah
+1371000032946,HM,417.11,Kebayoran Baru,1973,53,7,0,63.9,0,Pengecekan Sertifikat,3,0,6,Sedang
+1371000033826,HM,110.87,Pancoran,2000,26,3,0,79.1,0,Balik Nama,1,0,3,Rendah
+1371000034970,HM,2982.57,Pasar Minggu,1965,61,5,0,71.7,0,Hak Tanggungan,5,0,5,Sedang
+1371000035306,HM,2636.14,Pancoran,1984,42,5,0,70.3,0,Pemecahan,4,0,5,Sedang
+1371000036892,HM,2741.4,Jagakarsa,1999,27,2,0,96.5,0,Penggabungan,0,0,1,Rendah
+1371000037331,HM,889.46,Pesanggrahan,2004,22,1,0,72.2,0,Roya,5,0,3,Rendah
+1371000038208,HM,699.3,Kebayoran Baru,2014,12,3,0,93.8,0,Peralihan Hak,1,0,2,Rendah
+1371000039335,HGB,4125.62,Mampang Prapatan,2011,15,4,0,64.3,0,Peralihan Hak,2,0,4,Sedang
+1371000040796,HM,1387.29,Mampang Prapatan,1992,34,5,0,61.4,1,Penggabungan,4,0,7,Sedang
+1371000041947,HGU,79817.78,Pasar Minggu,1979,47,2,1,83.3,0,Balik Nama,6,1,10,Tinggi
+1371000042650,HGB,762.88,Kebayoran Baru,1976,50,6,0,76.6,1,Peralihan Hak,1,0,8,Tinggi
+1371000043320,HM,2990.17,Jagakarsa,2022,4,1,0,94.5,0,Balik Nama,3,0,1,Rendah
+1371000044640,HGU,98195.46,Jagakarsa,1998,28,4,0,79.1,0,Pemecahan,2,1,6,Sedang
+1371000045558,HGU,9022.88,Setiabudi,2017,9,1,0,71.1,0,Penggabungan,5,1,6,Sedang
+1371000046565,HM,1208.62,Pasar Minggu,1987,39,2,0,90.4,0,Balik Nama,6,0,1,Rendah
+1371000047414,HM,333.43,Kebayoran Lama,1990,36,7,0,82.8,0,Penggabungan,5,0,4,Sedang
+1371000048224,HGB,1896.95,Kebayoran Lama,2012,14,3,0,77.2,0,Roya,6,0,3,Rendah
+1371000049424,HM,1531.29,Jagakarsa,2005,21,1,0,61.9,0,PTSL,3,0,3,Rendah
+1371000050900,HM,1323.95,Pancoran,1972,54,1,0,57.8,0,PTSL,4,0,4,Sedang
+1371000051466,HM,1657.85,Kebayoran Lama,1993,33,2,0,84.5,0,Pemecahan,2,0,2,Rendah
+1371000052118,HGB,2781.11,Pancoran,1973,53,2,0,78.4,0,Balik Nama,7,0,3,Rendah
+1371000053410,HGB,2298.13,Pesanggrahan,2007,19,5,0,93.0,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371000054514,HGB,4158.15,Tebet,1961,65,3,0,67.4,0,Roya,7,0,5,Sedang
+1371000055639,HGB,4263.32,Pancoran,2012,14,0,0,62.3,0,Pengecekan Sertifikat,5,0,2,Rendah
+1371000056676,HM,445.8,Pesanggrahan,2018,8,5,0,79.5,1,Pemecahan,7,0,6,Sedang
+1371000057482,HGB,4771.76,Setiabudi,1961,65,6,0,53.7,1,Roya,5,0,9,Tinggi
+1371000058228,HM,2434.15,Tebet,1999,27,1,0,64.9,0,PTSL,2,0,3,Rendah
+1371000059496,HM,2666.08,Kebayoran Baru,1964,62,5,0,43.5,1,Hak Tanggungan,2,0,9,Tinggi
+1371000060102,HGB,4837.42,Cilandak,1982,44,3,0,56.0,0,Peralihan Hak,1,0,5,Sedang
+1371000061554,HM,1239.27,Kebayoran Baru,1981,45,4,0,64.3,0,Roya,7,0,5,Sedang
+1371000062500,HGB,891.6,Mampang Prapatan,1992,34,2,0,78.2,0,PTSL,0,0,2,Rendah
+1371000063420,HGB,2972.07,Pesanggrahan,2017,9,4,0,69.3,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371000064694,HGB,682.01,Pasar Minggu,1989,37,6,0,59.6,0,Pemecahan,5,0,5,Sedang
+1371000065778,HGB,3966.8,Kebayoran Baru,1985,41,6,0,54.1,0,Roya,1,0,6,Sedang
+1371000066337,HGB,1478.44,Tebet,1965,61,7,0,92.4,0,Pemecahan,7,0,4,Sedang
+1371000067552,HM,717.28,Pesanggrahan,2015,11,0,1,90.3,1,Peralihan Hak,1,0,7,Sedang
+1371000068558,HM,901.96,Kebayoran Lama,1979,47,3,0,80.2,0,Penggabungan,1,0,4,Sedang
+1371000069557,HM,452.59,Cilandak,1989,37,7,0,85.2,0,Peralihan Hak,4,0,4,Sedang
+1371000070462,HM,2759.83,Pancoran,1965,61,3,0,88.0,0,Roya,0,0,4,Sedang
+1371000071288,HM,198.52,Tebet,1978,48,7,0,64.7,1,Peralihan Hak,0,0,9,Tinggi
+1371000072254,HP,87.9,Pancoran,1994,32,3,0,70.8,0,PTSL,4,0,4,Sedang
+1371000073127,HM,589.82,Kebayoran Lama,2016,10,5,0,76.9,0,Hak Tanggungan,7,0,3,Rendah
+1371000074146,HM,2442.08,Cilandak,1980,46,6,0,58.3,0,Pengecekan Sertifikat,0,0,6,Sedang
+1371000075827,HM,1594.23,Kebayoran Lama,1995,31,4,1,54.0,0,Penggabungan,5,0,8,Tinggi
+1371000076162,HM,1896.24,Setiabudi,2015,11,4,0,64.2,0,Peralihan Hak,4,0,4,Sedang
+1371000077869,HGB,2912.52,Cilandak,1982,44,4,1,60.0,1,Peralihan Hak,0,0,12,Tinggi
+1371000078905,HGB,865.58,Jagakarsa,1978,48,2,0,75.1,0,PTSL,1,0,3,Rendah
+1371000079316,HGB,2308.4,Tebet,1962,64,5,0,67.1,0,Penggabungan,3,0,5,Sedang
+1371000080498,HGB,1910.41,Kebayoran Baru,2017,9,5,0,66.6,0,Roya,5,0,4,Sedang
+1371000081423,HM,147.52,Pasar Minggu,1966,60,2,0,50.3,0,Peralihan Hak,1,0,4,Sedang
+1371000082454,HGU,69603.32,Cilandak,1973,53,1,0,59.7,0,Pemecahan,3,1,7,Sedang
+1371000083421,HM,295.7,Kebayoran Lama,1968,58,2,0,57.8,0,Pengecekan Sertifikat,3,0,4,Sedang
+1371000084407,HM,332.5,Kebayoran Baru,2004,22,2,0,88.3,1,Pengecekan Sertifikat,5,0,5,Sedang
+1371000085715,HM,2411.11,Tebet,1982,44,5,0,60.2,0,Pengecekan Sertifikat,1,0,5,Sedang
+1371000086470,HGB,2742.45,Tebet,2004,22,2,0,60.3,1,Peralihan Hak,5,0,6,Rendah
+1371000087268,HM,762.45,Kebayoran Lama,1998,28,3,0,63.4,0,Balik Nama,6,0,4,Sedang
+1371000088440,HM,1078.45,Kebayoran Lama,1960,66,2,0,66.9,0,Hak Tanggungan,4,0,4,Sedang
+1371000089979,HM,2201.26,Setiabudi,1979,47,2,0,61.7,0,Roya,5,0,4,Sedang
+1371000090988,HM,245.74,Pancoran,1960,66,5,0,63.5,0,Peralihan Hak,1,0,5,Sedang
+1371000091155,HGB,3847.58,Jagakarsa,1964,62,4,0,54.0,0,Balik Nama,7,0,5,Sedang
+1371000092617,HM,1867.97,Mampang Prapatan,1989,37,6,0,88.7,0,Peralihan Hak,2,0,4,Sedang
+1371000093975,HM,1840.57,Pancoran,1976,50,5,0,79.6,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371000094274,HM,2918.76,Jagakarsa,1965,61,2,0,42.3,0,Hak Tanggungan,4,0,5,Sedang
+1371000095161,HGB,1683.72,Setiabudi,1985,41,3,0,69.1,0,Pengecekan Sertifikat,3,0,5,Sedang
+1371000096290,HM,241.98,Jagakarsa,1988,38,5,0,80.4,1,Pengecekan Sertifikat,3,0,6,Sedang
+1371000097385,HM,1635.74,Kebayoran Baru,2022,4,5,0,62.4,0,PTSL,6,0,4,Sedang
+1371000098940,HM,1933.12,Kebayoran Lama,2001,25,0,0,97.0,0,Pemecahan,4,0,0,Rendah
+1371000099325,HPL,461.83,Mampang Prapatan,1984,42,4,0,55.4,0,Penggabungan,2,0,5,Sedang
+1371000100398,HP,1680.94,Setiabudi,1989,37,4,0,44.1,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371000101333,HGB,3327.92,Pesanggrahan,1965,61,0,0,60.2,1,Roya,3,0,6,Sedang
+1371000102451,HM,2541.95,Pesanggrahan,1984,42,3,0,90.1,0,Balik Nama,7,0,3,Rendah
+1371000103994,HPL,2513.73,Pancoran,1996,30,0,0,99.7,0,Pengecekan Sertifikat,7,0,0,Rendah
+1371000104175,HGB,4546.33,Setiabudi,1961,65,1,0,82.3,0,Peralihan Hak,3,0,3,Rendah
+1371000105512,HGB,567.87,Setiabudi,2017,9,4,0,63.1,0,Peralihan Hak,6,0,4,Sedang
+1371000106651,HM,2940.33,Pancoran,1992,34,5,0,86.0,0,Balik Nama,5,0,3,Rendah
+1371000107207,HM,431.29,Pancoran,2009,17,2,0,68.9,0,Pemecahan,6,0,3,Rendah
+1371000108139,HM,1134.76,Pancoran,1977,49,5,0,49.0,0,Penggabungan,3,0,6,Sedang
+1371000109983,HP,1820.95,Setiabudi,2012,14,5,0,75.4,0,Penggabungan,3,0,3,Rendah
+1371000110342,HM,300.27,Cilandak,1983,43,4,0,71.1,0,Peralihan Hak,2,0,5,Sedang
+1371000111318,HM,1178.83,Kebayoran Baru,2018,8,1,0,77.6,0,Balik Nama,4,0,2,Rendah
+1371000112413,HM,820.46,Cilandak,1992,34,3,0,64.1,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371000113165,HGB,2551.55,Kebayoran Baru,2000,26,0,0,68.8,0,Penggabungan,3,0,2,Rendah
+1371000114232,HM,1264.18,Pesanggrahan,1972,54,5,0,72.2,0,Penggabungan,2,0,5,Sedang
+1371000115121,HP,2299.88,Pesanggrahan,2022,4,2,0,62.5,0,Roya,3,0,3,Rendah
+1371000116580,HGB,2988.58,Tebet,1972,54,5,0,86.1,0,Roya,4,0,4,Sedang
+1371000117516,HGB,4339.4,Pancoran,1962,64,6,0,38.9,0,PTSL,1,0,7,Sedang
+1371000118346,HM,2596.3,Kebayoran Baru,1987,39,3,0,68.7,0,Hak Tanggungan,5,0,4,Sedang
+1371000119925,HGB,2469.39,Tebet,2012,14,5,0,60.4,0,Roya,6,0,4,Sedang
+1371000120374,HGB,4760.12,Cilandak,2018,8,4,0,68.7,0,PTSL,2,0,4,Sedang
+1371000121115,HGB,4011.24,Mampang Prapatan,2013,13,5,0,66.5,0,Pengecekan Sertifikat,3,0,4,Sedang
+1371000122189,HM,2076.35,Pasar Minggu,1994,32,0,0,75.4,1,PTSL,0,0,4,Sedang
+1371000123751,HM,1058.03,Jagakarsa,2017,9,2,1,81.9,1,Pengecekan Sertifikat,4,0,9,Tinggi
+1371000124579,HM,245.62,Pasar Minggu,1990,36,5,1,65.8,0,PTSL,3,0,8,Sedang
+1371000125334,HM,987.63,Kebayoran Baru,1990,36,4,0,74.1,0,Peralihan Hak,6,0,4,Sedang
+1371000126322,HM,772.69,Mampang Prapatan,1971,55,3,0,55.6,0,Peralihan Hak,7,0,5,Sedang
+1371000127296,HM,65.99,Pancoran,2009,17,0,0,83.4,0,Pemecahan,6,0,1,Rendah
+1371000128479,HM,1627.67,Kebayoran Lama,1979,47,2,0,88.3,0,Penggabungan,1,0,3,Rendah
+1371000129732,HGB,4552.23,Setiabudi,1972,54,3,0,62.5,0,PTSL,1,0,5,Sedang
+1371000130673,HM,898.11,Pesanggrahan,1983,43,3,0,94.1,0,Balik Nama,3,0,3,Rendah
+1371000131772,HP,1941.51,Pasar Minggu,1997,29,5,0,98.2,0,Peralihan Hak,4,0,2,Rendah
+1371000132137,HGB,2194.4,Cilandak,1977,49,0,0,87.1,0,Peralihan Hak,0,0,2,Rendah
+1371000133602,HM,827.19,Pasar Minggu,1982,44,4,0,73.5,0,Penggabungan,3,0,5,Tinggi
+1371000134787,HGB,2595.57,Kebayoran Lama,1980,46,3,0,80.7,0,Roya,0,0,4,Sedang
+1371000135281,HM,778.38,Kebayoran Lama,1997,29,5,0,76.6,0,Penggabungan,2,0,3,Rendah
+1371000136623,HPL,2872.82,Tebet,2004,22,0,0,83.9,0,Peralihan Hak,2,0,1,Rendah
+1371000137105,HM,612.03,Pasar Minggu,2002,24,1,0,99.0,0,Pemecahan,0,0,1,Rendah
+1371000138917,HGB,3575.44,Jagakarsa,1968,58,2,0,66.6,0,PTSL,2,0,4,Sedang
+1371000139762,HM,1362.85,Setiabudi,1981,45,1,0,72.8,0,Pemecahan,5,0,4,Sedang
+1371000140660,HM,608.45,Cilandak,2000,26,3,0,80.2,0,PTSL,7,0,3,Rendah
+1371000141639,HM,512.29,Kebayoran Lama,1973,53,5,0,52.3,0,Peralihan Hak,6,0,5,Sedang
+1371000142702,HP,332.84,Pasar Minggu,1964,62,4,0,67.4,0,Pengecekan Sertifikat,2,0,5,Sedang
+1371000143479,HGB,1976.69,Kebayoran Baru,1980,46,5,0,70.5,1,Balik Nama,7,0,8,Tinggi
+1371000144969,HM,1855.64,Setiabudi,2002,24,2,0,82.8,0,Roya,3,0,2,Rendah
+1371000145292,HM,1967.98,Jagakarsa,2001,25,1,0,93.5,0,PTSL,2,0,1,Rendah
+1371000146828,HM,2331.24,Pesanggrahan,1968,58,3,0,72.8,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371000147784,HM,1012.76,Kebayoran Lama,2002,24,4,0,83.8,0,PTSL,3,0,3,Rendah
+1371000148852,HM,2759.35,Pancoran,1972,54,4,0,68.2,0,Penggabungan,5,0,5,Sedang
+1371000149163,HM,2212.95,Setiabudi,2006,20,1,0,92.1,0,PTSL,1,0,1,Rendah
+1371000150500,HGU,67341.82,Cilandak,1995,31,5,0,55.6,0,Penggabungan,2,1,7,Sedang
+1371000151677,HP,2176.84,Kebayoran Lama,1967,59,4,0,73.4,0,Peralihan Hak,7,0,5,Tinggi
+1371000152656,HM,1107.44,Pancoran,1982,44,3,0,88.8,0,Peralihan Hak,1,0,4,Sedang
+1371000153718,HGB,2422.52,Cilandak,2011,15,3,0,62.0,0,Roya,6,0,4,Sedang
+1371000154670,HM,1296.43,Tebet,1987,39,5,0,59.6,1,PTSL,3,0,7,Sedang
+1371000155300,HGB,130.99,Jagakarsa,2003,23,1,0,91.2,0,Hak Tanggungan,7,0,1,Rendah
+1371000156844,HM,1381.28,Kebayoran Baru,2007,19,0,0,89.8,0,PTSL,3,0,1,Rendah
+1371000157534,HGB,448.33,Setiabudi,1961,65,4,0,65.5,0,Penggabungan,3,0,5,Sedang
+1371000158972,HGB,2309.53,Mampang Prapatan,2018,8,3,0,89.6,0,PTSL,3,0,3,Rendah
+1371000159567,HGB,1116.13,Setiabudi,1981,45,6,1,72.7,0,Roya,1,0,10,Tinggi
+1371000160583,HM,2083.54,Mampang Prapatan,2009,17,2,0,79.9,0,Balik Nama,6,0,2,Rendah
+1371000161631,HP,1707.45,Jagakarsa,1989,37,4,0,68.9,0,PTSL,4,0,4,Sedang
+1371000162883,HM,1056.25,Mampang Prapatan,1996,30,5,0,79.1,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371000163910,HM,1733.09,Mampang Prapatan,1982,44,3,0,85.2,0,Balik Nama,2,0,4,Sedang
+1371000164625,HGB,3229.9,Pesanggrahan,2013,13,3,0,64.1,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371000165591,HM,1974.52,Cilandak,1967,59,0,0,73.2,0,Roya,2,0,3,Tinggi
+1371000166148,HGU,89905.6,Mampang Prapatan,2016,10,0,0,82.1,0,Roya,1,1,4,Sedang
+1371000167160,HGU,45467.24,Kebayoran Baru,1973,53,7,1,63.4,1,Pengecekan Sertifikat,0,1,16,Tinggi
+1371000168762,HM,1069.81,Pancoran,2015,11,0,0,81.7,0,Pemecahan,6,0,1,Rendah
+1371000169410,HPL,2110.71,Pasar Minggu,1961,65,3,0,72.4,0,Peralihan Hak,0,0,5,Sedang
+1371000170492,HM,2943.89,Kebayoran Baru,1960,66,5,0,66.6,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371000171664,HM,1303.04,Tebet,1965,61,6,0,57.8,1,Peralihan Hak,3,0,9,Rendah
+1371000172299,HM,1207.01,Tebet,1994,32,3,0,76.5,0,Roya,0,0,3,Rendah
+1371000173399,HP,1312.93,Setiabudi,1976,50,6,0,67.2,0,Pengecekan Sertifikat,7,0,6,Sedang
+1371000174138,HM,1305.35,Jagakarsa,1997,29,5,1,63.4,1,Pemecahan,5,0,11,Tinggi
+1371000175790,HM,2972.34,Pasar Minggu,2011,15,4,0,79.1,0,Balik Nama,5,0,3,Rendah
+1371000176557,HM,2135.0,Kebayoran Baru,1961,65,5,0,67.6,0,PTSL,4,0,5,Sedang
+1371000177270,HPL,1109.59,Kebayoran Lama,1993,33,2,0,79.0,0,Pemecahan,6,0,2,Rendah
+1371000178635,HP,1145.93,Jagakarsa,2006,20,1,0,78.4,0,Pemecahan,1,0,2,Rendah
+1371000179228,HGB,4504.2,Pasar Minggu,1986,40,3,0,44.6,0,Roya,1,0,5,Rendah
+1371000180801,HP,158.3,Pasar Minggu,2018,8,3,0,79.5,0,Balik Nama,4,0,3,Rendah
+1371000181307,HP,1607.06,Pesanggrahan,2001,25,4,0,89.0,0,PTSL,5,0,3,Tinggi
+1371000182343,HM,2443.57,Pancoran,1962,64,6,1,65.9,0,Balik Nama,4,0,10,Tinggi
+1371000183887,HM,1998.67,Cilandak,1994,32,0,0,71.8,0,Penggabungan,3,0,2,Rendah
+1371000184767,HGB,4602.11,Pasar Minggu,1984,42,3,0,96.3,0,PTSL,5,0,3,Rendah
+1371000185712,HGB,4053.49,Jagakarsa,1968,58,2,0,63.5,0,Roya,0,0,4,Sedang
+1371000186641,HM,2172.4,Tebet,2019,7,3,0,73.1,0,PTSL,4,0,4,Sedang
+1371000187567,HM,824.49,Setiabudi,1974,52,4,0,53.2,0,Peralihan Hak,3,0,5,Sedang
+1371000188272,HGB,441.09,Kebayoran Lama,1965,61,1,0,70.5,0,Penggabungan,3,0,4,Sedang
+1371000189370,HM,1852.3,Cilandak,1974,52,5,0,77.5,0,Roya,1,0,4,Sedang
+1371000190965,HP,2527.37,Cilandak,2011,15,1,0,62.3,0,Balik Nama,7,0,3,Rendah
+1371000191925,HM,451.41,Tebet,1997,29,3,0,91.7,0,Hak Tanggungan,6,0,2,Rendah
+1371000192753,HM,624.77,Kebayoran Lama,2011,15,4,0,85.5,0,Hak Tanggungan,7,0,3,Rendah
+1371000193899,HGU,10590.61,Cilandak,1989,37,0,0,80.2,0,Pengecekan Sertifikat,6,1,4,Sedang
+1371000194822,HM,180.23,Tebet,1967,59,7,0,82.0,0,Peralihan Hak,5,0,5,Sedang
+1371000195459,HM,1276.0,Kebayoran Baru,1984,42,7,0,73.5,0,Penggabungan,2,0,6,Sedang
+1371000196743,HGB,675.65,Pesanggrahan,1972,54,6,0,55.8,0,Balik Nama,0,0,6,Sedang
+1371000197776,HP,488.71,Kebayoran Lama,1995,31,0,0,67.5,0,Penggabungan,4,0,2,Rendah
+1371000198224,HM,1406.85,Jagakarsa,1976,50,4,0,81.2,0,PTSL,7,0,4,Sedang
+1371000199921,HM,2969.82,Setiabudi,2021,5,1,0,83.9,0,Balik Nama,2,0,2,Rendah
+1371000200543,HGB,1104.75,Pancoran,1983,43,4,0,64.2,0,Pengecekan Sertifikat,7,0,5,Sedang
+1371000201381,HPL,1520.06,Pasar Minggu,1979,47,7,0,80.9,0,Roya,1,0,5,Sedang
+1371000202526,HM,1698.44,Pancoran,2022,4,4,0,90.3,0,PTSL,2,0,2,Rendah
+1371000203395,HM,598.71,Pasar Minggu,1992,34,4,0,73.0,0,Balik Nama,5,0,4,Sedang
+1371000204398,HM,484.13,Kebayoran Lama,1970,56,4,0,83.7,0,Pemecahan,3,0,4,Sedang
+1371000205590,HM,2048.2,Pancoran,1990,36,7,0,48.6,1,Penggabungan,6,0,9,Tinggi
+1371000206996,HM,1217.51,Cilandak,1976,50,7,0,58.7,1,Pemecahan,2,0,9,Tinggi
+1371000207467,HGB,401.96,Pancoran,2005,21,4,0,84.8,0,Hak Tanggungan,6,0,3,Rendah
+1371000208293,HM,142.61,Jagakarsa,1996,30,4,0,61.0,0,Penggabungan,2,0,4,Sedang
+1371000209784,HM,2545.85,Mampang Prapatan,2006,20,3,0,68.9,0,Pemecahan,1,0,4,Sedang
+1371000210365,HGB,3526.43,Kebayoran Lama,2019,7,0,0,91.8,0,Balik Nama,4,0,0,Rendah
+1371000211582,HGB,1847.79,Cilandak,2005,21,1,0,80.8,0,Roya,4,0,2,Rendah
+1371000212327,HM,1176.87,Pancoran,1981,45,4,0,56.2,0,Penggabungan,4,0,5,Sedang
+1371000213290,HGU,50825.72,Jagakarsa,1972,54,3,1,70.7,1,Hak Tanggungan,0,1,15,Tinggi
+1371000214326,HGB,2881.0,Setiabudi,1993,33,1,0,58.8,0,Pemecahan,3,0,3,Rendah
+1371000215420,HGB,1009.07,Tebet,1988,38,6,0,46.5,0,Balik Nama,0,0,6,Sedang
+1371000216959,HM,1623.49,Pasar Minggu,1979,47,4,0,71.7,1,Penggabungan,6,0,8,Tinggi
+1371000217703,HM,2102.07,Mampang Prapatan,2011,15,5,0,84.0,0,Roya,0,0,3,Rendah
+1371000218725,HP,626.71,Pesanggrahan,2017,9,1,1,89.4,1,Penggabungan,7,0,9,Tinggi
+1371000219148,HM,1337.26,Mampang Prapatan,1984,42,3,0,49.1,1,Roya,0,0,9,Tinggi
+1371000220109,HM,1361.73,Kebayoran Baru,2002,24,2,0,77.1,0,Peralihan Hak,4,0,2,Rendah
+1371000221407,HM,687.14,Jagakarsa,2022,4,2,0,72.7,0,Peralihan Hak,2,0,3,Rendah
+1371000222897,HGB,1738.87,Mampang Prapatan,1960,66,4,0,81.7,0,Peralihan Hak,0,0,4,Sedang
+1371000223114,HPL,480.51,Jagakarsa,1982,44,2,0,81.7,0,PTSL,2,0,3,Rendah
+1371000224788,HM,1553.76,Setiabudi,2006,20,4,0,70.0,0,Balik Nama,0,0,4,Sedang
+1371000225837,HP,384.62,Setiabudi,1991,35,1,0,90.2,0,Balik Nama,5,0,1,Rendah
+1371000226349,HM,1482.35,Pasar Minggu,2009,17,2,0,60.6,0,Penggabungan,6,0,3,Rendah
+1371000227205,HGB,964.64,Pancoran,1989,37,6,0,49.7,1,Pengecekan Sertifikat,2,0,9,Tinggi
+1371000228237,HGB,2827.63,Setiabudi,1964,62,2,0,86.2,0,Balik Nama,3,0,3,Rendah
+1371000229169,HM,1329.56,Pasar Minggu,1987,39,1,0,56.2,0,PTSL,1,0,3,Rendah
+1371000230858,HM,2728.4,Pancoran,1985,41,0,0,94.1,0,Peralihan Hak,3,0,1,Rendah
+1371000231807,HM,1495.31,Setiabudi,2013,13,2,0,68.7,0,Pemecahan,7,0,3,Rendah
+1371000232704,HPL,2464.57,Jagakarsa,1969,57,4,0,76.4,0,Peralihan Hak,4,0,4,Sedang
+1371000233180,HGB,3887.69,Kebayoran Baru,1969,57,5,0,48.3,0,Peralihan Hak,7,0,6,Sedang
+1371000234954,HP,1088.64,Pancoran,1968,58,2,0,48.2,0,Hak Tanggungan,6,0,5,Sedang
+1371000235715,HGU,88245.39,Pesanggrahan,1995,31,4,1,65.5,1,Penggabungan,0,1,14,Tinggi
+1371000236844,HM,1291.21,Jagakarsa,2022,4,1,0,97.8,0,Penggabungan,0,0,1,Rendah
+1371000237441,HGB,4353.96,Pesanggrahan,1998,28,2,0,83.4,1,Roya,2,0,5,Sedang
+1371000238277,HM,2522.59,Pesanggrahan,2011,15,2,1,85.4,1,Peralihan Hak,7,0,9,Tinggi
+1371000239838,HM,1719.45,Pancoran,2013,13,1,0,60.4,0,Hak Tanggungan,1,0,3,Rendah
+1371000240146,HGU,33202.51,Pesanggrahan,1997,29,0,0,62.3,0,Pemecahan,0,1,5,Sedang
+1371000241264,HGB,4157.8,Pesanggrahan,1998,28,0,0,62.7,0,Hak Tanggungan,7,0,2,Rendah
+1371000242238,HM,159.76,Setiabudi,1975,51,3,0,75.4,0,PTSL,1,0,4,Sedang
+1371000243175,HM,2385.48,Kebayoran Baru,2020,6,1,0,69.5,0,Penggabungan,2,0,3,Rendah
+1371000244595,HGB,3618.23,Setiabudi,2009,17,1,0,73.2,0,Balik Nama,6,0,3,Rendah
+1371000245305,HP,318.95,Pancoran,2014,12,0,0,84.4,0,Roya,0,0,1,Rendah
+1371000246968,HGB,4287.0,Tebet,2021,5,0,0,83.4,0,Hak Tanggungan,1,0,1,Rendah
+1371000247937,HM,2892.39,Pasar Minggu,1981,45,0,0,75.0,0,Balik Nama,5,0,2,Rendah
+1371000248251,HM,1867.96,Setiabudi,1969,57,2,0,52.4,0,Penggabungan,0,0,4,Rendah
+1371000249845,HM,1166.98,Setiabudi,2014,12,0,0,78.0,0,Peralihan Hak,5,0,1,Rendah
+1371000250135,HGB,1767.27,Cilandak,1989,37,2,0,86.1,0,Peralihan Hak,4,0,2,Rendah
+1371000251356,HP,653.92,Pesanggrahan,2020,6,1,0,69.4,0,Pemecahan,1,0,3,Rendah
+1371000252693,HM,1316.71,Kebayoran Lama,2003,23,1,0,88.3,0,Balik Nama,4,0,2,Rendah
+1371000253285,HM,1103.2,Kebayoran Lama,1976,50,1,0,59.2,0,Balik Nama,2,0,4,Sedang
+1371000254170,HM,2742.46,Pancoran,1982,44,0,0,92.8,0,Pengecekan Sertifikat,7,0,1,Rendah
+1371000255241,HGB,446.19,Mampang Prapatan,1998,28,5,0,93.4,0,Pengecekan Sertifikat,3,0,2,Rendah
+1371000256692,HGU,91430.77,Jagakarsa,1984,42,4,0,40.3,0,Peralihan Hak,5,1,9,Tinggi
+1371000257298,HM,376.68,Mampang Prapatan,1977,49,0,0,76.6,0,Hak Tanggungan,2,0,2,Rendah
+1371000258321,HM,1472.47,Setiabudi,1973,53,3,0,60.1,0,Penggabungan,6,0,5,Sedang
+1371000259284,HGB,1467.15,Kebayoran Lama,2000,26,2,0,93.7,0,Roya,2,0,1,Tinggi
+1371000260892,HM,2660.5,Setiabudi,1962,64,7,0,69.6,0,Peralihan Hak,4,0,6,Sedang
+1371000261898,HGU,98737.63,Mampang Prapatan,1965,61,5,0,55.3,0,Penggabungan,6,1,8,Tinggi
+1371000262823,HM,210.22,Setiabudi,1962,64,4,0,39.8,0,Hak Tanggungan,7,0,6,Sedang
+1371000263117,HM,2128.07,Setiabudi,2006,20,0,0,63.1,0,Peralihan Hak,6,0,2,Rendah
+1371000264325,HP,1387.19,Cilandak,1961,65,3,0,68.7,0,Pemecahan,5,0,5,Sedang
+1371000265891,HM,2523.18,Tebet,1986,40,2,0,79.2,0,Peralihan Hak,5,0,2,Rendah
+1371000266598,HM,270.16,Pasar Minggu,1967,59,3,0,80.0,0,Balik Nama,3,0,4,Sedang
+1371000267137,HM,2413.17,Tebet,1997,29,5,0,87.2,0,Pemecahan,5,0,3,Rendah
+1371000268323,HM,160.14,Tebet,1962,64,2,0,68.9,0,Penggabungan,4,0,4,Sedang
+1371000269843,HM,132.81,Jagakarsa,1961,65,5,0,54.5,0,Pemecahan,4,0,5,Sedang
+1371000270890,HM,1410.88,Cilandak,1985,41,1,0,77.0,0,Hak Tanggungan,2,0,3,Rendah
+1371000271482,HM,702.81,Kebayoran Lama,2003,23,1,0,92.1,0,Balik Nama,2,0,1,Rendah
+1371000272236,HM,1801.47,Pesanggrahan,1966,60,3,0,93.8,0,Hak Tanggungan,0,0,3,Rendah
+1371000273169,HGB,4326.14,Kebayoran Baru,1991,35,6,0,80.9,0,Penggabungan,5,0,4,Sedang
+1371000274302,HGB,1136.85,Cilandak,2011,15,2,0,76.1,0,Peralihan Hak,0,0,2,Rendah
+1371000275818,HM,2195.09,Cilandak,1999,27,4,0,84.3,0,Pemecahan,0,0,3,Rendah
+1371000276843,HM,669.99,Kebayoran Lama,2007,19,4,1,82.7,0,Balik Nama,2,0,7,Sedang
+1371000277330,HM,1986.43,Pancoran,1979,47,3,0,48.2,0,Roya,1,0,6,Sedang
+1371000278978,HP,2262.27,Pesanggrahan,2019,7,5,0,82.8,0,Balik Nama,5,0,3,Rendah
+1371000279889,HP,225.03,Pesanggrahan,1969,57,0,0,76.1,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371000280987,HM,2320.77,Pasar Minggu,1998,28,5,0,76.5,0,Roya,3,0,3,Rendah
+1371000281776,HM,841.84,Jagakarsa,1987,39,0,1,51.0,1,Hak Tanggungan,5,0,9,Tinggi
+1371000282615,HM,1199.16,Jagakarsa,1962,64,2,1,83.6,1,Roya,4,0,10,Tinggi
+1371000283982,HM,305.59,Jagakarsa,2019,7,4,0,82.2,0,Roya,4,0,3,Rendah
+1371000284719,HGB,4493.37,Pesanggrahan,2004,22,4,0,69.6,0,PTSL,2,0,4,Sedang
+1371000285847,HM,1704.15,Jagakarsa,1974,52,3,0,52.7,0,Penggabungan,3,0,5,Sedang
+1371000286462,HM,1538.76,Mampang Prapatan,1963,63,5,0,66.3,1,Balik Nama,6,0,8,Tinggi
+1371000287316,HM,2907.24,Pesanggrahan,2002,24,0,0,64.0,0,Pemecahan,3,0,2,Rendah
+1371000288615,HM,1036.79,Pancoran,1994,32,6,1,72.3,0,Pengecekan Sertifikat,5,0,9,Tinggi
+1371000289467,HM,2677.8,Mampang Prapatan,1963,63,3,0,64.9,0,Penggabungan,6,0,5,Sedang
+1371000290415,HGU,97346.67,Mampang Prapatan,2022,4,1,0,95.3,0,Hak Tanggungan,1,1,4,Sedang
+1371000291726,HM,2789.16,Kebayoran Baru,2005,21,5,0,71.4,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000292649,HP,2728.02,Setiabudi,1989,37,5,0,64.9,0,Pemecahan,3,0,4,Sedang
+1371000293384,HM,2973.54,Jagakarsa,1975,51,0,0,82.0,0,Roya,3,0,2,Rendah
+1371000294317,HGU,33416.89,Setiabudi,1977,49,2,0,68.4,0,Roya,1,1,7,Sedang
+1371000295591,HP,2398.25,Jagakarsa,1988,38,0,0,86.8,0,Balik Nama,6,0,1,Rendah
+1371000296394,HPL,2423.26,Pasar Minggu,1963,63,2,1,62.3,0,Pengecekan Sertifikat,4,0,8,Tinggi
+1371000297313,HGU,9101.65,Tebet,1983,43,2,0,55.4,1,Hak Tanggungan,5,1,10,Tinggi
+1371000298299,HGB,2711.9,Tebet,1973,53,5,0,47.1,1,Pemecahan,5,0,9,Tinggi
+1371000299695,HGB,3471.5,Cilandak,1967,59,6,0,71.4,0,PTSL,3,0,6,Sedang
+1371000300473,HGB,2411.75,Kebayoran Baru,1967,59,1,0,94.5,0,Roya,4,0,2,Rendah
+1371000301407,HM,1523.75,Kebayoran Baru,1981,45,2,0,72.2,0,Roya,1,0,4,Sedang
+1371000302203,HM,1588.39,Jagakarsa,1984,42,5,0,73.2,0,Roya,5,0,5,Sedang
+1371000303149,HM,527.4,Kebayoran Baru,1982,44,5,0,55.3,1,Roya,7,0,8,Tinggi
+1371000304724,HP,2181.46,Mampang Prapatan,2003,23,1,0,97.2,0,Pengecekan Sertifikat,6,0,1,Rendah
+1371000305970,HM,312.16,Kebayoran Baru,1992,34,0,0,63.7,0,Pengecekan Sertifikat,3,0,2,Tinggi
+1371000306391,HM,2094.64,Kebayoran Baru,1972,54,2,0,60.3,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000307858,HGB,1786.86,Tebet,2021,5,2,0,99.5,0,Roya,7,0,1,Rendah
+1371000308640,HM,1080.72,Jagakarsa,2005,21,2,0,76.9,0,PTSL,4,0,2,Rendah
+1371000309373,HM,2142.79,Mampang Prapatan,1989,37,2,0,55.7,0,Pengecekan Sertifikat,6,0,3,Rendah
+1371000310609,HM,512.48,Pesanggrahan,1963,63,0,0,47.3,0,PTSL,2,0,4,Sedang
+1371000311216,HM,2545.55,Setiabudi,2017,9,2,0,67.1,0,Pemecahan,6,0,3,Rendah
+1371000312403,HM,2858.49,Jagakarsa,2006,20,1,0,92.4,0,Pengecekan Sertifikat,6,0,1,Rendah
+1371000313760,HM,500.45,Tebet,1989,37,4,0,56.9,0,Balik Nama,0,0,4,Sedang
+1371000314865,HM,2090.99,Mampang Prapatan,1970,56,0,0,96.5,0,Penggabungan,4,0,1,Rendah
+1371000315298,HM,1542.2,Jagakarsa,1966,60,6,0,33.0,0,Pemecahan,3,0,7,Sedang
+1371000316918,HM,1617.92,Pancoran,1978,48,3,0,70.6,0,Roya,5,0,5,Sedang
+1371000317644,HGB,3960.51,Jagakarsa,1974,52,1,0,76.9,0,Balik Nama,2,0,3,Rendah
+1371000318306,HM,1491.78,Jagakarsa,1973,53,5,0,71.3,0,Balik Nama,0,0,5,Sedang
+1371000319800,HP,1820.96,Pesanggrahan,1985,41,4,0,74.4,0,PTSL,2,0,5,Sedang
+1371000320892,HP,731.16,Mampang Prapatan,1962,64,2,0,67.0,0,Balik Nama,4,0,4,Sedang
+1371000321344,HM,1166.59,Pesanggrahan,1980,46,0,0,74.5,0,Pemecahan,2,0,3,Rendah
+1371000322195,HM,2602.46,Kebayoran Baru,2014,12,0,0,94.5,0,Pengecekan Sertifikat,3,0,0,Rendah
+1371000323355,HM,374.21,Kebayoran Baru,2014,12,3,0,73.5,0,Hak Tanggungan,3,0,4,Sedang
+1371000324780,HGU,29959.31,Pasar Minggu,1960,66,2,0,75.6,0,Balik Nama,5,1,6,Rendah
+1371000325155,HGB,2799.73,Jagakarsa,2002,24,2,0,85.4,0,Pemecahan,3,0,2,Rendah
+1371000326359,HGU,24851.16,Pesanggrahan,2022,4,3,0,72.6,0,Pengecekan Sertifikat,1,1,7,Sedang
+1371000327387,HM,1758.18,Jagakarsa,1996,30,3,0,67.2,0,PTSL,5,0,4,Sedang
+1371000328115,HGB,4216.28,Setiabudi,1984,42,1,0,95.7,0,Balik Nama,1,0,2,Rendah
+1371000329637,HM,786.98,Pesanggrahan,1990,36,2,0,65.9,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371000330824,HGB,598.67,Kebayoran Lama,1973,53,6,0,62.9,0,Pemecahan,5,0,6,Sedang
+1371000331240,HM,2874.96,Mampang Prapatan,1985,41,6,0,60.9,0,Pengecekan Sertifikat,2,0,6,Sedang
+1371000332897,HGB,431.34,Pancoran,2019,7,5,0,57.9,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000333956,HP,1434.99,Mampang Prapatan,1998,28,5,0,46.7,0,PTSL,2,0,5,Sedang
+1371000334882,HM,2251.51,Kebayoran Baru,1987,39,2,0,47.6,0,Balik Nama,3,0,4,Sedang
+1371000335749,HGB,444.52,Setiabudi,1967,59,6,0,51.2,0,Penggabungan,5,0,6,Sedang
+1371000336502,HM,1310.9,Tebet,2017,9,5,0,72.6,0,Pemecahan,5,0,4,Sedang
+1371000337283,HGB,222.24,Jagakarsa,1970,56,7,0,64.9,0,Penggabungan,0,0,6,Sedang
+1371000338920,HM,495.21,Pasar Minggu,2005,21,0,0,73.7,0,PTSL,6,0,2,Rendah
+1371000339577,HP,2155.74,Pesanggrahan,1979,47,2,0,75.1,0,Pengecekan Sertifikat,5,0,3,Rendah
+1371000340506,HM,2625.44,Tebet,1977,49,3,0,73.3,0,Pengecekan Sertifikat,1,0,5,Sedang
+1371000341451,HPL,2721.5,Setiabudi,1970,56,3,1,58.6,0,Penggabungan,2,0,9,Tinggi
+1371000342296,HGU,74148.68,Pancoran,1983,43,6,0,68.0,1,Penggabungan,6,1,12,Tinggi
+1371000343443,HGB,1248.05,Mampang Prapatan,2002,24,1,0,75.5,0,Hak Tanggungan,4,0,2,Rendah
+1371000344817,HGB,3678.05,Jagakarsa,1986,40,6,0,50.2,1,Balik Nama,2,0,8,Tinggi
+1371000345603,HGB,4753.21,Kebayoran Baru,1961,65,7,0,70.7,1,Penggabungan,6,0,9,Tinggi
+1371000346455,HP,2866.38,Pasar Minggu,1976,50,7,0,42.0,0,Peralihan Hak,5,0,7,Sedang
+1371000347197,HM,2194.8,Kebayoran Baru,1970,56,3,0,79.0,1,Balik Nama,4,0,7,Sedang
+1371000348473,HGB,2645.97,Pasar Minggu,1985,41,3,0,79.1,0,Roya,0,0,4,Sedang
+1371000349293,HM,2081.99,Cilandak,2016,10,1,0,94.5,0,Balik Nama,5,0,1,Rendah
+1371000350457,HGB,996.23,Setiabudi,2020,6,4,0,54.1,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371000351234,HM,2761.84,Tebet,2022,4,4,0,78.4,0,Balik Nama,7,0,3,Rendah
+1371000352952,HGB,3314.17,Mampang Prapatan,1967,59,4,0,68.9,0,Peralihan Hak,1,0,5,Sedang
+1371000353256,HGB,354.57,Mampang Prapatan,1990,36,1,0,45.9,0,Roya,0,0,4,Sedang
+1371000354211,HM,857.14,Jagakarsa,1962,64,5,0,78.3,0,Pemecahan,3,0,4,Tinggi
+1371000355689,HM,1524.65,Kebayoran Baru,1991,35,6,0,82.9,0,Pemecahan,2,0,4,Sedang
+1371000356409,HGB,4765.78,Pancoran,1996,30,2,1,65.8,0,Penggabungan,2,0,7,Sedang
+1371000357995,HGB,1638.04,Kebayoran Baru,2008,18,1,0,98.6,1,Pemecahan,7,0,4,Sedang
+1371000358463,HM,1548.5,Jagakarsa,1981,45,5,0,52.9,0,Balik Nama,2,0,5,Sedang
+1371000359685,HGB,3734.28,Pesanggrahan,1962,64,4,1,57.9,0,Hak Tanggungan,6,0,9,Tinggi
+1371000360849,HP,1077.18,Tebet,1988,38,3,0,62.4,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371000361985,HM,1936.25,Jagakarsa,1986,40,5,0,50.7,0,Penggabungan,4,0,4,Sedang
+1371000362827,HM,1584.15,Setiabudi,1999,27,1,0,98.7,0,Pemecahan,1,0,1,Rendah
+1371000363618,HM,430.69,Pancoran,1966,60,3,0,73.6,0,Hak Tanggungan,1,0,5,Sedang
+1371000364832,HGB,3749.05,Tebet,1998,28,5,1,68.2,1,Penggabungan,1,0,11,Tinggi
+1371000365354,HM,1109.09,Kebayoran Baru,1985,41,2,0,90.3,0,PTSL,2,0,2,Rendah
+1371000366882,HGB,2429.13,Jagakarsa,2006,20,1,0,95.0,0,Balik Nama,3,0,1,Rendah
+1371000367884,HGB,2984.98,Cilandak,2021,5,0,0,96.7,0,Pemecahan,6,0,0,Rendah
+1371000368445,HM,1682.52,Kebayoran Baru,1974,52,3,0,89.2,1,Pemecahan,6,0,7,Sedang
+1371000369160,HP,2121.06,Pesanggrahan,2007,19,0,0,96.2,0,Penggabungan,5,0,0,Rendah
+1371000370715,HGB,1491.63,Pasar Minggu,1968,58,4,0,68.1,0,Pemecahan,3,0,5,Sedang
+1371000371192,HM,202.24,Setiabudi,2022,4,0,0,73.7,0,Balik Nama,2,0,2,Rendah
+1371000372115,HM,2921.33,Setiabudi,1990,36,4,0,64.7,0,Peralihan Hak,2,0,4,Sedang
+1371000373951,HM,2126.26,Pesanggrahan,2007,19,3,0,64.9,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371000374610,HM,888.68,Mampang Prapatan,2008,18,5,0,66.4,0,Pemecahan,5,0,4,Sedang
+1371000375684,HM,653.2,Kebayoran Lama,1998,28,2,0,77.4,0,Peralihan Hak,6,0,2,Rendah
+1371000376891,HP,923.46,Kebayoran Lama,1984,42,3,0,68.0,0,Penggabungan,4,0,5,Sedang
+1371000377935,HM,2633.39,Mampang Prapatan,2007,19,1,0,84.6,0,Pemecahan,4,0,2,Tinggi
+1371000378959,HM,909.6,Kebayoran Lama,1990,36,4,0,81.3,0,Penggabungan,2,0,3,Rendah
+1371000379219,HGB,228.43,Tebet,2001,25,1,0,79.6,0,PTSL,7,0,2,Rendah
+1371000380391,HGB,2657.79,Pasar Minggu,1998,28,0,0,82.2,0,Peralihan Hak,7,0,1,Rendah
+1371000381790,HP,2622.37,Mampang Prapatan,1989,37,6,0,69.1,0,PTSL,3,0,5,Sedang
+1371000382125,HGB,1202.87,Setiabudi,1967,59,5,0,66.4,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371000383311,HM,2271.67,Tebet,1978,48,0,0,62.3,0,Pemecahan,2,0,3,Sedang
+1371000384562,HM,561.31,Cilandak,2019,7,3,0,61.9,0,Pemecahan,0,0,4,Sedang
+1371000385408,HPL,2638.35,Pasar Minggu,1992,34,2,0,78.6,0,Balik Nama,2,0,2,Rendah
+1371000386255,HGB,1585.92,Mampang Prapatan,2000,26,1,0,81.4,1,PTSL,6,0,5,Sedang
+1371000387908,HPL,428.72,Setiabudi,1976,50,3,0,68.8,0,Balik Nama,3,0,5,Sedang
+1371000388502,HM,2929.92,Tebet,2004,22,4,0,61.3,0,Pemecahan,6,0,4,Tinggi
+1371000389469,HP,644.84,Setiabudi,1990,36,1,0,52.3,0,Balik Nama,2,0,3,Rendah
+1371000390691,HGB,1084.98,Pasar Minggu,1973,53,2,0,70.3,0,Balik Nama,3,0,4,Sedang
+1371000391702,HM,1896.76,Kebayoran Baru,1969,57,6,0,55.3,1,Penggabungan,0,0,9,Tinggi
+1371000392542,HGB,2642.76,Pancoran,1984,42,2,0,68.2,0,Balik Nama,6,0,4,Sedang
+1371000393897,HGB,3301.64,Mampang Prapatan,1995,31,0,0,76.1,0,Hak Tanggungan,2,0,1,Rendah
+1371000394366,HM,1823.31,Pancoran,1977,49,2,0,88.1,0,Pengecekan Sertifikat,0,0,3,Rendah
+1371000395882,HM,2289.01,Jagakarsa,1975,51,4,0,50.7,1,Pemecahan,1,0,8,Tinggi
+1371000396880,HGU,29473.66,Kebayoran Lama,1976,50,6,0,70.8,0,Pengecekan Sertifikat,5,1,9,Tinggi
+1371000397108,HM,508.76,Kebayoran Lama,1978,48,3,0,53.6,1,Balik Nama,6,0,8,Tinggi
+1371000398778,HM,1692.76,Setiabudi,2006,20,0,0,67.8,0,Pengecekan Sertifikat,7,0,2,Rendah
+1371000399242,HM,2450.35,Jagakarsa,1991,35,4,0,70.6,0,Roya,1,0,4,Sedang
+1371000400536,HM,525.21,Pesanggrahan,1989,37,6,0,35.9,0,Hak Tanggungan,4,0,6,Sedang
+1371000401925,HP,662.66,Cilandak,1970,56,5,0,59.3,0,Roya,3,0,5,Sedang
+1371000402275,HGB,195.17,Pasar Minggu,1994,32,5,0,78.1,0,PTSL,5,0,3,Rendah
+1371000403605,HM,1597.67,Setiabudi,2020,6,4,0,88.7,0,Penggabungan,5,0,3,Rendah
+1371000404799,HPL,624.31,Tebet,2006,20,1,1,97.2,0,Balik Nama,0,0,5,Sedang
+1371000405531,HP,2186.52,Jagakarsa,1988,38,4,0,78.5,0,Pemecahan,1,0,3,Rendah
+1371000406170,HM,2888.53,Pancoran,1979,47,5,0,60.8,0,Peralihan Hak,4,0,5,Sedang
+1371000407158,HGU,33254.14,Kebayoran Baru,1982,44,2,0,77.5,0,Hak Tanggungan,4,1,6,Sedang
+1371000408565,HM,1964.84,Setiabudi,1961,65,4,0,58.3,0,Roya,7,0,5,Sedang
+1371000409122,HPL,674.91,Pesanggrahan,1961,65,4,0,69.0,0,Balik Nama,6,0,5,Sedang
+1371000410113,HGB,1919.27,Setiabudi,2008,18,0,0,73.9,0,Balik Nama,0,0,2,Rendah
+1371000411957,HGB,356.18,Pesanggrahan,2013,13,3,0,60.1,0,Roya,4,0,4,Sedang
+1371000412579,HM,1330.31,Pancoran,2021,5,0,0,63.8,0,Hak Tanggungan,3,0,2,Rendah
+1371000413525,HP,2843.02,Pesanggrahan,1999,27,3,1,90.8,1,Peralihan Hak,3,0,9,Tinggi
+1371000414190,HM,1626.14,Mampang Prapatan,2018,8,2,0,63.4,0,Pemecahan,0,0,3,Rendah
+1371000415806,HM,514.57,Pesanggrahan,1986,40,2,1,70.9,1,PTSL,6,0,10,Tinggi
+1371000416558,HM,1376.83,Tebet,1976,50,7,0,80.7,1,Roya,1,0,8,Tinggi
+1371000417297,HGB,168.47,Mampang Prapatan,1975,51,3,0,76.0,0,Balik Nama,7,0,4,Sedang
+1371000418776,HM,2640.19,Jagakarsa,1974,52,2,0,67.8,0,Balik Nama,7,0,4,Sedang
+1371000419313,HP,2088.16,Setiabudi,2006,20,2,0,68.3,0,Roya,6,0,3,Rendah
+1371000420552,HGB,1594.28,Pancoran,1960,66,4,0,63.4,0,Penggabungan,0,0,5,Sedang
+1371000421603,HM,1607.07,Kebayoran Lama,2019,7,0,0,82.7,0,Pemecahan,3,0,1,Rendah
+1371000422350,HM,2024.97,Pasar Minggu,2008,18,2,0,76.2,0,PTSL,0,0,2,Rendah
+1371000423887,HM,2359.43,Setiabudi,1983,43,4,0,82.3,0,Roya,4,0,4,Sedang
+1371000424732,HGB,3001.82,Pancoran,2004,22,5,0,58.6,1,Balik Nama,6,0,7,Sedang
+1371000425359,HGU,73941.59,Mampang Prapatan,1968,58,0,0,75.2,0,Pemecahan,4,1,5,Sedang
+1371000426240,HM,387.64,Tebet,1987,39,1,0,57.8,0,Pemecahan,0,0,3,Rendah
+1371000427395,HGU,70725.47,Mampang Prapatan,1966,60,3,1,62.5,1,Roya,2,1,15,Tinggi
+1371000428518,HM,1426.78,Jagakarsa,1967,59,1,1,73.4,1,Roya,1,0,11,Tinggi
+1371000429595,HGU,76948.2,Jagakarsa,1960,66,4,0,79.9,0,Pemecahan,3,1,7,Sedang
+1371000430459,HP,1262.9,Cilandak,2010,16,1,0,73.6,0,Pemecahan,2,0,3,Rendah
+1371000431135,HGB,4519.58,Cilandak,2006,20,3,0,87.6,0,PTSL,6,0,3,Rendah
+1371000432707,HGB,4173.67,Pancoran,2016,10,0,0,92.2,0,Penggabungan,1,0,0,Rendah
+1371000433440,HGU,35634.02,Tebet,2021,5,4,1,86.3,1,Roya,2,1,13,Tinggi
+1371000434401,HM,1817.48,Pasar Minggu,2020,6,3,0,61.8,0,Pemecahan,1,0,4,Sedang
+1371000435600,HM,1196.18,Kebayoran Baru,2022,4,0,0,90.9,0,Peralihan Hak,7,0,0,Rendah
+1371000436850,HM,1545.38,Pasar Minggu,1960,66,2,0,56.7,1,Balik Nama,2,0,7,Sedang
+1371000437104,HM,976.88,Kebayoran Lama,2009,17,0,0,87.9,0,Pemecahan,7,0,1,Rendah
+1371000438963,HGB,1552.3,Pancoran,2005,21,0,0,74.9,0,Hak Tanggungan,5,0,2,Rendah
+1371000439673,HGB,1578.75,Tebet,1970,56,6,0,78.3,0,Pengecekan Sertifikat,2,0,5,Sedang
+1371000440591,HP,1509.94,Setiabudi,1968,58,3,0,62.7,0,Hak Tanggungan,4,0,5,Sedang
+1371000441145,HM,2737.11,Pesanggrahan,2021,5,4,0,82.6,0,Pengecekan Sertifikat,0,0,3,Rendah
+1371000442739,HGB,4401.78,Setiabudi,2015,11,1,0,65.0,0,Hak Tanggungan,7,0,3,Rendah
+1371000443747,HM,2447.77,Pancoran,1980,46,5,0,41.8,0,PTSL,7,0,6,Tinggi
+1371000444603,HM,715.55,Pesanggrahan,1964,62,5,0,68.3,0,Pemecahan,2,0,5,Sedang
+1371000445820,HGB,2344.49,Pesanggrahan,1981,45,3,0,60.6,0,Balik Nama,1,0,5,Sedang
+1371000446853,HPL,2085.78,Pasar Minggu,1960,66,6,0,71.8,0,Pengecekan Sertifikat,3,0,6,Sedang
+1371000447854,HGB,2497.86,Setiabudi,2003,23,4,0,86.4,0,Balik Nama,6,0,3,Rendah
+1371000448393,HM,2066.95,Jagakarsa,1983,43,4,0,75.9,0,Pemecahan,5,0,4,Sedang
+1371000449705,HGB,199.27,Jagakarsa,1963,63,4,0,78.4,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000450151,HM,921.17,Kebayoran Lama,2021,5,2,0,91.8,0,Pengecekan Sertifikat,0,0,1,Rendah
+1371000451604,HP,889.72,Pasar Minggu,2012,14,4,0,82.5,0,Pengecekan Sertifikat,1,0,3,Rendah
+1371000452231,HGB,3301.68,Tebet,2016,10,5,0,53.7,0,Balik Nama,6,0,4,Sedang
+1371000453376,HM,856.97,Mampang Prapatan,2022,4,4,0,70.2,0,Pemecahan,2,0,4,Tinggi
+1371000454708,HM,2018.52,Pasar Minggu,1960,66,5,0,74.4,0,Penggabungan,7,0,5,Sedang
+1371000455481,HM,2252.85,Pasar Minggu,2008,18,0,0,68.7,0,PTSL,2,0,2,Rendah
+1371000456876,HPL,1442.51,Cilandak,2009,17,2,0,70.5,0,Peralihan Hak,7,0,3,Rendah
+1371000457178,HM,2185.21,Setiabudi,2009,17,0,0,70.7,0,Balik Nama,7,0,2,Rendah
+1371000458973,HGB,320.21,Kebayoran Lama,1976,50,1,0,65.2,0,Pengecekan Sertifikat,5,0,4,Sedang
+1371000459735,HGB,4140.06,Mampang Prapatan,1984,42,4,0,60.1,0,Penggabungan,1,0,5,Sedang
+1371000460487,HGB,2162.47,Pasar Minggu,2018,8,2,0,86.6,0,Roya,0,0,2,Rendah
+1371000461122,HM,2229.59,Jagakarsa,1964,62,3,0,66.5,0,Roya,1,0,5,Sedang
+1371000462137,HP,2159.62,Kebayoran Baru,2000,26,5,0,81.8,0,Pemecahan,5,0,3,Rendah
+1371000463471,HM,836.49,Jagakarsa,2009,17,4,0,63.1,0,Peralihan Hak,5,0,4,Sedang
+1371000464614,HGB,957.09,Mampang Prapatan,2010,16,2,0,90.7,0,Balik Nama,7,0,1,Rendah
+1371000465555,HGB,841.41,Setiabudi,1997,29,2,0,86.6,0,Roya,7,0,2,Rendah
+1371000466367,HGB,911.1,Pesanggrahan,2008,18,4,0,61.2,0,Balik Nama,2,0,4,Sedang
+1371000467684,HP,2221.14,Mampang Prapatan,2017,9,1,0,68.0,0,Hak Tanggungan,3,0,3,Rendah
+1371000468652,HM,2864.2,Setiabudi,2008,18,5,0,59.2,1,Pengecekan Sertifikat,6,0,7,Sedang
+1371000469408,HM,2605.41,Tebet,1967,59,6,0,85.7,0,Hak Tanggungan,6,0,5,Sedang
+1371000470392,HM,1234.48,Cilandak,1975,51,4,0,58.9,0,Roya,2,0,5,Sedang
+1371000471498,HM,1841.26,Pasar Minggu,1979,47,2,0,45.2,1,Pengecekan Sertifikat,0,0,8,Tinggi
+1371000472768,HM,2975.72,Setiabudi,1981,45,5,0,48.6,0,Balik Nama,0,0,6,Sedang
+1371000473628,HM,1726.89,Setiabudi,1982,44,5,0,34.7,1,PTSL,6,0,9,Tinggi
+1371000474214,HM,389.33,Pesanggrahan,1973,53,0,0,65.9,0,Hak Tanggungan,2,0,3,Rendah
+1371000475929,HM,184.02,Kebayoran Baru,2003,23,1,0,91.9,0,Pemecahan,5,0,1,Rendah
+1371000476281,HM,2381.43,Kebayoran Baru,1966,60,5,0,47.4,1,Balik Nama,6,0,9,Tinggi
+1371000477704,HGB,1265.39,Mampang Prapatan,2009,17,2,0,93.6,0,Hak Tanggungan,7,0,1,Rendah
+1371000478115,HGB,4159.64,Pancoran,2001,25,4,1,51.1,1,Hak Tanggungan,3,0,11,Tinggi
+1371000479328,HM,1075.63,Pesanggrahan,2020,6,2,0,78.8,0,Balik Nama,5,0,2,Rendah
+1371000480607,HM,2284.25,Tebet,1960,66,5,0,65.7,0,Hak Tanggungan,1,0,5,Sedang
+1371000481861,HM,1422.48,Cilandak,1978,48,3,0,70.5,0,Peralihan Hak,7,0,5,Sedang
+1371000482605,HGB,3973.03,Cilandak,2016,10,2,0,94.1,0,Pemecahan,7,0,1,Rendah
+1371000483149,HM,2218.03,Setiabudi,1991,35,0,0,66.6,0,Hak Tanggungan,3,0,2,Rendah
+1371000484959,HM,2923.34,Pasar Minggu,1995,31,2,0,60.6,0,PTSL,2,0,3,Rendah
+1371000485344,HM,2671.09,Setiabudi,1961,65,2,0,68.1,0,Pemecahan,5,0,4,Sedang
+1371000486427,HM,800.91,Jagakarsa,2008,18,4,0,53.6,1,PTSL,3,0,7,Sedang
+1371000487197,HM,1994.22,Pesanggrahan,1975,51,3,0,73.0,0,Pemecahan,5,0,5,Sedang
+1371000488725,HGB,1513.09,Cilandak,2020,6,1,0,72.5,0,Hak Tanggungan,0,0,3,Rendah
+1371000489501,HGB,2714.74,Setiabudi,1983,43,3,0,56.2,0,Roya,2,0,5,Sedang
+1371000490297,HGB,2672.12,Pesanggrahan,1971,55,3,0,81.4,0,Penggabungan,6,0,4,Sedang
+1371000491672,HGB,4267.11,Pasar Minggu,1997,29,4,0,74.8,0,Pengecekan Sertifikat,7,0,4,Sedang
+1371000492276,HGB,4981.02,Kebayoran Lama,1990,36,7,0,84.2,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000493577,HM,523.37,Pasar Minggu,1989,37,0,0,82.4,0,Balik Nama,6,0,1,Rendah
+1371000494696,HGB,1429.8,Pancoran,2019,7,5,0,66.2,0,Penggabungan,0,0,4,Sedang
+1371000495829,HM,86.12,Cilandak,1982,44,3,0,80.5,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371000496724,HM,1353.83,Kebayoran Lama,1985,41,5,0,84.2,1,Roya,2,0,7,Sedang
+1371000497610,HGB,2520.16,Pesanggrahan,1999,27,0,0,69.8,0,Penggabungan,2,0,2,Rendah
+1371000498130,HM,1153.57,Cilandak,1970,56,5,0,45.6,0,Peralihan Hak,5,0,6,Sedang
+1371000499309,HM,1779.84,Cilandak,2012,14,5,0,88.1,0,PTSL,6,0,3,Rendah
+1371000500619,HGB,192.37,Kebayoran Baru,1974,52,1,0,47.3,1,Peralihan Hak,3,0,8,Tinggi
+1371000501582,HP,1014.62,Pesanggrahan,1975,51,5,0,81.8,0,Hak Tanggungan,2,0,4,Sedang
+1371000502579,HP,1758.82,Pasar Minggu,1960,66,0,0,76.9,0,Pemecahan,7,0,2,Rendah
+1371000503761,HM,2638.51,Pasar Minggu,1981,45,7,0,79.4,1,Roya,7,0,8,Tinggi
+1371000504913,HM,2330.34,Tebet,1996,30,4,0,74.9,0,Balik Nama,4,0,4,Sedang
+1371000505552,HGB,2047.62,Pancoran,2004,22,5,0,76.9,0,PTSL,0,0,3,Rendah
+1371000506220,HM,2831.23,Mampang Prapatan,2016,10,5,0,79.6,0,Penggabungan,7,0,3,Rendah
+1371000507497,HGU,94020.96,Tebet,2009,17,1,0,62.7,0,Roya,4,1,6,Sedang
+1371000508327,HM,1786.84,Cilandak,1980,46,4,0,68.1,0,Roya,4,0,5,Sedang
+1371000509575,HM,1747.29,Mampang Prapatan,2012,14,4,0,82.6,0,PTSL,0,0,3,Rendah
+1371000510630,HM,2369.85,Pancoran,1972,54,3,0,92.7,0,Penggabungan,7,0,3,Rendah
+1371000511592,HGU,44877.71,Jagakarsa,1973,53,1,0,95.4,0,Roya,5,1,5,Sedang
+1371000512622,HM,579.14,Kebayoran Baru,1982,44,2,0,79.4,0,Pengecekan Sertifikat,1,0,3,Rendah
+1371000513379,HM,2268.72,Pancoran,1993,33,5,0,66.6,0,Hak Tanggungan,2,0,4,Sedang
+1371000514259,HM,491.04,Mampang Prapatan,1972,54,3,0,79.7,0,Peralihan Hak,2,0,4,Sedang
+1371000515867,HM,1434.86,Jagakarsa,2016,10,2,0,84.3,0,Pengecekan Sertifikat,6,0,2,Rendah
+1371000516460,HM,2208.36,Mampang Prapatan,1977,49,2,0,72.8,0,Roya,3,0,4,Sedang
+1371000517286,HGB,1562.86,Pancoran,1984,42,3,0,50.9,1,Balik Nama,6,0,8,Tinggi
+1371000518994,HM,671.28,Cilandak,1998,28,4,0,53.7,1,Pemecahan,5,0,7,Sedang
+1371000519129,HGU,25437.47,Kebayoran Baru,1987,39,5,0,66.8,0,Balik Nama,2,1,7,Sedang
+1371000520411,HP,2908.48,Kebayoran Baru,1985,41,5,0,49.6,1,Pemecahan,3,0,9,Tinggi
+1371000521766,HM,1373.58,Pesanggrahan,2022,4,5,0,70.7,0,Hak Tanggungan,6,0,4,Sedang
+1371000522469,HM,181.15,Cilandak,1987,39,2,1,51.5,1,Penggabungan,3,0,10,Tinggi
+1371000523857,HGB,4267.75,Cilandak,1967,59,7,0,88.9,0,Penggabungan,5,0,5,Sedang
+1371000524422,HM,1060.18,Pancoran,2006,20,0,0,98.6,0,Penggabungan,0,0,0,Rendah
+1371000525677,HM,2998.49,Tebet,2004,22,0,0,85.1,0,Roya,3,0,1,Rendah
+1371000526484,HPL,942.94,Kebayoran Lama,1973,53,0,0,93.9,0,Peralihan Hak,4,0,1,Rendah
+1371000527521,HPL,127.87,Setiabudi,2013,13,1,0,95.4,0,Roya,2,0,1,Rendah
+1371000528547,HGB,1248.4,Setiabudi,1984,42,7,0,57.7,0,Pengecekan Sertifikat,6,0,6,Sedang
+1371000529976,HM,296.64,Mampang Prapatan,1969,57,1,0,65.4,1,PTSL,1,0,7,Sedang
+1371000530783,HGB,3875.99,Kebayoran Baru,1970,56,5,0,42.5,0,Balik Nama,6,0,6,Sedang
+1371000531433,HGB,1653.89,Setiabudi,2005,21,2,0,63.8,0,Penggabungan,0,0,3,Rendah
+1371000532474,HM,2128.68,Mampang Prapatan,1973,53,2,0,67.1,0,Penggabungan,3,0,4,Sedang
+1371000533464,HGB,2459.25,Setiabudi,1989,37,3,0,53.3,0,PTSL,4,0,4,Sedang
+1371000534761,HM,1373.63,Setiabudi,2006,20,1,0,96.5,0,Pemecahan,2,0,1,Rendah
+1371000535631,HM,556.33,Pasar Minggu,2013,13,1,1,84.5,0,Pengecekan Sertifikat,4,0,6,Sedang
+1371000536580,HM,412.69,Mampang Prapatan,1990,36,3,0,66.2,0,PTSL,7,0,4,Sedang
+1371000537486,HM,1781.84,Pancoran,2017,9,4,0,87.3,0,Peralihan Hak,3,0,3,Rendah
+1371000538458,HM,1541.68,Tebet,1979,47,4,0,80.1,0,Hak Tanggungan,4,0,4,Sedang
+1371000539599,HGU,53424.79,Pesanggrahan,2014,12,1,0,91.1,0,Peralihan Hak,7,1,4,Sedang
+1371000540847,HPL,2682.3,Tebet,1975,51,4,0,61.2,0,Roya,7,0,5,Sedang
+1371000541968,HGB,245.2,Kebayoran Lama,1964,62,4,0,78.5,0,Pemecahan,0,0,4,Sedang
+1371000542154,HGU,37273.12,Pesanggrahan,2005,21,1,0,84.0,0,Peralihan Hak,5,1,5,Tinggi
+1371000543313,HPL,1578.08,Pasar Minggu,2007,19,5,0,87.1,0,Pemecahan,6,0,3,Rendah
+1371000544715,HM,813.56,Pesanggrahan,2018,8,5,0,50.3,0,PTSL,7,0,4,Sedang
+1371000545233,HM,2545.07,Setiabudi,2018,8,3,0,82.2,0,Pengecekan Sertifikat,6,0,3,Rendah
+1371000546648,HM,154.81,Pancoran,1966,60,1,0,74.0,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000547480,HM,1700.55,Pancoran,1999,27,2,0,61.5,0,Pemecahan,6,0,3,Rendah
+1371000548271,HGB,3655.97,Tebet,2004,22,2,0,63.5,0,Roya,6,0,3,Rendah
+1371000549553,HM,875.93,Jagakarsa,1997,29,1,0,60.9,1,Pemecahan,4,0,6,Sedang
+1371000550557,HM,2597.3,Mampang Prapatan,1961,65,3,0,67.2,0,Roya,0,0,5,Sedang
+1371000551741,HM,758.84,Pesanggrahan,1962,64,1,0,49.7,0,Penggabungan,1,0,5,Sedang
+1371000552842,HM,2527.63,Tebet,2002,24,0,0,76.9,0,Penggabungan,2,0,1,Rendah
+1371000553958,HP,281.71,Kebayoran Lama,2013,13,4,0,82.1,0,Pengecekan Sertifikat,6,0,3,Rendah
+1371000554494,HM,521.79,Tebet,1971,55,1,1,67.7,0,PTSL,1,0,8,Tinggi
+1371000555719,HM,1173.9,Pancoran,1962,64,2,0,85.2,0,Roya,5,0,3,Rendah
+1371000556807,HM,2569.46,Pancoran,1985,41,2,0,57.0,0,Balik Nama,1,0,4,Sedang
+1371000557987,HM,476.53,Setiabudi,1979,47,1,0,82.9,0,Balik Nama,6,0,3,Rendah
+1371000558684,HGB,219.97,Pancoran,2021,5,4,0,61.1,0,Pemecahan,0,0,4,Sedang
+1371000559321,HM,727.71,Pesanggrahan,2018,8,5,0,60.8,0,Penggabungan,1,0,4,Sedang
+1371000560407,HM,1384.9,Kebayoran Baru,1995,31,5,0,59.4,1,Balik Nama,0,0,7,Sedang
+1371000561287,HM,1090.57,Kebayoran Lama,2019,7,4,0,86.2,0,Roya,4,0,3,Rendah
+1371000562277,HGU,75939.51,Cilandak,1974,52,1,0,98.6,0,Roya,6,1,5,Sedang
+1371000563375,HGB,4086.28,Kebayoran Baru,2022,4,5,1,91.2,0,Penggabungan,3,0,6,Sedang
+1371000564548,HGB,885.94,Kebayoran Lama,1988,38,5,0,60.6,1,Hak Tanggungan,4,0,7,Sedang
+1371000565807,HGB,3336.86,Pesanggrahan,1990,36,3,0,67.5,0,Hak Tanggungan,5,0,4,Sedang
+1371000566361,HGB,3799.63,Pasar Minggu,1963,63,6,0,74.0,0,PTSL,3,0,6,Sedang
+1371000567267,HM,1530.06,Kebayoran Baru,1971,55,5,0,51.5,0,PTSL,6,0,5,Sedang
+1371000568213,HM,1868.9,Kebayoran Baru,1972,54,5,1,40.6,1,Roya,2,0,13,Tinggi
+1371000569276,HM,2700.11,Pasar Minggu,1990,36,3,0,98.3,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371000570489,HM,2112.97,Mampang Prapatan,1971,55,3,0,86.4,0,Penggabungan,1,0,4,Sedang
+1371000571470,HGU,57970.43,Pasar Minggu,1966,60,1,1,58.5,1,Peralihan Hak,1,1,14,Tinggi
+1371000572458,HM,1953.3,Pasar Minggu,1998,28,1,0,69.6,0,Pemecahan,0,0,3,Rendah
+1371000573385,HGB,1884.55,Kebayoran Lama,2014,12,5,0,59.0,1,Roya,0,0,7,Sedang
+1371000574507,HP,1327.71,Pesanggrahan,1964,62,3,0,61.2,0,Hak Tanggungan,0,0,5,Sedang
+1371000575681,HM,1893.05,Setiabudi,1995,31,7,0,54.8,0,Balik Nama,1,0,5,Sedang
+1371000576140,HP,1358.53,Cilandak,2020,6,1,0,85.9,0,Pemecahan,5,0,2,Rendah
+1371000577900,HGB,487.44,Pesanggrahan,1985,41,3,1,61.3,1,Balik Nama,1,0,12,Tinggi
+1371000578374,HP,2908.29,Pancoran,1971,55,3,0,55.0,0,Hak Tanggungan,4,0,5,Sedang
+1371000579224,HM,2881.6,Jagakarsa,1965,61,0,0,70.3,0,Roya,0,0,3,Rendah
+1371000580257,HM,2471.17,Setiabudi,2018,8,1,0,91.1,0,Pengecekan Sertifikat,6,0,1,Rendah
+1371000581591,HM,1825.19,Pancoran,1985,41,3,0,55.6,0,Balik Nama,2,0,5,Sedang
+1371000582568,HM,2260.53,Setiabudi,1966,60,0,0,78.6,0,Roya,3,0,2,Rendah
+1371000583179,HM,575.24,Setiabudi,2014,12,4,0,71.3,0,PTSL,5,0,4,Sedang
+1371000584548,HP,1463.1,Pasar Minggu,2010,16,3,0,91.5,0,Hak Tanggungan,7,0,2,Rendah
+1371000585299,HGB,3868.4,Kebayoran Lama,2004,22,5,0,67.8,0,Pemecahan,6,0,4,Sedang
+1371000586919,HM,60.31,Pancoran,1965,61,6,0,73.8,0,PTSL,3,0,6,Sedang
+1371000587377,HM,2901.88,Cilandak,1965,61,3,0,51.5,0,Pengecekan Sertifikat,2,0,5,Sedang
+1371000588998,HM,2598.35,Kebayoran Lama,1973,53,6,0,68.4,0,Pemecahan,2,0,6,Sedang
+1371000589620,HM,1565.41,Mampang Prapatan,1970,56,1,0,67.9,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000590966,HP,799.75,Pancoran,1993,33,3,0,79.4,0,Balik Nama,2,0,3,Rendah
+1371000591598,HM,2094.28,Kebayoran Lama,1984,42,5,0,80.5,0,Peralihan Hak,6,0,4,Sedang
+1371000592213,HM,1332.66,Tebet,2008,18,2,0,91.0,0,Roya,2,0,1,Rendah
+1371000593678,HGB,1093.34,Mampang Prapatan,1966,60,6,0,88.6,1,Roya,3,0,8,Tinggi
+1371000594529,HM,2998.58,Cilandak,2005,21,5,0,64.5,0,PTSL,0,0,4,Sedang
+1371000595836,HM,1079.79,Jagakarsa,2018,8,2,0,86.2,0,Penggabungan,2,0,2,Rendah
+1371000596451,HGB,2229.59,Setiabudi,1968,58,3,1,61.3,1,Penggabungan,0,0,12,Tinggi
+1371000597268,HGB,990.9,Cilandak,2001,25,3,0,71.1,0,Pemecahan,3,0,4,Sedang
+1371000598202,HPL,325.37,Pasar Minggu,1992,34,5,0,61.8,0,Peralihan Hak,2,0,4,Sedang
+1371000599768,HGB,2047.14,Pesanggrahan,1965,61,6,0,70.1,0,Pengecekan Sertifikat,7,0,6,Sedang
+1371000600309,HM,101.4,Setiabudi,1978,48,4,0,68.4,0,PTSL,4,0,5,Sedang
+1371000601699,HGB,4622.77,Pancoran,2009,17,1,0,94.8,0,Roya,2,0,1,Rendah
+1371000602220,HP,851.5,Pasar Minggu,2014,12,1,0,82.4,0,Penggabungan,4,0,2,Rendah
+1371000603171,HGB,3293.32,Pesanggrahan,1983,43,5,0,84.8,1,Balik Nama,7,0,7,Sedang
+1371000604738,HPL,2209.87,Setiabudi,1966,60,3,0,83.0,0,Hak Tanggungan,1,0,4,Sedang
+1371000605409,HGB,1676.96,Jagakarsa,1975,51,5,0,91.1,0,Balik Nama,2,0,3,Rendah
+1371000606609,HP,2604.68,Kebayoran Baru,2013,13,5,0,57.4,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371000607124,HM,702.29,Kebayoran Lama,1995,31,5,0,64.9,0,Peralihan Hak,0,0,4,Sedang
+1371000608269,HGB,621.27,Pancoran,1987,39,2,0,88.9,0,Hak Tanggungan,4,0,2,Rendah
+1371000609181,HM,79.81,Pancoran,1960,66,7,0,67.9,1,Roya,1,0,9,Tinggi
+1371000610351,HGB,4334.28,Tebet,2009,17,2,0,60.5,0,Penggabungan,6,0,3,Rendah
+1371000611355,HGB,1587.86,Pasar Minggu,1989,37,4,0,55.9,1,Pengecekan Sertifikat,6,0,7,Sedang
+1371000612436,HPL,1553.02,Kebayoran Lama,1994,32,1,0,71.3,0,Hak Tanggungan,0,0,3,Rendah
+1371000613318,HPL,379.27,Mampang Prapatan,2013,13,3,0,71.5,0,Balik Nama,4,0,4,Sedang
+1371000614510,HM,2956.62,Kebayoran Lama,1995,31,4,0,77.2,0,Balik Nama,1,0,3,Rendah
+1371000615909,HGB,1505.19,Mampang Prapatan,2018,8,0,0,61.8,0,Penggabungan,4,0,2,Rendah
+1371000616177,HGB,766.53,Mampang Prapatan,1995,31,2,0,61.8,0,Penggabungan,4,0,3,Rendah
+1371000617903,HM,2562.37,Pesanggrahan,1981,45,4,0,62.1,0,Penggabungan,7,0,5,Sedang
+1371000618470,HM,772.42,Pasar Minggu,2018,8,1,0,76.3,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371000619619,HM,837.57,Setiabudi,2000,26,0,1,65.8,0,PTSL,4,0,6,Sedang
+1371000620704,HGB,1155.25,Tebet,2007,19,0,0,84.4,0,Pemecahan,7,0,1,Rendah
+1371000621760,HM,856.35,Tebet,1974,52,1,0,71.7,0,PTSL,0,0,4,Sedang
+1371000622948,HPL,58.47,Jagakarsa,2002,24,2,0,99.3,0,Peralihan Hak,2,0,1,Rendah
+1371000623998,HM,1312.35,Pesanggrahan,1995,31,3,0,76.7,0,Penggabungan,5,0,3,Rendah
+1371000624188,HPL,86.98,Pesanggrahan,1966,60,5,1,93.4,1,Pengecekan Sertifikat,0,0,10,Tinggi
+1371000625468,HM,2733.89,Cilandak,1976,50,4,0,48.5,0,PTSL,1,0,6,Sedang
+1371000626584,HGB,4262.36,Pasar Minggu,2017,9,3,0,90.5,0,PTSL,7,0,2,Rendah
+1371000627569,HM,1769.89,Pesanggrahan,1995,31,5,0,67.9,1,Roya,4,0,7,Sedang
+1371000628991,HGB,1056.2,Setiabudi,2008,18,1,0,88.5,0,Balik Nama,0,0,2,Rendah
+1371000629685,HGU,27924.86,Jagakarsa,1970,56,4,0,66.2,0,Peralihan Hak,6,1,8,Tinggi
+1371000630461,HP,2047.9,Kebayoran Baru,1973,53,2,0,68.2,0,Peralihan Hak,4,0,4,Sedang
+1371000631927,HGU,52173.67,Kebayoran Baru,2019,7,5,0,50.8,0,Pemecahan,3,1,7,Sedang
+1371000632757,HM,2648.5,Pesanggrahan,1986,40,2,1,93.1,0,Roya,7,0,5,Sedang
+1371000633816,HM,1759.27,Setiabudi,2015,11,2,0,92.6,0,Roya,2,0,1,Rendah
+1371000634664,HM,2387.78,Cilandak,2010,16,0,0,66.5,0,Balik Nama,3,0,2,Rendah
+1371000635157,HM,825.6,Tebet,1981,45,3,0,77.8,0,PTSL,4,0,4,Sedang
+1371000636972,HGB,1767.78,Pancoran,2019,7,2,0,89.5,0,Roya,1,0,2,Rendah
+1371000637740,HGB,3479.78,Pesanggrahan,2008,18,5,0,70.2,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371000638234,HGB,961.66,Pancoran,1968,58,3,0,69.8,0,PTSL,1,0,5,Sedang
+1371000639326,HP,1188.8,Kebayoran Lama,1966,60,2,0,86.9,0,Hak Tanggungan,2,0,3,Rendah
+1371000640406,HGB,1083.27,Setiabudi,1967,59,6,0,74.4,1,Balik Nama,0,0,9,Tinggi
+1371000641329,HGU,77198.58,Cilandak,2006,20,4,0,87.7,1,Roya,4,1,9,Tinggi
+1371000642658,HM,657.98,Cilandak,1969,57,5,0,65.6,0,Roya,7,0,5,Sedang
+1371000643591,HM,1050.14,Kebayoran Baru,1977,49,4,0,71.0,0,Pengecekan Sertifikat,2,0,5,Sedang
+1371000644290,HGB,1437.41,Setiabudi,1987,39,7,0,43.9,1,Pengecekan Sertifikat,0,0,9,Tinggi
+1371000645725,HP,344.87,Cilandak,1968,58,2,0,89.8,0,Roya,0,0,3,Rendah
+1371000646357,HM,262.39,Pancoran,1980,46,5,0,52.3,1,Roya,1,0,8,Tinggi
+1371000647243,HM,125.83,Setiabudi,2002,24,3,0,93.5,0,Balik Nama,4,0,2,Sedang
+1371000648960,HGB,1619.01,Kebayoran Lama,2021,5,2,0,95.7,0,Pengecekan Sertifikat,3,0,1,Rendah
+1371000649382,HM,968.58,Tebet,1989,37,1,0,66.8,0,Hak Tanggungan,3,0,3,Rendah
+1371000650309,HM,1998.94,Pancoran,2007,19,3,0,83.9,0,Pemecahan,6,0,3,Rendah
+1371000651743,HP,2968.24,Jagakarsa,1993,33,1,0,48.7,0,Penggabungan,3,0,4,Sedang
+1371000652786,HGB,718.58,Tebet,1989,37,4,0,48.7,1,Pemecahan,4,0,8,Tinggi
+1371000653236,HM,1599.03,Mampang Prapatan,1992,34,3,0,74.7,0,Roya,7,0,4,Sedang
+1371000654150,HP,1586.71,Cilandak,2020,6,2,0,63.3,0,Balik Nama,1,0,3,Rendah
+1371000655863,HM,1161.91,Kebayoran Baru,1963,63,1,0,48.7,0,Penggabungan,0,0,5,Sedang
+1371000656553,HP,1819.35,Mampang Prapatan,1992,34,3,0,91.6,0,Balik Nama,1,0,2,Rendah
+1371000657509,HM,2878.43,Tebet,1963,63,4,0,68.1,0,PTSL,1,0,5,Sedang
+1371000658477,HGB,2914.06,Pancoran,2015,11,1,1,74.0,0,Pengecekan Sertifikat,6,0,7,Sedang
+1371000659626,HM,1301.47,Kebayoran Lama,1997,29,5,0,62.2,0,Peralihan Hak,7,0,4,Tinggi
+1371000660705,HM,1030.71,Jagakarsa,1962,64,6,1,75.4,1,Balik Nama,4,0,12,Tinggi
+1371000661172,HP,2656.42,Pasar Minggu,1999,27,2,0,78.9,0,PTSL,1,0,2,Rendah
+1371000662338,HM,450.57,Cilandak,1987,39,2,0,86.7,0,Hak Tanggungan,6,0,2,Rendah
+1371000663958,HM,2556.28,Mampang Prapatan,1962,64,7,0,60.3,0,Pengecekan Sertifikat,7,0,6,Sedang
+1371000664250,HM,802.48,Setiabudi,2021,5,4,0,55.2,1,Peralihan Hak,3,0,7,Sedang
+1371000665915,HGB,2101.73,Cilandak,1983,43,4,0,69.5,0,Hak Tanggungan,5,0,5,Sedang
+1371000666460,HGU,90040.59,Pancoran,1961,65,5,0,43.0,1,PTSL,4,1,12,Tinggi
+1371000667270,HPL,1457.14,Kebayoran Baru,1998,28,0,0,93.1,1,Hak Tanggungan,4,0,3,Rendah
+1371000668634,HM,617.24,Pasar Minggu,1983,43,2,0,54.7,0,Balik Nama,2,0,4,Sedang
+1371000669696,HM,2542.06,Jagakarsa,2001,25,1,0,68.7,0,Hak Tanggungan,2,0,3,Rendah
+1371000670414,HM,1134.15,Jagakarsa,1970,56,4,0,45.1,0,Pengecekan Sertifikat,2,0,6,Sedang
+1371000671813,HGB,1601.75,Mampang Prapatan,2012,14,5,0,57.8,0,Peralihan Hak,2,0,4,Sedang
+1371000672157,HPL,1554.55,Jagakarsa,1986,40,3,0,79.3,1,Pengecekan Sertifikat,6,0,6,Sedang
+1371000673209,HGB,1478.11,Tebet,1986,40,3,0,71.1,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371000674658,HGB,3334.58,Pesanggrahan,2010,16,4,0,83.7,0,Pemecahan,0,0,3,Rendah
+1371000675619,HM,454.73,Pasar Minggu,1994,32,6,0,44.8,0,Pengecekan Sertifikat,0,0,6,Sedang
+1371000676728,HP,1335.28,Cilandak,1960,66,1,0,66.7,0,PTSL,3,0,4,Sedang
+1371000677864,HM,2680.52,Kebayoran Lama,1996,30,1,0,88.8,0,Pemecahan,6,0,2,Rendah
+1371000678936,HM,156.38,Kebayoran Lama,2000,26,1,0,65.1,0,Roya,4,0,3,Rendah
+1371000679555,HM,1399.15,Pancoran,1979,47,4,0,68.3,0,Peralihan Hak,6,0,5,Sedang
+1371000680550,HM,1998.57,Kebayoran Lama,1971,55,3,1,89.1,1,Hak Tanggungan,5,0,11,Tinggi
+1371000681930,HM,2668.75,Pasar Minggu,1963,63,5,0,69.3,0,Balik Nama,5,0,5,Sedang
+1371000682963,HM,1801.67,Jagakarsa,2013,13,2,0,97.4,0,Pemecahan,4,0,1,Rendah
+1371000683142,HM,2482.23,Kebayoran Baru,1960,66,5,0,68.7,0,Penggabungan,0,0,5,Sedang
+1371000684554,HGB,4984.86,Pesanggrahan,1996,30,4,0,62.2,0,Roya,1,0,4,Sedang
+1371000685926,HM,1090.79,Mampang Prapatan,2012,14,0,0,96.8,0,Balik Nama,5,0,0,Rendah
+1371000686145,HM,2829.29,Setiabudi,1982,44,5,0,48.7,1,Penggabungan,2,0,9,Tinggi
+1371000687978,HPL,2663.63,Pesanggrahan,1972,54,5,0,67.1,0,Roya,5,0,5,Sedang
+1371000688773,HGB,4297.22,Kebayoran Baru,2005,21,0,0,90.6,0,Pemecahan,2,0,0,Rendah
+1371000689240,HM,1452.69,Tebet,1999,27,2,0,94.9,0,Pemecahan,0,0,1,Rendah
+1371000690676,HM,1380.65,Jagakarsa,1960,66,7,0,89.3,1,Pemecahan,5,0,8,Tinggi
+1371000691487,HP,223.43,Kebayoran Baru,1996,30,5,0,58.5,0,Roya,7,0,4,Sedang
+1371000692400,HM,2682.51,Pesanggrahan,1960,66,2,1,77.4,0,Roya,3,0,7,Sedang
+1371000693658,HM,2463.54,Mampang Prapatan,1985,41,5,0,58.1,1,PTSL,1,0,8,Tinggi
+1371000694760,HP,1395.94,Pancoran,1979,47,0,0,73.8,0,Pengecekan Sertifikat,3,0,3,Rendah
+1371000695903,HM,874.35,Pasar Minggu,2012,14,3,0,88.0,0,Penggabungan,7,0,3,Rendah
+1371000696475,HGB,2061.04,Pasar Minggu,2021,5,3,0,67.3,0,Roya,2,0,4,Rendah
+1371000697243,HGB,2444.62,Cilandak,2003,23,2,0,93.3,0,Roya,0,0,1,Rendah
+1371000698876,HGB,2672.06,Cilandak,2006,20,1,0,78.5,0,Pengecekan Sertifikat,6,0,2,Rendah
+1371000699400,HM,1692.18,Cilandak,1961,65,6,0,56.8,0,PTSL,1,0,6,Sedang
+1371000700782,HM,740.61,Pancoran,1964,62,2,0,91.3,0,PTSL,0,0,2,Rendah
+1371000701817,HM,1887.87,Setiabudi,2008,18,1,0,86.3,1,Pemecahan,5,0,5,Sedang
+1371000702152,HM,2938.73,Kebayoran Lama,1986,40,3,0,81.5,0,Hak Tanggungan,2,0,3,Rendah
+1371000703468,HP,411.07,Tebet,1991,35,3,0,47.6,0,Hak Tanggungan,1,0,5,Sedang
+1371000704176,HM,1402.53,Pancoran,2003,23,1,0,68.0,0,Hak Tanggungan,0,0,3,Rendah
+1371000705643,HGB,1555.0,Tebet,1981,45,3,0,52.5,0,Pengecekan Sertifikat,1,0,5,Sedang
+1371000706814,HGB,523.59,Pancoran,2002,24,5,0,65.1,0,PTSL,1,0,4,Sedang
+1371000707603,HGB,2196.68,Pasar Minggu,2005,21,4,0,70.4,0,Penggabungan,0,0,4,Sedang
+1371000708391,HM,1837.63,Kebayoran Baru,1975,51,1,0,68.3,0,Hak Tanggungan,2,0,4,Sedang
+1371000709974,HM,514.17,Kebayoran Baru,2003,23,2,0,87.6,0,Roya,6,0,2,Rendah
+1371000710176,HPL,506.44,Mampang Prapatan,1970,56,5,0,56.5,1,Roya,3,0,8,Tinggi
+1371000711227,HGB,1305.05,Pancoran,1979,47,4,0,67.5,0,Pengecekan Sertifikat,0,0,5,Sedang
+1371000712429,HGU,28718.69,Pasar Minggu,2009,17,4,0,96.1,0,PTSL,7,1,5,Sedang
+1371000713952,HP,1909.48,Mampang Prapatan,2021,5,2,0,67.4,0,PTSL,5,0,3,Rendah
+1371000714904,HGB,2877.95,Tebet,1964,62,2,0,84.2,0,Penggabungan,7,0,3,Rendah
+1371000715607,HM,2525.55,Pasar Minggu,2000,26,3,0,61.8,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371000716956,HGB,1789.35,Kebayoran Lama,1995,31,0,0,70.6,0,Pemecahan,3,0,2,Rendah
+1371000717912,HM,2529.7,Tebet,1998,28,4,0,87.3,0,PTSL,4,0,3,Tinggi
+1371000718627,HGB,2582.39,Cilandak,2009,17,5,0,58.7,1,PTSL,0,0,7,Sedang
+1371000719206,HPL,1375.9,Pasar Minggu,1964,62,4,0,63.5,0,Hak Tanggungan,3,0,5,Sedang
+1371000720908,HM,1211.02,Tebet,2006,20,2,0,95.1,0,PTSL,3,0,1,Sedang
+1371000721676,HM,1168.14,Pasar Minggu,1977,49,6,0,44.0,0,Hak Tanggungan,2,0,7,Sedang
+1371000722226,HM,1284.26,Pancoran,1969,57,5,0,68.7,0,Balik Nama,6,0,5,Sedang
+1371000723855,HPL,431.46,Setiabudi,1988,38,4,1,68.7,0,Penggabungan,7,0,8,Tinggi
+1371000724458,HM,1300.68,Kebayoran Lama,1961,65,6,0,48.9,0,Pengecekan Sertifikat,3,0,7,Sedang
+1371000725807,HM,1198.86,Kebayoran Lama,1999,27,1,0,89.7,0,Pemecahan,6,0,2,Rendah
+1371000726335,HM,151.99,Kebayoran Lama,1995,31,4,0,52.4,0,Roya,1,0,4,Sedang
+1371000727108,HM,861.64,Pesanggrahan,1992,34,4,0,57.2,0,Roya,7,0,4,Tinggi
+1371000728507,HM,2268.13,Pesanggrahan,1961,65,4,0,73.1,1,Hak Tanggungan,5,0,8,Tinggi
+1371000729506,HM,1754.94,Kebayoran Baru,2008,18,0,0,79.7,0,PTSL,5,0,1,Rendah
+1371000730876,HM,2428.19,Tebet,1962,64,6,1,74.3,0,Balik Nama,4,0,10,Tinggi
+1371000731203,HM,1650.93,Setiabudi,1976,50,3,0,58.1,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371000732920,HM,2569.55,Tebet,1984,42,6,0,39.0,1,Pemecahan,4,0,10,Tinggi
+1371000733237,HM,2398.4,Pasar Minggu,2004,22,4,0,75.8,0,Peralihan Hak,7,0,3,Rendah
+1371000734940,HM,339.94,Pesanggrahan,1985,41,2,0,79.1,0,Pengecekan Sertifikat,5,0,3,Rendah
+1371000735734,HGB,3755.13,Pancoran,2011,15,2,1,71.0,1,Balik Nama,3,0,10,Tinggi
+1371000736423,HM,93.5,Kebayoran Baru,2018,8,0,0,89.9,0,PTSL,1,0,1,Sedang
+1371000737959,HM,1810.67,Pesanggrahan,2008,18,2,1,80.2,0,Hak Tanggungan,7,0,6,Sedang
+1371000738422,HM,2387.91,Pesanggrahan,1962,64,1,0,57.0,0,Peralihan Hak,0,0,4,Sedang
+1371000739670,HM,1029.09,Pasar Minggu,2008,18,5,0,90.6,0,Penggabungan,0,0,2,Rendah
+1371000740114,HM,1815.78,Pesanggrahan,1972,54,3,0,70.2,0,Pengecekan Sertifikat,0,0,5,Sedang
+1371000741192,HM,1118.26,Kebayoran Lama,2015,11,1,0,80.3,1,Balik Nama,0,0,5,Sedang
+1371000742417,HP,228.81,Kebayoran Lama,2021,5,4,0,84.2,0,Roya,1,0,3,Rendah
+1371000743319,HM,74.96,Kebayoran Baru,1965,61,1,0,69.5,0,Pemecahan,3,0,4,Sedang
+1371000744304,HM,329.84,Jagakarsa,1966,60,5,0,89.4,0,Balik Nama,2,0,4,Sedang
+1371000745440,HM,340.31,Jagakarsa,2003,23,0,0,92.7,1,Peralihan Hak,3,0,3,Rendah
+1371000746647,HM,1852.12,Tebet,1969,57,0,0,72.3,0,Hak Tanggungan,3,0,3,Rendah
+1371000747212,HM,1601.3,Kebayoran Lama,2021,5,1,0,78.6,0,Pengecekan Sertifikat,3,0,2,Rendah
+1371000748776,HGB,4357.54,Jagakarsa,1994,32,3,0,85.4,0,Roya,0,0,3,Rendah
+1371000749862,HGU,8128.92,Mampang Prapatan,1996,30,4,0,90.4,0,Pengecekan Sertifikat,4,1,5,Sedang
+1371000750851,HM,99.64,Kebayoran Baru,2014,12,5,0,62.6,0,Penggabungan,2,0,4,Sedang
+1371000751274,HM,849.4,Kebayoran Baru,1973,53,4,0,48.0,1,PTSL,4,0,9,Tinggi
+1371000752891,HM,2343.31,Jagakarsa,1995,31,4,0,53.9,0,Pemecahan,0,0,4,Sedang
+1371000753216,HM,2734.43,Pancoran,2022,4,3,0,95.2,0,Peralihan Hak,6,0,2,Rendah
+1371000754196,HGB,4628.21,Pasar Minggu,1961,65,2,0,85.0,0,Balik Nama,5,0,3,Rendah
+1371000755752,HM,290.38,Tebet,1971,55,1,0,82.1,0,Roya,2,0,3,Rendah
+1371000756783,HM,2406.25,Kebayoran Lama,1969,57,5,0,58.7,1,PTSL,2,0,8,Tinggi
+1371000757214,HP,2661.25,Kebayoran Lama,1981,45,4,0,80.5,0,Peralihan Hak,2,0,4,Sedang
+1371000758473,HM,1270.3,Pesanggrahan,1968,58,3,0,52.1,0,PTSL,7,0,5,Sedang
+1371000759468,HM,767.9,Kebayoran Lama,1970,56,0,0,59.9,0,Hak Tanggungan,5,0,3,Rendah
+1371000760749,HGB,2558.14,Mampang Prapatan,2013,13,2,0,75.1,0,Hak Tanggungan,3,0,2,Rendah
+1371000761563,HM,1793.69,Kebayoran Lama,1989,37,5,0,66.0,1,Peralihan Hak,5,0,7,Sedang
+1371000762640,HM,2734.11,Pasar Minggu,1982,44,3,0,76.0,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000763172,HM,2049.77,Kebayoran Baru,1986,40,3,0,68.3,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371000764978,HP,985.88,Jagakarsa,2021,5,4,0,61.8,0,Roya,4,0,4,Sedang
+1371000765599,HM,1946.52,Pasar Minggu,1990,36,1,0,72.3,1,Peralihan Hak,2,0,6,Sedang
+1371000766701,HM,2504.6,Tebet,1989,37,6,0,57.3,1,Peralihan Hak,5,0,8,Tinggi
+1371000767531,HM,1453.7,Pesanggrahan,2018,8,4,0,66.5,0,PTSL,0,0,4,Sedang
+1371000768321,HM,2468.26,Kebayoran Baru,1962,64,2,0,59.2,0,Hak Tanggungan,3,0,4,Sedang
+1371000769700,HGB,3576.12,Pasar Minggu,1990,36,5,0,56.8,1,Penggabungan,7,0,7,Sedang
+1371000770359,HM,1078.09,Pesanggrahan,2007,19,0,0,71.1,0,Pemecahan,6,0,2,Rendah
+1371000771297,HGB,2046.94,Pesanggrahan,1992,34,1,0,69.7,0,Balik Nama,0,0,3,Rendah
+1371000772596,HGB,121.56,Pasar Minggu,2014,12,0,0,78.2,0,Peralihan Hak,4,0,1,Rendah
+1371000773420,HGU,9643.16,Setiabudi,2015,11,3,0,72.0,0,Hak Tanggungan,5,1,7,Sedang
+1371000774904,HM,1573.35,Pesanggrahan,1981,45,7,0,74.5,0,Roya,4,0,6,Sedang
+1371000775693,HP,1186.26,Kebayoran Baru,2011,15,3,0,63.4,0,PTSL,2,0,4,Sedang
+1371000776435,HGB,2209.99,Kebayoran Baru,1975,51,6,0,75.0,0,Penggabungan,5,0,5,Sedang
+1371000777132,HM,1666.42,Kebayoran Lama,1975,51,0,0,61.2,0,Balik Nama,3,0,3,Rendah
+1371000778406,HGB,1450.76,Kebayoran Baru,2021,5,5,0,96.5,0,Hak Tanggungan,7,0,2,Rendah
+1371000779204,HP,2182.57,Kebayoran Baru,1960,66,1,0,59.5,0,Roya,6,0,4,Sedang
+1371000780297,HM,1172.96,Cilandak,1982,44,5,0,61.3,0,Hak Tanggungan,7,0,5,Sedang
+1371000781354,HP,1183.23,Mampang Prapatan,1999,27,4,0,70.6,0,Pengecekan Sertifikat,3,0,4,Sedang
+1371000782686,HM,1870.07,Pasar Minggu,1986,40,6,0,80.4,1,Roya,5,0,7,Sedang
+1371000783195,HGB,2968.02,Kebayoran Lama,2013,13,5,0,91.8,0,Roya,1,0,2,Tinggi
+1371000784245,HPL,1983.3,Pesanggrahan,1975,51,5,0,49.7,0,Pengecekan Sertifikat,6,0,6,Sedang
+1371000785135,HM,1539.67,Kebayoran Lama,1994,32,5,0,63.1,0,Hak Tanggungan,6,0,4,Sedang
+1371000786924,HGU,70250.71,Cilandak,1967,59,4,0,77.2,0,Roya,6,1,7,Sedang
+1371000787987,HM,2171.8,Pancoran,1973,53,4,0,94.9,0,Pemecahan,0,0,3,Rendah
+1371000788368,HGB,770.48,Kebayoran Lama,1970,56,6,0,50.3,1,Balik Nama,3,0,9,Tinggi
+1371000789509,HGB,3454.3,Cilandak,2006,20,3,0,82.3,0,PTSL,2,0,3,Rendah
+1371000790370,HM,1155.67,Cilandak,1972,54,4,0,70.3,0,Roya,7,0,5,Sedang
+1371000791579,HM,1014.76,Kebayoran Baru,2002,24,2,0,91.2,0,Pemecahan,4,0,1,Rendah
+1371000792595,HM,2157.31,Mampang Prapatan,1981,45,3,0,86.9,0,Hak Tanggungan,4,0,4,Sedang
+1371000793329,HM,1766.32,Kebayoran Baru,1995,31,2,0,81.9,0,PTSL,3,0,2,Rendah
+1371000794679,HM,1913.81,Pancoran,2015,11,2,0,76.6,0,Penggabungan,0,0,2,Rendah
+1371000795106,HM,1688.79,Pancoran,2014,12,2,0,86.0,0,Roya,4,0,2,Rendah
+1371000796679,HM,2329.44,Tebet,1960,66,4,0,65.5,0,Pemecahan,4,0,5,Sedang
+1371000797774,HM,610.62,Setiabudi,2009,17,5,0,59.4,0,Hak Tanggungan,3,0,4,Sedang
+1371000798147,HGB,4228.98,Tebet,2020,6,4,0,78.8,0,PTSL,5,0,3,Rendah
+1371000799750,HGB,3814.21,Pancoran,2002,24,4,0,78.5,0,Pengecekan Sertifikat,3,0,3,Rendah
+1371000800763,HGB,2240.57,Kebayoran Lama,1971,55,5,1,50.1,1,Pemecahan,5,0,12,Tinggi
+1371000801974,HM,2008.78,Kebayoran Baru,2001,25,5,0,86.2,1,Peralihan Hak,2,0,6,Sedang
+1371000802824,HP,1504.56,Mampang Prapatan,2000,26,5,0,69.1,1,PTSL,6,0,7,Sedang
+1371000803118,HGB,2366.89,Pasar Minggu,2001,25,0,0,62.8,0,Hak Tanggungan,7,0,2,Rendah
+1371000804173,HM,2660.66,Mampang Prapatan,1987,39,5,0,75.3,0,Hak Tanggungan,3,0,3,Rendah
+1371000805223,HM,2329.84,Kebayoran Baru,1993,33,3,0,71.1,1,PTSL,0,0,7,Sedang
+1371000806622,HGB,2102.14,Kebayoran Baru,2001,25,5,0,68.5,0,Penggabungan,5,0,4,Sedang
+1371000807740,HM,2852.66,Tebet,1989,37,3,0,59.2,1,PTSL,7,0,7,Sedang
+1371000808691,HM,1301.88,Mampang Prapatan,2008,18,0,1,83.1,0,Pemecahan,5,0,5,Sedang
+1371000809396,HPL,2374.82,Setiabudi,2004,22,1,0,60.3,0,Peralihan Hak,2,0,3,Rendah
+1371000810280,HM,545.41,Setiabudi,1979,47,2,0,78.5,0,Pemecahan,4,0,3,Rendah
+1371000811157,HM,893.09,Tebet,1998,28,1,0,70.7,0,Roya,2,0,3,Rendah
+1371000812436,HPL,1047.35,Jagakarsa,2007,19,0,0,94.8,0,Penggabungan,6,0,0,Rendah
+1371000813370,HGB,4708.99,Pasar Minggu,1990,36,6,0,47.7,0,Roya,5,0,6,Sedang
+1371000814373,HM,1530.32,Jagakarsa,2005,21,2,0,63.9,0,Pemecahan,5,0,3,Rendah
+1371000815178,HP,617.17,Pancoran,1967,59,5,0,51.4,1,PTSL,3,0,8,Sedang
+1371000816361,HP,1920.85,Tebet,1984,42,5,1,62.1,0,Balik Nama,1,0,9,Tinggi
+1371000817853,HM,610.77,Tebet,2004,22,3,0,97.7,0,Pengecekan Sertifikat,4,0,2,Rendah
+1371000818316,HGB,2748.8,Mampang Prapatan,2016,10,2,0,80.8,0,Pengecekan Sertifikat,2,0,2,Rendah
+1371000819888,HM,2908.81,Mampang Prapatan,2000,26,1,0,74.2,0,Peralihan Hak,7,0,3,Rendah
+1371000820177,HM,1991.81,Setiabudi,2001,25,4,0,57.7,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000821672,HGB,1445.78,Mampang Prapatan,1981,45,3,0,63.4,0,Peralihan Hak,6,0,5,Sedang
+1371000822196,HM,1495.17,Pasar Minggu,2004,22,4,0,62.6,0,Balik Nama,6,0,4,Sedang
+1371000823446,HGB,3549.76,Kebayoran Baru,1982,44,0,0,78.2,0,Roya,4,0,2,Rendah
+1371000824957,HGU,98171.96,Pesanggrahan,1963,63,0,0,79.1,0,Peralihan Hak,7,1,5,Sedang
+1371000825791,HM,1697.07,Mampang Prapatan,1975,51,2,0,79.6,0,Roya,5,0,3,Rendah
+1371000826561,HGB,976.73,Mampang Prapatan,1998,28,4,0,85.1,0,Balik Nama,0,0,3,Rendah
+1371000827667,HM,2590.66,Jagakarsa,2020,6,3,0,63.9,0,Roya,3,0,4,Sedang
+1371000828693,HP,1878.91,Jagakarsa,1991,35,1,0,62.4,0,PTSL,6,0,3,Rendah
+1371000829811,HM,2246.84,Cilandak,2014,12,1,0,95.7,0,Pemecahan,6,0,1,Rendah
+1371000830633,HGB,3008.7,Jagakarsa,2009,17,3,0,77.0,0,Roya,1,0,3,Rendah
+1371000831559,HGB,1566.91,Tebet,1995,31,7,0,57.0,0,PTSL,1,0,5,Sedang
+1371000832168,HM,809.54,Mampang Prapatan,2010,16,5,0,82.9,0,PTSL,7,0,3,Rendah
+1371000833961,HGB,3726.72,Setiabudi,1985,41,4,0,44.9,0,Roya,0,0,6,Tinggi
+1371000834608,HGB,1727.84,Setiabudi,1987,39,5,0,75.5,0,Penggabungan,7,0,3,Rendah
+1371000835360,HGB,4150.08,Tebet,2006,20,0,0,75.9,0,Pemecahan,4,0,1,Rendah
+1371000836221,HGB,461.11,Pasar Minggu,2000,26,5,1,82.7,0,Pengecekan Sertifikat,6,0,7,Sedang
+1371000837643,HPL,1926.71,Pesanggrahan,1993,33,2,0,65.1,0,Balik Nama,1,0,3,Rendah
+1371000838803,HM,2950.97,Cilandak,1987,39,3,0,74.2,0,Balik Nama,2,0,4,Sedang
+1371000839826,HM,2692.59,Cilandak,2021,5,4,1,54.0,0,Balik Nama,5,0,8,Tinggi
+1371000840896,HM,2121.21,Jagakarsa,1964,62,7,0,46.2,0,PTSL,1,0,7,Sedang
+1371000841903,HGB,2182.41,Jagakarsa,1963,63,3,0,68.5,0,Hak Tanggungan,0,0,5,Sedang
+1371000842660,HM,2182.34,Cilandak,1990,36,5,0,61.1,0,Balik Nama,4,0,4,Sedang
+1371000843951,HM,1050.79,Tebet,1962,64,1,0,71.5,0,Peralihan Hak,0,0,4,Sedang
+1371000844166,HM,1823.59,Kebayoran Baru,1981,45,1,0,45.2,0,Balik Nama,7,0,5,Rendah
+1371000845455,HP,285.31,Mampang Prapatan,1995,31,3,0,63.4,0,Pemecahan,5,0,4,Sedang
+1371000846534,HM,703.96,Mampang Prapatan,1985,41,5,0,50.3,0,Balik Nama,5,0,5,Sedang
+1371000847728,HGB,3313.99,Setiabudi,1972,54,1,0,75.5,0,Hak Tanggungan,4,0,3,Rendah
+1371000848368,HM,645.36,Pasar Minggu,1977,49,7,0,52.4,0,Balik Nama,4,0,6,Sedang
+1371000849360,HPL,2862.83,Pesanggrahan,1998,28,3,0,65.5,0,Roya,7,0,4,Sedang
+1371000850912,HM,2987.01,Pesanggrahan,2019,7,2,0,83.9,0,Penggabungan,0,0,2,Rendah
+1371000851683,HM,1144.26,Kebayoran Baru,2009,17,2,1,89.8,1,Roya,1,0,9,Tinggi
+1371000852670,HP,2142.23,Kebayoran Baru,1994,32,2,0,86.3,0,Roya,5,0,2,Rendah
+1371000853265,HP,1252.92,Pancoran,1968,58,2,0,58.5,0,Roya,0,0,4,Sedang
+1371000854549,HM,461.55,Kebayoran Baru,1975,51,5,1,66.5,0,Penggabungan,1,0,9,Tinggi
+1371000855478,HM,1043.93,Jagakarsa,1987,39,4,0,69.2,0,Penggabungan,0,0,4,Sedang
+1371000856657,HGB,2368.93,Kebayoran Baru,1975,51,2,0,79.7,0,Pemecahan,0,0,3,Rendah
+1371000857927,HP,1017.83,Setiabudi,2003,23,2,0,68.5,0,Hak Tanggungan,3,0,3,Rendah
+1371000858350,HM,684.31,Kebayoran Baru,1983,43,7,0,65.6,0,Pengecekan Sertifikat,5,0,6,Sedang
+1371000859829,HM,381.42,Kebayoran Baru,2012,14,3,0,79.0,0,Roya,0,0,3,Rendah
+1371000860669,HGB,2576.45,Pasar Minggu,1976,50,2,0,53.4,0,Balik Nama,7,0,4,Sedang
+1371000861546,HGB,4442.47,Cilandak,1991,35,0,0,69.8,0,Peralihan Hak,6,0,2,Rendah
+1371000862954,HGB,1430.05,Jagakarsa,2005,21,4,0,58.4,0,Peralihan Hak,5,0,4,Sedang
+1371000863232,HGB,3898.44,Cilandak,1972,54,3,0,63.9,0,Roya,0,0,5,Sedang
+1371000864709,HM,1608.93,Kebayoran Lama,2007,19,3,0,66.1,0,Pengecekan Sertifikat,4,0,4,Rendah
+1371000865458,HP,1095.81,Tebet,1996,30,1,0,65.1,0,Penggabungan,7,0,3,Rendah
+1371000866713,HP,1576.94,Kebayoran Lama,2000,26,1,0,77.6,0,Peralihan Hak,1,0,2,Rendah
+1371000867224,HGB,1265.53,Mampang Prapatan,1988,38,4,0,38.4,0,PTSL,4,0,5,Sedang
+1371000868761,HM,1963.28,Tebet,2018,8,4,0,80.1,0,Hak Tanggungan,4,0,3,Rendah
+1371000869161,HM,1712.26,Pancoran,2008,18,1,0,71.9,1,Peralihan Hak,5,0,6,Sedang
+1371000870413,HGB,2223.76,Mampang Prapatan,1972,54,5,0,57.2,0,Pengecekan Sertifikat,7,0,5,Sedang
+1371000871914,HM,1723.41,Pancoran,1995,31,6,0,83.8,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371000872668,HPL,1341.82,Jagakarsa,2016,10,1,0,94.8,0,PTSL,0,0,1,Rendah
+1371000873541,HM,1082.92,Kebayoran Lama,1977,49,2,0,63.8,0,Pengecekan Sertifikat,0,0,4,Rendah
+1371000874397,HGB,2644.64,Pesanggrahan,1993,33,2,0,63.0,0,Roya,2,0,3,Rendah
+1371000875180,HP,1525.2,Pancoran,2007,19,5,0,79.8,0,Pemecahan,2,0,3,Rendah
+1371000876199,HM,126.85,Kebayoran Lama,1977,49,3,0,83.5,0,Pemecahan,7,0,4,Rendah
+1371000877744,HM,1018.31,Setiabudi,1992,34,7,0,77.3,1,Balik Nama,4,0,7,Sedang
+1371000878346,HGB,1998.75,Pasar Minggu,1994,32,7,0,50.5,1,Roya,5,0,8,Sedang
+1371000879166,HGB,1880.99,Pasar Minggu,1971,55,4,0,70.8,0,Peralihan Hak,4,0,5,Sedang
+1371000880493,HM,235.53,Pancoran,1971,55,0,0,56.1,0,Balik Nama,7,0,3,Rendah
+1371000881456,HGB,3024.5,Pancoran,1995,31,1,0,89.8,0,Balik Nama,2,0,2,Rendah
+1371000882961,HP,1223.44,Mampang Prapatan,1971,55,3,0,51.0,0,Penggabungan,5,0,5,Sedang
+1371000883307,HM,2415.38,Pesanggrahan,2019,7,2,0,64.3,0,Penggabungan,2,0,3,Rendah
+1371000884340,HM,2815.07,Cilandak,1992,34,1,0,80.6,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371000885248,HM,2873.27,Pesanggrahan,2004,22,5,0,76.9,0,PTSL,7,0,3,Rendah
+1371000886269,HM,1305.5,Kebayoran Lama,1985,41,3,0,68.7,0,Pengecekan Sertifikat,0,0,5,Sedang
+1371000887579,HM,829.77,Kebayoran Lama,1978,48,3,0,74.9,0,Roya,2,0,5,Sedang
+1371000888300,HM,1845.41,Setiabudi,1990,36,6,0,82.0,0,PTSL,3,0,4,Sedang
+1371000889747,HGB,4998.6,Tebet,2004,22,3,0,78.3,0,Peralihan Hak,1,0,3,Rendah
+1371000890834,HM,1885.92,Pancoran,1985,41,5,0,95.7,0,Penggabungan,6,0,3,Rendah
+1371000891537,HPL,999.25,Cilandak,1977,49,0,0,67.7,0,Pemecahan,2,0,3,Rendah
+1371000892315,HM,238.07,Pasar Minggu,1969,57,5,0,47.9,0,Penggabungan,3,0,6,Sedang
+1371000893837,HM,669.51,Kebayoran Lama,1994,32,7,0,88.0,1,Pengecekan Sertifikat,2,0,7,Sedang
+1371000894968,HGB,3490.77,Mampang Prapatan,2002,24,5,0,63.1,0,Penggabungan,7,0,4,Sedang
+1371000895924,HP,415.51,Mampang Prapatan,1993,33,0,0,79.6,0,Roya,3,0,1,Rendah
+1371000896927,HM,2782.54,Jagakarsa,1976,50,2,0,46.6,0,Hak Tanggungan,6,0,5,Sedang
+1371000897825,HM,90.85,Pasar Minggu,1975,51,2,0,44.5,0,Balik Nama,4,0,5,Sedang
+1371000898763,HM,1825.48,Pesanggrahan,1983,43,6,0,28.1,0,Roya,7,0,7,Sedang
+1371000899959,HM,2845.05,Pancoran,1981,45,2,0,75.4,0,PTSL,4,0,3,Rendah
+1371000900405,HM,1112.16,Setiabudi,1972,54,4,0,80.0,0,Roya,7,0,4,Sedang
+1371000901935,HM,1604.94,Setiabudi,2019,7,2,0,76.1,0,Pemecahan,5,0,2,Rendah
+1371000902118,HM,2102.56,Kebayoran Baru,1980,46,5,0,48.6,0,Pemecahan,0,0,6,Sedang
+1371000903848,HM,985.65,Cilandak,1975,51,7,1,45.0,1,Pengecekan Sertifikat,1,0,14,Tinggi
+1371000904400,HPL,1459.07,Setiabudi,1998,28,1,0,73.9,0,Pengecekan Sertifikat,6,0,3,Rendah
+1371000905363,HGB,2903.6,Pasar Minggu,2010,16,4,0,73.4,0,Balik Nama,0,0,4,Sedang
+1371000906707,HM,2248.8,Jagakarsa,1989,37,1,0,77.3,0,Pemecahan,1,0,2,Rendah
+1371000907256,HM,2434.93,Setiabudi,2002,24,1,0,64.1,0,Peralihan Hak,6,0,3,Rendah
+1371000908993,HM,2962.65,Kebayoran Baru,1965,61,1,0,67.8,0,Penggabungan,2,0,4,Sedang
+1371000909753,HM,1142.47,Pasar Minggu,1993,33,4,0,63.3,0,Pemecahan,1,0,4,Sedang
+1371000910117,HGB,690.83,Kebayoran Baru,1964,62,4,0,59.9,0,Pemecahan,1,0,5,Sedang
+1371000911860,HP,1828.21,Cilandak,1968,58,4,0,63.7,0,Roya,2,0,5,Sedang
+1371000912197,HP,2016.48,Pesanggrahan,1997,29,5,0,69.8,0,Balik Nama,6,0,4,Sedang
+1371000913839,HPL,2232.63,Setiabudi,1972,54,3,0,60.7,0,Balik Nama,3,0,5,Sedang
+1371000914830,HPL,2261.71,Jagakarsa,1962,64,3,0,46.1,0,Penggabungan,7,0,6,Sedang
+1371000915678,HPL,2662.95,Tebet,1971,55,1,1,60.3,0,Pengecekan Sertifikat,5,0,8,Tinggi
+1371000916639,HM,1080.5,Kebayoran Baru,2008,18,5,0,85.6,1,Pengecekan Sertifikat,2,0,6,Sedang
+1371000917846,HM,1977.77,Mampang Prapatan,1996,30,2,0,69.9,0,Balik Nama,1,0,3,Rendah
+1371000918864,HM,876.86,Pancoran,1984,42,6,0,92.4,0,Peralihan Hak,7,0,4,Sedang
+1371000919735,HGB,2098.83,Kebayoran Baru,2021,5,3,0,78.7,0,Penggabungan,7,0,3,Rendah
+1371000920253,HM,2265.97,Cilandak,1984,42,5,0,61.7,0,Penggabungan,0,0,5,Sedang
+1371000921698,HGU,5710.88,Setiabudi,2015,11,5,1,89.6,1,PTSL,2,0,11,Rendah
+1371000922281,HGB,1451.23,Kebayoran Lama,1981,45,6,0,45.4,0,PTSL,5,0,7,Tinggi
+1371000923141,HM,1550.72,Mampang Prapatan,1961,65,4,0,51.9,0,PTSL,7,0,5,Sedang
+1371000924236,HM,1034.86,Kebayoran Baru,1966,60,2,1,49.7,0,PTSL,7,0,9,Tinggi
+1371000925513,HM,548.66,Mampang Prapatan,1977,49,1,0,67.0,0,Hak Tanggungan,2,0,4,Sedang
+1371000926966,HM,818.53,Pesanggrahan,1971,55,4,0,45.6,0,Pemecahan,7,0,6,Sedang
+1371000927130,HP,2740.8,Tebet,1969,57,4,0,77.9,0,Roya,5,0,4,Sedang
+1371000928166,HGB,3611.66,Jagakarsa,1984,42,6,0,64.1,0,Penggabungan,3,0,6,Sedang
+1371000929183,HGB,1504.79,Mampang Prapatan,2021,5,1,0,76.6,0,Pemecahan,3,0,2,Rendah
+1371000930271,HM,762.36,Kebayoran Baru,1972,54,3,0,54.0,0,Balik Nama,6,0,5,Sedang
+1371000931586,HM,2183.06,Kebayoran Baru,1974,52,7,0,57.2,1,Roya,6,0,9,Tinggi
+1371000932838,HM,1743.01,Cilandak,2022,4,0,0,93.2,0,Balik Nama,7,0,0,Rendah
+1371000933142,HGB,1329.46,Pesanggrahan,1972,54,3,0,53.2,1,Roya,3,0,8,Tinggi
+1371000934823,HGB,3192.04,Cilandak,2012,14,5,1,84.5,1,Penggabungan,2,0,10,Sedang
+1371000935920,HM,2134.91,Kebayoran Baru,1999,27,1,0,61.1,0,Balik Nama,6,0,3,Rendah
+1371000936171,HP,2721.36,Mampang Prapatan,2018,8,1,0,80.9,0,Roya,2,0,2,Rendah
+1371000937504,HM,1712.24,Kebayoran Baru,1995,31,4,0,37.9,1,Pemecahan,6,0,8,Tinggi
+1371000938832,HP,250.15,Pancoran,1997,29,4,0,87.3,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371000939729,HM,848.94,Pesanggrahan,1974,52,3,0,66.8,0,Hak Tanggungan,4,0,5,Sedang
+1371000940266,HM,2139.25,Pesanggrahan,1996,30,4,0,76.9,0,PTSL,1,0,3,Rendah
+1371000941232,HGU,26135.81,Kebayoran Lama,2002,24,1,0,96.7,0,Balik Nama,1,1,4,Sedang
+1371000942500,HM,1668.23,Jagakarsa,2022,4,2,0,86.0,0,Balik Nama,5,0,2,Rendah
+1371000943861,HM,1809.91,Tebet,1966,60,4,0,39.0,0,Pengecekan Sertifikat,2,0,6,Sedang
+1371000944952,HM,1178.76,Tebet,1969,57,2,0,73.1,0,PTSL,5,0,4,Sedang
+1371000945529,HM,2332.99,Kebayoran Lama,1961,65,4,0,48.3,0,Peralihan Hak,7,0,6,Sedang
+1371000946576,HGB,3016.39,Pancoran,2009,17,4,0,50.3,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371000947602,HP,2157.18,Cilandak,1965,61,5,0,68.6,0,Pemecahan,7,0,5,Sedang
+1371000948540,HP,2160.17,Pasar Minggu,2017,9,1,0,92.5,0,Penggabungan,1,0,1,Rendah
+1371000949682,HM,2676.56,Jagakarsa,1982,44,2,0,73.5,0,PTSL,1,0,4,Rendah
+1371000950346,HM,1806.41,Pesanggrahan,1978,48,6,0,59.5,1,Penggabungan,6,0,9,Tinggi
+1371000951585,HM,2902.86,Jagakarsa,2021,5,0,0,88.2,0,Peralihan Hak,1,0,1,Rendah
+1371000952651,HM,401.62,Kebayoran Baru,2005,21,2,0,78.3,1,Roya,5,0,5,Sedang
+1371000953606,HM,1914.28,Pancoran,1994,32,2,0,56.0,0,PTSL,0,0,3,Rendah
+1371000954976,HP,2164.93,Kebayoran Lama,2016,10,2,0,89.1,0,Hak Tanggungan,0,0,2,Rendah
+1371000955769,HP,1457.8,Kebayoran Lama,2007,19,2,0,74.8,0,Peralihan Hak,1,0,3,Rendah
+1371000956760,HGB,4307.5,Cilandak,2000,26,4,0,60.4,0,Hak Tanggungan,4,0,4,Sedang
+1371000957825,HM,1672.61,Jagakarsa,1980,46,3,0,63.4,0,Peralihan Hak,2,0,5,Sedang
+1371000958574,HM,1126.01,Tebet,2022,4,5,1,84.8,1,PTSL,1,0,10,Tinggi
+1371000959375,HM,2731.92,Tebet,2005,21,5,0,66.2,1,Peralihan Hak,6,0,7,Sedang
+1371000960581,HM,1102.54,Pasar Minggu,2019,7,1,0,69.4,0,Penggabungan,1,0,3,Rendah
+1371000961928,HM,568.34,Cilandak,2020,6,5,0,63.0,0,Penggabungan,0,0,4,Sedang
+1371000962890,HM,1750.35,Tebet,1994,32,2,0,56.0,0,Peralihan Hak,0,0,3,Rendah
+1371000963418,HM,1218.18,Pasar Minggu,1982,44,1,0,81.4,0,Peralihan Hak,7,0,3,Rendah
+1371000964534,HPL,332.9,Kebayoran Baru,2019,7,2,0,81.5,0,Roya,3,0,2,Rendah
+1371000965344,HM,1716.28,Tebet,2022,4,4,0,74.6,0,PTSL,7,0,4,Sedang
+1371000966110,HPL,1636.65,Pancoran,1967,59,7,0,71.8,0,Pemecahan,6,0,6,Sedang
+1371000967379,HM,560.93,Kebayoran Baru,2000,26,3,0,74.1,0,Roya,2,0,4,Sedang
+1371000968190,HGB,252.66,Pesanggrahan,1997,29,4,0,84.0,0,PTSL,6,0,3,Rendah
+1371000969422,HM,1723.71,Pancoran,2007,19,1,0,98.5,0,Hak Tanggungan,3,0,1,Rendah
+1371000970148,HM,2332.16,Mampang Prapatan,2021,5,5,0,83.0,1,Roya,4,0,6,Sedang
+1371000971384,HM,1116.63,Tebet,1975,51,4,0,66.9,0,Pemecahan,4,0,5,Rendah
+1371000972742,HM,783.84,Kebayoran Baru,2021,5,0,0,77.3,0,Roya,6,0,1,Rendah
+1371000973858,HP,2856.1,Setiabudi,2000,26,0,0,93.7,0,Balik Nama,1,0,0,Rendah
+1371000974897,HM,1705.59,Pancoran,1965,61,3,0,43.9,1,Roya,0,0,9,Tinggi
+1371000975604,HGB,2118.68,Cilandak,1992,34,2,0,87.0,0,Hak Tanggungan,5,0,2,Rendah
+1371000976591,HM,2471.1,Jagakarsa,1968,58,2,0,73.7,0,Hak Tanggungan,7,0,4,Sedang
+1371000977969,HM,630.44,Pancoran,2020,6,5,0,69.6,0,PTSL,4,0,4,Sedang
+1371000978599,HM,2368.81,Pasar Minggu,2008,18,1,0,95.7,0,Pengecekan Sertifikat,0,0,1,Rendah
+1371000979175,HM,2130.23,Pancoran,2016,10,3,0,84.2,0,Roya,0,0,3,Rendah
+1371000980941,HPL,2908.0,Pesanggrahan,1997,29,5,0,54.8,1,Balik Nama,4,0,7,Sedang
+1371000981651,HGU,31430.63,Jagakarsa,1984,42,1,0,84.8,0,PTSL,7,1,6,Sedang
+1371000982699,HGB,1622.63,Kebayoran Baru,1986,40,6,0,93.7,1,Roya,4,0,6,Sedang
+1371000983186,HM,2311.03,Setiabudi,2019,7,2,0,85.7,0,Balik Nama,2,0,2,Tinggi
+1371000984522,HM,984.72,Tebet,1969,57,3,0,82.8,0,PTSL,4,0,4,Sedang
+1371000985512,HP,1906.13,Kebayoran Lama,2015,11,5,0,85.9,0,Roya,1,0,3,Rendah
+1371000986832,HM,1813.35,Cilandak,1986,40,5,0,91.2,0,Hak Tanggungan,3,0,2,Rendah
+1371000987444,HM,210.9,Tebet,1997,29,2,0,73.8,0,Hak Tanggungan,7,0,3,Rendah
+1371000988408,HM,65.29,Tebet,2002,24,4,0,71.4,0,Balik Nama,5,0,4,Sedang
+1371000989712,HGB,605.19,Mampang Prapatan,1965,61,7,0,77.4,0,Penggabungan,0,0,5,Sedang
+1371000990113,HGB,133.7,Mampang Prapatan,1969,57,6,0,79.9,0,Penggabungan,1,0,5,Sedang
+1371000991770,HGB,4289.23,Kebayoran Baru,1970,56,6,0,51.6,1,Roya,0,0,9,Tinggi
+1371000992106,HGB,3548.47,Cilandak,2009,17,1,0,67.3,0,Balik Nama,3,0,3,Rendah
+1371000993314,HM,1579.97,Pasar Minggu,1964,62,2,0,60.2,0,Peralihan Hak,1,0,4,Sedang
+1371000994547,HP,2400.83,Pasar Minggu,1998,28,1,0,90.8,0,Roya,7,0,1,Sedang
+1371000995274,HM,2523.02,Setiabudi,1966,60,6,0,81.3,0,PTSL,2,0,5,Sedang
+1371000996131,HGB,925.11,Cilandak,2008,18,4,0,76.1,0,Penggabungan,0,0,3,Rendah
+1371000997477,HM,1204.59,Kebayoran Baru,2021,5,3,0,64.5,0,Hak Tanggungan,3,0,4,Sedang
+1371000998735,HPL,2598.39,Pesanggrahan,1986,40,4,0,58.3,0,PTSL,5,0,4,Sedang
+1371000999317,HM,2239.05,Cilandak,1973,53,5,0,73.7,0,Pengecekan Sertifikat,5,0,5,Sedang
+1371001000346,HM,2242.3,Setiabudi,1988,38,3,0,62.0,0,Roya,7,0,4,Sedang
+1371001001708,HM,2709.64,Cilandak,2003,23,2,0,64.1,0,Hak Tanggungan,2,0,3,Rendah
+1371001002951,HM,1816.06,Tebet,2005,21,4,0,57.9,0,Roya,4,0,4,Sedang
+1371001003565,HM,1609.29,Pancoran,2000,26,0,0,92.3,0,Pemecahan,4,0,0,Rendah
+1371001004602,HGB,314.91,Pancoran,1996,30,5,0,71.4,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371001005843,HM,1390.66,Pasar Minggu,1999,27,1,0,66.9,0,Balik Nama,0,0,3,Rendah
+1371001006159,HP,2444.13,Tebet,1973,53,6,0,42.7,0,PTSL,6,0,7,Sedang
+1371001007982,HM,208.85,Kebayoran Baru,1973,53,4,0,79.9,0,PTSL,3,0,4,Sedang
+1371001008527,HGB,3539.22,Kebayoran Lama,2018,8,5,0,77.0,0,Pengecekan Sertifikat,5,0,3,Rendah
+1371001009439,HM,1608.46,Mampang Prapatan,1996,30,4,0,67.5,0,Peralihan Hak,7,0,4,Sedang
+1371001010655,HGB,1251.23,Pesanggrahan,2014,12,3,0,66.1,0,Hak Tanggungan,1,0,4,Sedang
+1371001011919,HGB,2705.72,Jagakarsa,1999,27,4,0,62.1,0,Roya,6,0,4,Sedang
+1371001012942,HM,66.23,Jagakarsa,1988,38,2,1,73.1,1,Pengecekan Sertifikat,1,0,10,Tinggi
+1371001013798,HPL,2168.54,Kebayoran Baru,1995,31,4,0,69.4,0,Peralihan Hak,5,0,4,Sedang
+1371001014534,HM,767.98,Mampang Prapatan,2003,23,5,0,74.6,1,Pemecahan,1,0,7,Sedang
+1371001015234,HM,2904.28,Jagakarsa,1971,55,0,0,95.3,0,Roya,2,0,1,Rendah
+1371001016271,HGB,2582.07,Jagakarsa,1989,37,4,0,50.6,0,Roya,3,0,4,Rendah
+1371001017851,HGU,13698.18,Setiabudi,2005,21,0,0,94.6,0,PTSL,3,1,3,Rendah
+1371001018212,HM,129.46,Kebayoran Baru,1965,61,4,0,45.2,0,Roya,0,0,6,Sedang
+1371001019532,HM,1682.45,Tebet,1964,62,4,0,63.4,0,Roya,6,0,5,Sedang
+1371001020466,HP,2960.8,Pesanggrahan,1970,56,2,0,81.8,0,Roya,0,0,3,Rendah
+1371001021737,HGB,4215.68,Jagakarsa,1997,29,3,0,96.1,1,Peralihan Hak,7,0,5,Sedang
+1371001022408,HPL,1044.96,Jagakarsa,1975,51,2,0,89.3,0,Pemecahan,1,0,3,Rendah
+1371001023731,HM,1473.98,Kebayoran Baru,1987,39,6,0,63.1,0,Penggabungan,5,0,5,Sedang
+1371001024556,HGB,3211.54,Pancoran,1968,58,3,0,90.1,0,Balik Nama,5,0,3,Rendah
+1371001025896,HM,1590.42,Kebayoran Baru,1975,51,1,0,88.0,0,Peralihan Hak,3,0,3,Rendah
+1371001026267,HP,1819.12,Jagakarsa,1961,65,0,0,51.9,0,PTSL,4,0,3,Rendah
+1371001027784,HM,790.63,Setiabudi,2010,16,2,0,78.6,0,Roya,0,0,2,Rendah
+1371001028748,HGB,3000.81,Kebayoran Baru,1989,37,4,0,74.6,0,PTSL,7,0,4,Sedang
+1371001029841,HM,2704.09,Pesanggrahan,1971,55,5,0,54.3,1,Peralihan Hak,0,0,8,Tinggi
+1371001030540,HGB,136.54,Cilandak,1993,33,4,0,70.5,1,Penggabungan,5,0,7,Sedang
+1371001031388,HGB,4273.04,Kebayoran Baru,2018,8,1,0,79.0,0,Pemecahan,0,0,2,Rendah
+1371001032564,HM,669.26,Mampang Prapatan,2011,15,4,0,56.4,0,Pemecahan,5,0,4,Sedang
+1371001033974,HP,415.46,Setiabudi,2015,11,0,0,68.6,0,PTSL,2,0,2,Rendah
+1371001034275,HM,540.0,Jagakarsa,1985,41,3,0,86.8,0,Pengecekan Sertifikat,3,0,4,Sedang
+1371001035694,HGB,1071.04,Pasar Minggu,1982,44,4,0,35.5,0,Peralihan Hak,0,0,6,Sedang
+1371001036301,HM,352.95,Setiabudi,1979,47,2,1,75.5,1,Peralihan Hak,1,0,10,Tinggi
+1371001037795,HM,2228.67,Kebayoran Baru,1979,47,3,0,59.3,0,Pengecekan Sertifikat,3,0,5,Sedang
+1371001038480,HM,2666.72,Cilandak,2017,9,2,0,75.7,0,Penggabungan,5,0,2,Rendah
+1371001039872,HM,2783.43,Pasar Minggu,1968,58,6,1,65.8,1,Peralihan Hak,4,0,13,Tinggi
+1371001040246,HM,1997.52,Kebayoran Lama,2013,13,1,1,76.3,1,PTSL,2,0,9,Tinggi
+1371001041211,HGB,838.65,Mampang Prapatan,2017,9,5,0,88.3,0,Pemecahan,4,0,3,Rendah
+1371001042954,HGB,1649.54,Jagakarsa,2013,13,3,0,64.0,0,Penggabungan,1,0,4,Sedang
+1371001043402,HGB,2049.96,Pesanggrahan,1999,27,4,0,73.7,0,Penggabungan,4,0,4,Sedang
+1371001044176,HM,2887.77,Pancoran,2013,13,1,1,83.3,1,Balik Nama,4,0,9,Tinggi
+1371001045851,HM,2888.92,Setiabudi,1962,64,2,0,75.7,0,PTSL,1,0,3,Rendah
+1371001046472,HM,1176.66,Kebayoran Lama,2011,15,4,0,55.1,0,Hak Tanggungan,1,0,4,Sedang
+1371001047928,HGB,4170.11,Kebayoran Lama,1992,34,2,0,56.3,0,Pemecahan,4,0,3,Rendah
+1371001048493,HP,1554.53,Pesanggrahan,2020,6,1,1,86.4,0,Roya,4,0,6,Sedang
+1371001049779,HM,910.48,Pasar Minggu,1965,61,7,0,90.3,0,Roya,7,0,4,Sedang
+1371001050620,HGB,1205.06,Cilandak,2018,8,1,0,93.9,0,Roya,3,0,1,Rendah
+1371001051533,HM,702.6,Tebet,1996,30,2,0,93.9,0,Hak Tanggungan,3,0,1,Rendah
+1371001052536,HM,1138.97,Cilandak,1966,60,6,0,57.7,1,PTSL,3,0,9,Tinggi
+1371001053325,HM,1316.64,Tebet,1992,34,5,0,66.5,0,PTSL,6,0,4,Sedang
+1371001054762,HM,418.94,Jagakarsa,1962,64,5,0,84.7,0,Roya,2,0,4,Sedang
+1371001055571,HGB,1445.96,Mampang Prapatan,1965,61,5,0,82.7,0,Hak Tanggungan,3,0,4,Sedang
+1371001056101,HP,2577.36,Setiabudi,1993,33,2,0,75.5,0,PTSL,2,0,2,Rendah
+1371001057457,HM,464.06,Pancoran,2011,15,0,0,92.7,0,Balik Nama,4,0,0,Rendah
+1371001058464,HM,1772.86,Pancoran,1966,60,5,0,82.0,0,Hak Tanggungan,5,0,4,Sedang
+1371001059896,HGB,371.88,Jagakarsa,1976,50,4,0,50.8,0,Pemecahan,3,0,5,Sedang
+1371001060483,HPL,553.08,Kebayoran Baru,1984,42,1,0,52.1,1,Peralihan Hak,2,0,7,Sedang
+1371001061609,HGB,889.84,Mampang Prapatan,1994,32,5,1,84.0,1,Roya,5,0,10,Tinggi
+1371001062174,HM,856.36,Kebayoran Lama,1960,66,7,0,58.6,0,Balik Nama,2,0,6,Sedang
+1371001063452,HGB,810.08,Cilandak,2000,26,0,1,67.1,1,Roya,7,0,9,Rendah
+1371001064355,HM,1161.47,Setiabudi,1991,35,4,0,56.9,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371001065548,HPL,2440.12,Pasar Minggu,2020,6,2,0,85.8,0,Roya,3,0,2,Rendah
+1371001066907,HM,2173.07,Setiabudi,1978,48,4,0,79.0,0,Roya,1,0,4,Sedang
+1371001067939,HGB,1851.69,Setiabudi,1991,35,6,0,74.5,0,Balik Nama,6,0,5,Sedang
+1371001068358,HM,1309.7,Cilandak,1965,61,1,0,61.6,0,Pemecahan,4,0,4,Sedang
+1371001069651,HM,2138.01,Pancoran,2017,9,0,0,78.1,0,Roya,7,0,1,Rendah
+1371001070957,HP,2012.76,Mampang Prapatan,2012,14,5,0,53.4,1,Pengecekan Sertifikat,5,0,7,Sedang
+1371001071305,HGB,1783.87,Jagakarsa,1982,44,2,0,90.5,0,Peralihan Hak,6,0,2,Rendah
+1371001072493,HM,945.57,Tebet,1989,37,2,0,66.6,0,Balik Nama,0,0,3,Rendah
+1371001073549,HP,1613.0,Pasar Minggu,2014,12,4,0,70.0,0,PTSL,0,0,4,Sedang
+1371001074102,HP,2400.14,Jagakarsa,1978,48,2,0,74.7,0,Balik Nama,5,0,4,Sedang
+1371001075518,HM,1412.35,Setiabudi,1974,52,4,0,74.0,0,Pengecekan Sertifikat,0,0,5,Sedang
+1371001076209,HM,721.84,Pancoran,1975,51,1,0,81.2,0,Peralihan Hak,7,0,3,Rendah
+1371001077379,HM,2980.72,Pasar Minggu,2004,22,3,0,88.6,0,Roya,7,0,3,Rendah
+1371001078203,HGB,1815.0,Pasar Minggu,1973,53,3,0,68.5,0,Peralihan Hak,4,0,5,Sedang
+1371001079761,HM,2869.87,Jagakarsa,1965,61,7,1,53.7,1,Penggabungan,5,0,13,Tinggi
+1371001080850,HM,2436.69,Cilandak,1970,56,5,0,50.0,0,Hak Tanggungan,3,0,5,Rendah
+1371001081341,HP,2524.74,Pasar Minggu,2022,4,5,0,78.7,0,Pengecekan Sertifikat,7,0,3,Rendah
+1371001082136,HP,2395.01,Kebayoran Baru,2014,12,1,0,73.0,0,Pemecahan,0,0,3,Rendah
+1371001083542,HGU,79187.3,Cilandak,2020,6,2,0,90.4,0,Roya,2,1,4,Rendah
+1371001084203,HPL,1916.12,Jagakarsa,1977,49,5,0,42.3,0,Peralihan Hak,5,0,6,Sedang
+1371001085496,HGB,2126.66,Pesanggrahan,1987,39,1,0,85.6,0,Hak Tanggungan,6,0,2,Rendah
+1371001086589,HGB,3941.24,Setiabudi,1990,36,7,0,47.1,0,Pengecekan Sertifikat,1,0,6,Sedang
+1371001087519,HGB,2139.94,Setiabudi,1993,33,6,0,76.9,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371001088569,HM,584.3,Tebet,1961,65,5,0,52.6,1,Hak Tanggungan,3,0,8,Tinggi
+1371001089609,HM,1017.96,Pesanggrahan,1997,29,1,0,81.1,0,Pengecekan Sertifikat,6,0,2,Rendah
+1371001090247,HM,1465.54,Kebayoran Baru,1962,64,6,0,58.3,1,Penggabungan,2,0,9,Tinggi
+1371001091714,HGB,3818.43,Kebayoran Baru,1977,49,7,0,58.9,1,PTSL,5,0,9,Tinggi
+1371001092700,HM,2519.0,Tebet,1978,48,3,0,54.1,0,Roya,1,0,5,Sedang
+1371001093228,HM,2318.65,Pancoran,2002,24,3,0,91.8,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371001094490,HGB,4974.63,Setiabudi,2016,10,0,0,82.9,0,Balik Nama,5,0,1,Rendah
+1371001095359,HM,827.29,Kebayoran Baru,2004,22,2,0,98.3,0,Balik Nama,5,0,1,Rendah
+1371001096457,HM,1462.7,Setiabudi,1987,39,1,0,82.2,1,Roya,2,0,5,Sedang
+1371001097794,HGU,42076.23,Pancoran,1993,33,3,0,73.9,0,Roya,4,1,7,Sedang
+1371001098636,HP,743.04,Pancoran,1992,34,3,0,76.0,0,PTSL,7,0,3,Rendah
+1371001099916,HM,80.22,Mampang Prapatan,1969,57,4,0,45.3,0,Hak Tanggungan,2,0,6,Sedang
+1371001100611,HM,1051.41,Pesanggrahan,2020,6,4,0,84.5,0,Pemecahan,4,0,3,Rendah
+1371001101140,HM,805.54,Mampang Prapatan,2017,9,5,0,69.4,0,Roya,1,0,4,Sedang
+1371001102739,HGB,211.72,Pesanggrahan,1975,51,1,0,72.5,0,Hak Tanggungan,4,0,4,Sedang
+1371001103165,HGU,77279.69,Mampang Prapatan,1967,59,3,0,41.2,0,Hak Tanggungan,7,1,9,Tinggi
+1371001104407,HM,848.03,Jagakarsa,1970,56,2,0,75.7,0,Balik Nama,5,0,3,Rendah
+1371001105939,HGB,2307.65,Pancoran,1999,27,5,0,84.3,0,Hak Tanggungan,1,0,3,Rendah
+1371001106989,HM,1942.18,Kebayoran Baru,1961,65,2,0,61.0,1,PTSL,5,0,7,Sedang
+1371001107232,HM,1726.16,Pancoran,1966,60,0,0,69.5,0,Roya,3,0,3,Rendah
+1371001108985,HPL,1045.57,Jagakarsa,2000,26,0,0,78.6,0,Pemecahan,0,0,1,Rendah
+1371001109980,HM,484.64,Pancoran,1969,57,6,0,79.2,0,Balik Nama,4,0,5,Sedang
+1371001110889,HM,2875.86,Tebet,1964,62,4,0,55.9,0,Roya,2,0,5,Sedang
+1371001111844,HM,1773.96,Pasar Minggu,1961,65,6,0,54.6,0,Pengecekan Sertifikat,7,0,6,Sedang
+1371001112167,HGB,3791.51,Pesanggrahan,2004,22,1,0,99.6,0,Peralihan Hak,7,0,1,Rendah
+1371001113208,HP,1617.48,Mampang Prapatan,1982,44,2,0,80.8,0,PTSL,5,0,3,Rendah
+1371001114651,HPL,2429.27,Tebet,1977,49,3,0,55.7,0,Peralihan Hak,5,0,5,Sedang
+1371001115192,HM,2694.32,Pancoran,2000,26,0,0,81.2,0,Penggabungan,2,0,1,Rendah
+1371001116325,HM,1179.0,Kebayoran Lama,1970,56,5,0,44.1,0,Roya,0,0,6,Sedang
+1371001117978,HGB,3856.84,Jagakarsa,1992,34,6,1,91.6,1,Peralihan Hak,0,0,10,Tinggi
+1371001118918,HM,728.17,Setiabudi,1990,36,2,0,58.4,0,Pemecahan,3,0,3,Rendah
+1371001119329,HP,1972.97,Tebet,2002,24,5,0,72.3,0,Penggabungan,2,0,4,Sedang
+1371001120584,HGB,3150.89,Tebet,1999,27,2,0,70.9,0,PTSL,7,0,3,Rendah
+1371001121584,HM,70.01,Pesanggrahan,2002,24,2,0,82.8,0,Roya,2,0,2,Rendah
+1371001122336,HGU,36468.85,Kebayoran Lama,1973,53,7,0,39.3,0,Peralihan Hak,1,1,10,Tinggi
+1371001123312,HM,2611.9,Jagakarsa,1968,58,4,1,72.0,0,Peralihan Hak,6,0,9,Tinggi
+1371001124492,HM,907.97,Setiabudi,1993,33,1,1,73.8,1,Pemecahan,6,0,10,Tinggi
+1371001125640,HGB,305.12,Tebet,1963,63,5,0,51.1,1,Peralihan Hak,3,0,8,Tinggi
+1371001126823,HM,985.53,Pasar Minggu,1988,38,5,0,85.0,0,Hak Tanggungan,0,0,3,Rendah
+1371001127855,HGB,1147.71,Jagakarsa,1999,27,1,0,67.4,0,Pemecahan,0,0,3,Rendah
+1371001128118,HGB,4591.81,Kebayoran Baru,2011,15,4,0,63.1,0,PTSL,4,0,4,Rendah
+1371001129690,HPL,948.56,Kebayoran Lama,2001,25,3,0,76.8,0,Hak Tanggungan,6,0,3,Rendah
+1371001130653,HPL,1379.09,Kebayoran Lama,2022,4,1,0,91.4,0,Roya,3,0,1,Rendah
+1371001131141,HM,2013.48,Pesanggrahan,1995,31,3,0,59.1,0,Balik Nama,0,0,4,Sedang
+1371001132850,HM,434.88,Mampang Prapatan,1988,38,7,0,61.7,0,Pemecahan,2,0,5,Sedang
+1371001133635,HGB,2440.99,Tebet,1975,51,2,0,78.0,0,Peralihan Hak,0,0,3,Rendah
+1371001134746,HPL,962.76,Setiabudi,2002,24,4,0,78.7,0,Penggabungan,3,0,3,Rendah
+1371001135694,HM,2046.48,Kebayoran Lama,2011,15,4,1,70.7,1,Pemecahan,3,0,11,Tinggi
+1371001136400,HM,451.11,Tebet,1980,46,5,0,36.1,0,Penggabungan,5,0,6,Sedang
+1371001137280,HM,736.56,Mampang Prapatan,1964,62,2,0,66.2,0,Penggabungan,0,0,4,Sedang
+1371001138439,HM,2148.56,Pasar Minggu,1960,66,3,0,78.4,0,Balik Nama,3,0,4,Sedang
+1371001139785,HGB,4229.58,Pancoran,1999,27,5,0,66.0,1,Pengecekan Sertifikat,1,0,7,Sedang
+1371001140672,HM,1294.96,Pesanggrahan,2001,25,2,0,82.4,0,Pengecekan Sertifikat,3,0,2,Rendah
+1371001141663,HGB,2858.49,Mampang Prapatan,1967,59,5,0,82.7,1,Peralihan Hak,7,0,7,Sedang
+1371001142217,HGU,99621.5,Pancoran,1961,65,3,0,51.3,1,Penggabungan,5,1,11,Tinggi
+1371001143108,HGU,11048.04,Setiabudi,2001,25,3,0,78.0,0,Peralihan Hak,6,1,6,Sedang
+1371001144700,HM,2563.39,Setiabudi,1985,41,5,0,50.2,1,PTSL,0,0,8,Tinggi
+1371001145954,HM,2185.72,Tebet,1986,40,2,0,45.5,0,Pemecahan,6,0,4,Sedang
+1371001146422,HGB,4489.93,Kebayoran Baru,1976,50,2,1,81.4,0,Hak Tanggungan,6,0,7,Sedang
+1371001147500,HGU,72613.13,Kebayoran Lama,2005,21,2,0,98.5,0,Pengecekan Sertifikat,5,1,4,Sedang
+1371001148961,HM,2198.48,Kebayoran Lama,2006,20,3,0,72.5,0,Penggabungan,6,0,4,Sedang
+1371001149308,HP,1822.63,Setiabudi,1963,63,6,0,93.1,0,Roya,0,0,4,Sedang
+1371001150569,HM,1697.52,Jagakarsa,1965,61,5,0,38.5,0,Pemecahan,5,0,6,Sedang
+1371001151177,HP,2217.38,Kebayoran Baru,1994,32,4,0,85.4,1,Hak Tanggungan,6,0,6,Sedang
+1371001152337,HM,2997.82,Mampang Prapatan,1997,29,2,0,93.4,0,Pengecekan Sertifikat,1,0,1,Rendah
+1371001153436,HM,1756.73,Cilandak,1969,57,5,0,51.7,0,Peralihan Hak,3,0,5,Sedang
+1371001154716,HM,2435.72,Mampang Prapatan,1969,57,4,0,49.3,0,Peralihan Hak,3,0,6,Sedang
+1371001155376,HM,2245.61,Jagakarsa,2002,24,2,0,91.9,0,Roya,0,0,1,Rendah
+1371001156514,HM,2574.63,Jagakarsa,1988,38,0,0,61.8,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371001157367,HM,2865.85,Mampang Prapatan,1967,59,2,0,55.8,1,Balik Nama,2,0,7,Sedang
+1371001158226,HM,619.6,Cilandak,1998,28,4,0,83.4,1,Pemecahan,0,0,6,Sedang
+1371001159813,HGB,1578.67,Pasar Minggu,1964,62,1,0,54.2,0,Roya,4,0,4,Sedang
+1371001160704,HM,1779.74,Kebayoran Lama,1974,52,1,0,48.8,0,Pengecekan Sertifikat,0,0,5,Sedang
+1371001161680,HGB,4703.67,Kebayoran Baru,2004,22,4,0,58.3,0,Balik Nama,0,0,4,Sedang
+1371001162624,HGU,18544.27,Pasar Minggu,1974,52,7,1,76.9,1,Peralihan Hak,5,1,15,Tinggi
+1371001163219,HM,2404.23,Pesanggrahan,1964,62,4,0,71.9,0,Roya,2,0,5,Sedang
+1371001164563,HM,2798.56,Pesanggrahan,2020,6,2,0,80.3,0,Roya,3,0,2,Rendah
+1371001165736,HP,1281.38,Kebayoran Baru,1974,52,3,0,53.8,0,Penggabungan,2,0,5,Sedang
+1371001166544,HGU,14138.15,Pesanggrahan,1992,34,6,0,52.8,0,PTSL,3,1,8,Tinggi
+1371001167750,HM,630.56,Cilandak,2011,15,2,0,86.0,0,Roya,3,0,2,Rendah
+1371001168395,HGU,12280.67,Kebayoran Baru,2022,4,1,0,64.3,0,Roya,1,1,6,Sedang
+1371001169562,HM,114.32,Tebet,2011,15,2,0,86.7,0,Balik Nama,0,0,2,Rendah
+1371001170442,HM,1536.06,Kebayoran Baru,1981,45,1,1,62.2,0,Peralihan Hak,3,0,8,Tinggi
+1371001171995,HGB,3165.85,Pesanggrahan,2013,13,4,0,76.0,0,Hak Tanggungan,4,0,3,Rendah
+1371001172260,HM,2219.56,Kebayoran Lama,1960,66,1,0,68.2,0,Peralihan Hak,6,0,4,Sedang
+1371001173354,HGB,329.6,Pasar Minggu,1980,46,5,0,84.0,1,Roya,1,0,7,Sedang
+1371001174712,HM,1107.27,Jagakarsa,1972,54,1,0,54.8,0,Penggabungan,0,0,4,Sedang
+1371001175152,HGB,337.62,Kebayoran Lama,1993,33,5,0,85.1,1,Hak Tanggungan,4,0,6,Sedang
+1371001176560,HM,390.68,Kebayoran Baru,2016,10,3,0,70.7,0,Balik Nama,7,0,4,Sedang
+1371001177125,HM,2920.53,Kebayoran Lama,2008,18,0,0,61.7,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371001178574,HM,2770.88,Setiabudi,2022,4,5,0,71.2,0,Pemecahan,0,0,4,Sedang
+1371001179388,HM,1009.02,Mampang Prapatan,1968,58,3,1,68.4,1,Peralihan Hak,3,0,12,Tinggi
+1371001180270,HGB,3323.67,Cilandak,2007,19,3,0,78.4,0,Pemecahan,4,0,3,Rendah
+1371001181547,HM,1337.43,Kebayoran Baru,2005,21,0,0,92.1,0,Balik Nama,4,0,0,Rendah
+1371001182397,HM,2085.32,Kebayoran Baru,1988,38,1,0,74.9,0,Pemecahan,0,0,3,Rendah
+1371001183170,HM,1102.64,Cilandak,1966,60,4,0,75.1,0,Peralihan Hak,5,0,4,Sedang
+1371001184578,HM,248.52,Pesanggrahan,1966,60,2,0,88.1,0,Pemecahan,2,0,3,Rendah
+1371001185608,HGU,12651.77,Tebet,2017,9,3,0,78.6,0,Balik Nama,0,1,6,Sedang
+1371001186695,HM,818.74,Pesanggrahan,1978,48,7,0,40.2,1,Pengecekan Sertifikat,7,0,10,Tinggi
+1371001187909,HPL,1008.54,Kebayoran Lama,2000,26,2,0,92.8,0,PTSL,4,0,1,Rendah
+1371001188731,HM,530.72,Jagakarsa,2019,7,2,0,68.9,0,PTSL,2,0,3,Rendah
+1371001189816,HGB,2905.2,Cilandak,1991,35,5,0,55.9,1,Peralihan Hak,6,0,7,Sedang
+1371001190682,HM,1603.56,Pesanggrahan,1973,53,2,0,49.9,1,PTSL,6,0,8,Tinggi
+1371001191704,HM,849.05,Pancoran,1990,36,2,1,62.8,1,Pemecahan,1,0,10,Tinggi
+1371001192813,HP,1683.89,Setiabudi,1974,52,7,0,61.7,0,PTSL,7,0,6,Sedang
+1371001193694,HPL,1503.49,Mampang Prapatan,1971,55,2,0,66.0,0,Balik Nama,4,0,4,Sedang
+1371001194551,HP,2398.13,Tebet,2011,15,1,0,83.7,0,Pemecahan,2,0,2,Rendah
+1371001195756,HM,2870.15,Mampang Prapatan,1981,45,3,0,72.7,0,Penggabungan,3,0,5,Sedang
+1371001196967,HM,435.48,Mampang Prapatan,2003,23,0,0,97.5,0,Peralihan Hak,1,0,0,Rendah
+1371001197544,HGB,1788.07,Kebayoran Lama,2005,21,0,0,63.8,0,Hak Tanggungan,6,0,2,Rendah
+1371001198303,HM,2129.15,Cilandak,1994,32,3,0,58.1,0,Peralihan Hak,2,0,4,Sedang
+1371001199461,HGB,2760.08,Kebayoran Lama,1994,32,5,0,59.9,0,PTSL,3,0,4,Sedang
+1371001200112,HGB,1360.79,Tebet,1971,55,1,0,46.2,0,PTSL,0,0,5,Sedang
+1371001201375,HGB,943.57,Kebayoran Baru,1993,33,6,0,65.5,0,Roya,7,0,5,Sedang
+1371001202897,HGU,92084.63,Pancoran,2007,19,2,0,85.0,0,Pemecahan,2,1,5,Sedang
+1371001203189,HGB,2349.97,Cilandak,1972,54,4,0,78.7,0,PTSL,5,0,4,Sedang
+1371001204898,HM,1839.19,Jagakarsa,1974,52,3,0,64.5,0,Roya,2,0,5,Sedang
+1371001205605,HM,1236.87,Jagakarsa,2003,23,5,0,74.9,0,Peralihan Hak,4,0,4,Sedang
+1371001206386,HGB,355.23,Pesanggrahan,2021,5,2,0,85.8,0,Peralihan Hak,4,0,2,Rendah
+1371001207524,HM,169.55,Setiabudi,1984,42,6,0,80.5,0,PTSL,2,0,5,Sedang
+1371001208889,HM,562.27,Kebayoran Lama,2012,14,4,0,68.0,0,Hak Tanggungan,3,0,4,Sedang
+1371001209206,HM,1888.91,Mampang Prapatan,1971,55,2,0,75.4,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371001210608,HGB,2310.82,Mampang Prapatan,1995,31,6,0,63.2,0,Penggabungan,1,0,5,Sedang
+1371001211341,HGU,71620.73,Kebayoran Lama,2019,7,0,0,69.6,0,Hak Tanggungan,1,1,5,Sedang
+1371001212586,HGB,4817.2,Setiabudi,1987,39,3,0,74.7,0,Hak Tanggungan,1,0,4,Sedang
+1371001213807,HM,1824.24,Jagakarsa,1991,35,3,0,68.1,0,Pemecahan,3,0,4,Sedang
+1371001214928,HM,2455.03,Cilandak,1969,57,5,0,59.1,0,PTSL,1,0,5,Sedang
+1371001215329,HM,251.38,Pancoran,1993,33,6,0,54.3,1,Penggabungan,2,0,8,Tinggi
+1371001216696,HM,2088.12,Mampang Prapatan,1996,30,4,1,63.7,0,PTSL,5,0,8,Tinggi
+1371001217482,HGB,285.54,Jagakarsa,2021,5,5,0,80.5,0,Hak Tanggungan,5,0,3,Rendah
+1371001218551,HGB,1534.95,Tebet,1972,54,6,0,43.7,1,PTSL,7,0,10,Tinggi
+1371001219245,HM,627.17,Pasar Minggu,1983,43,4,0,66.4,0,Pemecahan,6,0,5,Sedang
+1371001220870,HM,680.86,Jagakarsa,2000,26,3,0,67.4,0,Balik Nama,3,0,4,Sedang
+1371001221252,HM,634.52,Pasar Minggu,2019,7,1,0,85.9,0,PTSL,7,0,2,Rendah
+1371001222135,HP,1595.16,Pasar Minggu,1974,52,4,0,77.2,0,Pemecahan,7,0,4,Sedang
+1371001223779,HGB,604.36,Pancoran,2003,23,1,0,80.0,1,Balik Nama,1,0,5,Sedang
+1371001224464,HM,1994.89,Pancoran,2015,11,1,0,81.7,0,Roya,1,0,2,Rendah
+1371001225159,HP,359.98,Mampang Prapatan,1999,27,5,0,63.9,0,Peralihan Hak,7,0,4,Sedang
+1371001226712,HM,129.32,Tebet,1986,40,2,0,64.5,0,Roya,7,0,3,Rendah
+1371001227356,HM,991.91,Cilandak,1974,52,2,0,78.9,0,Roya,6,0,3,Rendah
+1371001228977,HP,615.99,Mampang Prapatan,1978,48,3,0,46.5,0,Balik Nama,3,0,6,Sedang
+1371001229981,HM,2966.55,Pasar Minggu,1963,63,5,0,73.4,0,Roya,6,0,5,Sedang
+1371001230594,HM,943.84,Setiabudi,1969,57,1,0,82.5,0,Pengecekan Sertifikat,6,0,3,Rendah
+1371001231527,HGB,4585.65,Mampang Prapatan,1987,39,2,0,77.7,0,PTSL,5,0,2,Rendah
+1371001232499,HM,630.47,Pancoran,1968,58,3,0,53.5,0,Balik Nama,4,0,5,Sedang
+1371001233644,HGB,2084.63,Kebayoran Baru,1960,66,2,0,65.3,0,Peralihan Hak,2,0,4,Sedang
+1371001234917,HM,1837.25,Pesanggrahan,2003,23,1,0,61.6,0,PTSL,5,0,3,Rendah
+1371001235676,HM,2356.74,Mampang Prapatan,1964,62,4,0,94.6,0,Peralihan Hak,7,0,3,Rendah
+1371001236189,HM,1125.5,Tebet,1968,58,4,0,62.6,0,Hak Tanggungan,7,0,5,Sedang
+1371001237276,HM,1896.61,Pasar Minggu,1997,29,5,0,81.4,0,Balik Nama,4,0,3,Rendah
+1371001238665,HM,1472.08,Tebet,2018,8,0,0,89.3,0,Balik Nama,0,0,1,Sedang
+1371001239432,HM,2547.16,Pancoran,2005,21,4,0,62.0,1,Hak Tanggungan,5,0,7,Sedang
+1371001240530,HP,1728.67,Cilandak,1962,64,7,0,68.8,0,Peralihan Hak,2,0,6,Sedang
+1371001241460,HM,905.18,Setiabudi,1970,56,4,0,67.3,0,Hak Tanggungan,1,0,5,Sedang
+1371001242635,HM,2125.58,Pasar Minggu,2006,20,4,1,53.0,1,Pengecekan Sertifikat,0,0,11,Tinggi
+1371001243307,HM,2469.19,Mampang Prapatan,2006,20,2,0,98.4,0,Balik Nama,1,0,1,Rendah
+1371001244166,HM,1423.05,Pasar Minggu,1984,42,4,0,70.3,0,PTSL,3,0,5,Sedang
+1371001245310,HM,2962.23,Pasar Minggu,2019,7,5,0,96.8,0,Pemecahan,2,0,2,Rendah
+1371001246700,HGB,2596.01,Mampang Prapatan,2015,11,3,1,92.3,1,Roya,3,0,9,Tinggi
+1371001247646,HM,631.02,Mampang Prapatan,2006,20,3,0,71.8,0,Balik Nama,4,0,4,Sedang
+1371001248827,HP,2370.93,Mampang Prapatan,2007,19,5,0,72.5,0,Penggabungan,4,0,4,Sedang
+1371001249197,HP,1822.81,Pesanggrahan,2009,17,2,0,64.8,0,Pengecekan Sertifikat,3,0,3,Rendah
+1371001250227,HM,1627.69,Tebet,1969,57,1,0,77.5,0,Penggabungan,3,0,3,Rendah
+1371001251216,HM,1566.12,Cilandak,2004,22,4,0,62.3,0,Balik Nama,7,0,4,Sedang
+1371001252605,HM,2567.56,Tebet,2019,7,4,0,86.2,0,Peralihan Hak,2,0,3,Sedang
+1371001253615,HGB,4039.77,Pesanggrahan,1974,52,1,0,65.6,0,Peralihan Hak,0,0,4,Sedang
+1371001254243,HM,1636.23,Mampang Prapatan,1960,66,6,0,49.5,0,Pemecahan,6,0,7,Sedang
+1371001255503,HP,194.14,Setiabudi,1982,44,2,0,53.5,0,Peralihan Hak,0,0,4,Sedang
+1371001256146,HGB,3050.23,Jagakarsa,1976,50,1,0,78.6,0,Pemecahan,6,0,3,Rendah
+1371001257650,HGU,34331.11,Kebayoran Lama,2019,7,5,0,59.7,1,Peralihan Hak,2,1,10,Tinggi
+1371001258612,HM,2149.62,Tebet,1988,38,4,0,47.1,0,Pengecekan Sertifikat,6,0,5,Tinggi
+1371001259124,HPL,200.31,Tebet,2001,25,3,0,66.8,0,Pemecahan,1,0,4,Sedang
+1371001260179,HM,2657.78,Jagakarsa,2021,5,3,0,72.2,0,Roya,1,0,4,Sedang
+1371001261733,HM,2488.67,Kebayoran Baru,2009,17,0,0,97.6,0,Hak Tanggungan,3,0,0,Rendah
+1371001262908,HM,1662.72,Pesanggrahan,2007,19,5,0,69.7,0,Roya,3,0,4,Sedang
+1371001263864,HP,116.1,Kebayoran Baru,2021,5,1,0,70.4,0,Roya,5,0,3,Rendah
+1371001264609,HGB,1905.49,Pesanggrahan,2003,23,4,0,65.3,0,Pengecekan Sertifikat,5,0,4,Sedang
+1371001265571,HGU,26667.54,Cilandak,1974,52,5,0,35.8,0,Pengecekan Sertifikat,7,1,9,Tinggi
+1371001266826,HM,995.12,Setiabudi,2005,21,1,0,74.6,0,Penggabungan,5,0,3,Rendah
+1371001267855,HPL,1905.28,Mampang Prapatan,1980,46,3,0,58.8,0,Pengecekan Sertifikat,1,0,5,Sedang
+1371001268914,HM,2743.09,Kebayoran Lama,1980,46,0,0,45.5,1,Balik Nama,0,0,7,Sedang
+1371001269459,HM,1105.5,Pasar Minggu,2000,26,3,0,64.1,0,Hak Tanggungan,2,0,4,Sedang
+1371001270527,HPL,2587.07,Cilandak,1979,47,4,0,71.8,0,Penggabungan,7,0,5,Sedang
+1371001271170,HM,2759.16,Kebayoran Lama,1961,65,1,0,80.6,0,Pemecahan,6,0,3,Rendah
+1371001272257,HM,112.08,Mampang Prapatan,2022,4,4,0,51.6,0,PTSL,5,0,4,Sedang
+1371001273439,HGB,4312.58,Jagakarsa,1995,31,7,0,70.7,0,Pengecekan Sertifikat,2,0,5,Sedang
+1371001274827,HM,2144.09,Pancoran,2002,24,0,0,84.8,0,Peralihan Hak,3,0,1,Rendah
+1371001275501,HM,2282.69,Pesanggrahan,2010,16,5,1,95.2,0,Peralihan Hak,5,0,6,Sedang
+1371001276627,HM,1207.63,Cilandak,1999,27,5,0,67.0,0,Pemecahan,7,0,4,Sedang
+1371001277878,HM,1987.43,Kebayoran Baru,1998,28,3,1,91.8,0,Peralihan Hak,4,0,6,Sedang
+1371001278527,HP,1855.87,Pasar Minggu,2009,17,5,0,86.5,0,Pengecekan Sertifikat,0,0,3,Rendah
+1371001279400,HGB,3683.83,Cilandak,1978,48,3,0,98.5,0,Roya,6,0,3,Rendah
+1371001280756,HM,2170.04,Pasar Minggu,2012,14,4,0,85.5,0,Pemecahan,7,0,3,Rendah
+1371001281383,HM,303.32,Jagakarsa,2005,21,4,0,58.1,0,Roya,0,0,4,Sedang
+1371001282449,HM,516.84,Kebayoran Baru,1971,55,4,1,67.1,1,Balik Nama,3,0,12,Tinggi
+1371001283898,HGB,1954.04,Setiabudi,1969,57,5,0,88.1,0,Peralihan Hak,7,0,4,Sedang
+1371001284493,HP,2800.82,Jagakarsa,2015,11,5,1,64.9,0,Pengecekan Sertifikat,7,0,8,Tinggi
+1371001285325,HP,2744.95,Cilandak,2016,10,4,0,53.8,0,Peralihan Hak,7,0,4,Sedang
+1371001286850,HM,2402.37,Pasar Minggu,2022,4,3,0,97.5,0,Roya,7,0,2,Rendah
+1371001287677,HM,394.32,Pesanggrahan,1966,60,6,1,45.5,1,Penggabungan,0,0,14,Tinggi
+1371001288790,HM,1744.1,Jagakarsa,2016,10,3,0,91.1,0,PTSL,1,0,2,Rendah
+1371001289393,HGB,3081.41,Pesanggrahan,2014,12,3,1,76.2,1,Hak Tanggungan,3,0,10,Tinggi
+1371001290802,HM,1136.73,Setiabudi,2008,18,1,0,89.0,0,Hak Tanggungan,4,0,2,Rendah
+1371001291955,HGB,2296.95,Pesanggrahan,1991,35,1,0,59.8,0,Penggabungan,3,0,3,Rendah
+1371001292246,HGB,4327.05,Mampang Prapatan,1992,34,6,0,60.2,0,Penggabungan,2,0,5,Sedang
+1371001293270,HM,476.13,Mampang Prapatan,1987,39,3,0,76.4,0,Roya,2,0,3,Rendah
+1371001294607,HM,1956.23,Pasar Minggu,1961,65,4,0,93.4,0,Pemecahan,4,0,3,Rendah
+1371001295750,HM,2952.49,Jagakarsa,1991,35,5,0,44.5,0,Pengecekan Sertifikat,7,0,5,Sedang
+1371001296100,HM,2076.81,Kebayoran Lama,1974,52,2,0,55.8,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371001297594,HM,283.74,Kebayoran Lama,1972,54,2,0,59.9,0,Pemecahan,1,0,4,Sedang
+1371001298214,HGB,1385.23,Cilandak,1963,63,1,0,57.6,0,Penggabungan,1,0,4,Sedang
+1371001299979,HM,1947.09,Mampang Prapatan,1988,38,3,0,98.7,0,Pemecahan,2,0,2,Rendah
+1371001300753,HM,1396.12,Pesanggrahan,1963,63,4,0,48.8,0,Roya,5,0,6,Sedang
+1371001301993,HGB,3105.46,Pesanggrahan,2013,13,4,0,54.4,0,Roya,0,0,4,Sedang
+1371001302296,HGB,3657.21,Mampang Prapatan,2016,10,1,1,92.4,1,Hak Tanggungan,5,0,8,Tinggi
+1371001303813,HM,1457.53,Setiabudi,2010,16,2,0,69.9,1,Pengecekan Sertifikat,4,0,6,Sedang
+1371001304443,HGU,73275.52,Tebet,1978,48,3,0,51.3,0,Pengecekan Sertifikat,5,1,8,Tinggi
+1371001305193,HP,1384.72,Setiabudi,1970,56,5,0,64.0,0,PTSL,6,0,5,Sedang
+1371001306531,HGB,4993.61,Kebayoran Lama,1991,35,3,1,69.6,1,PTSL,4,0,11,Tinggi
+1371001307521,HGB,1543.29,Pasar Minggu,2002,24,0,0,93.4,0,Hak Tanggungan,4,0,0,Rendah
+1371001308549,HM,422.91,Jagakarsa,1961,65,5,0,58.8,1,Hak Tanggungan,3,0,8,Tinggi
+1371001309868,HP,1213.98,Pesanggrahan,2013,13,2,0,71.5,0,Roya,5,0,3,Rendah
+1371001310351,HM,1191.13,Pesanggrahan,1987,39,5,0,68.5,1,Roya,3,0,7,Sedang
+1371001311673,HP,876.12,Jagakarsa,2011,15,1,0,94.7,0,Roya,0,0,1,Rendah
+1371001312279,HGB,1800.1,Pasar Minggu,1964,62,7,0,58.9,1,Pengecekan Sertifikat,0,0,9,Tinggi
+1371001313890,HM,1873.13,Pasar Minggu,1986,40,5,0,61.9,0,Balik Nama,5,0,4,Sedang
+1371001314511,HM,968.59,Mampang Prapatan,1988,38,1,0,66.5,0,Peralihan Hak,5,0,3,Rendah
+1371001315818,HGB,2040.69,Kebayoran Lama,1963,63,5,0,61.6,0,Pengecekan Sertifikat,3,0,5,Sedang
+1371001316341,HGB,296.15,Cilandak,2004,22,4,0,81.8,0,Pengecekan Sertifikat,5,0,3,Rendah
+1371001317381,HM,2913.96,Kebayoran Baru,2018,8,2,0,62.4,0,Hak Tanggungan,3,0,3,Rendah
+1371001318983,HGB,2093.74,Tebet,1994,32,1,0,70.5,0,Penggabungan,2,0,3,Rendah
+1371001319275,HP,1014.71,Kebayoran Lama,1984,42,4,0,39.8,1,Roya,4,0,9,Tinggi
+1371001320604,HM,190.07,Pesanggrahan,2000,26,3,0,89.0,0,PTSL,3,0,3,Rendah
+1371001321389,HM,158.71,Jagakarsa,1982,44,2,0,70.0,0,PTSL,7,0,4,Sedang
+1371001322450,HM,1209.0,Pesanggrahan,1982,44,2,0,53.5,0,Peralihan Hak,5,0,4,Sedang
+1371001323725,HGB,301.65,Jagakarsa,2007,19,4,1,57.5,1,Hak Tanggungan,5,0,11,Tinggi
+1371001324802,HM,2205.59,Setiabudi,1997,29,3,0,97.0,0,Peralihan Hak,5,0,2,Rendah
+1371001325532,HP,1080.34,Setiabudi,1976,50,5,0,61.6,0,Roya,5,0,5,Sedang
+1371001326673,HM,2905.74,Pesanggrahan,1985,41,3,0,54.1,0,Penggabungan,6,0,5,Sedang
+1371001327139,HGB,4614.03,Setiabudi,2012,14,4,0,64.0,0,Peralihan Hak,3,0,4,Sedang
+1371001328310,HM,866.54,Tebet,1993,33,2,0,81.9,0,PTSL,6,0,2,Rendah
+1371001329767,HM,1307.74,Cilandak,1964,62,3,0,68.1,0,Balik Nama,0,0,5,Sedang
+1371001330698,HGB,3852.62,Kebayoran Lama,2013,13,5,0,82.8,0,Peralihan Hak,5,0,3,Rendah
+1371001331140,HM,2662.63,Mampang Prapatan,2006,20,3,0,87.3,0,Roya,4,0,3,Rendah
+1371001332901,HM,1115.46,Kebayoran Lama,1976,50,5,0,44.9,1,PTSL,0,0,9,Tinggi
+1371001333467,HPL,1991.01,Kebayoran Lama,2020,6,1,0,82.6,0,Hak Tanggungan,5,0,2,Rendah
+1371001334373,HPL,1197.69,Kebayoran Lama,2019,7,5,0,57.5,1,Pemecahan,0,0,7,Tinggi
+1371001335515,HP,2710.11,Mampang Prapatan,2022,4,0,0,60.6,0,Roya,5,0,2,Rendah
+1371001336454,HM,1945.02,Jagakarsa,1983,43,0,0,66.3,0,Penggabungan,4,0,3,Rendah
+1371001337552,HGB,3362.68,Kebayoran Baru,2018,8,1,0,68.2,0,Peralihan Hak,4,0,3,Rendah
+1371001338247,HP,439.82,Jagakarsa,2010,16,3,0,96.0,0,Roya,4,0,2,Rendah
+1371001339225,HM,2710.65,Tebet,2014,12,0,0,82.9,0,Hak Tanggungan,2,0,1,Sedang
+1371001340989,HM,1663.11,Cilandak,1994,32,5,0,47.2,1,Peralihan Hak,4,0,8,Tinggi
+1371001341772,HGU,83068.44,Cilandak,1977,49,2,0,91.7,0,Pengecekan Sertifikat,1,1,5,Sedang
+1371001342424,HM,2639.88,Cilandak,1974,52,4,0,71.3,0,Hak Tanggungan,6,0,5,Sedang
+1371001343863,HGB,2953.91,Pesanggrahan,2020,6,4,0,53.6,0,Peralihan Hak,0,0,4,Sedang
+1371001344815,HPL,976.53,Mampang Prapatan,1991,35,5,0,71.0,1,Hak Tanggungan,1,0,7,Rendah
+1371001345727,HGB,440.14,Setiabudi,2018,8,1,0,98.4,0,Pemecahan,5,0,1,Rendah
+1371001346748,HM,1052.45,Kebayoran Lama,1994,32,1,0,63.8,0,Peralihan Hak,0,0,3,Rendah
+1371001347955,HM,1456.37,Pasar Minggu,1993,33,6,0,67.1,1,PTSL,7,0,8,Tinggi
+1371001348849,HM,829.73,Pesanggrahan,1964,62,3,0,75.5,0,Roya,0,0,4,Sedang
+1371001349331,HM,433.75,Pasar Minggu,1985,41,5,0,59.0,0,Pengecekan Sertifikat,4,0,5,Sedang
+1371001350753,HGB,4574.76,Kebayoran Lama,1995,31,2,0,61.1,0,Hak Tanggungan,7,0,3,Rendah
+1371001351244,HGU,16029.43,Pancoran,1966,60,3,1,72.2,1,Pengecekan Sertifikat,5,1,15,Tinggi
+1371001352551,HM,2861.19,Cilandak,1970,56,1,0,85.1,0,Roya,5,0,3,Sedang
+1371001353160,HM,1747.44,Pancoran,1997,29,2,0,89.4,0,Pengecekan Sertifikat,5,0,2,Rendah
+1371001354252,HP,1492.43,Jagakarsa,1975,51,0,0,51.6,0,PTSL,5,0,3,Rendah
+1371001355748,HM,1183.76,Mampang Prapatan,2004,22,4,0,75.9,0,Peralihan Hak,1,0,3,Rendah
+1371001356434,HM,2139.84,Tebet,1989,37,3,0,48.5,1,Pengecekan Sertifikat,2,0,8,Tinggi
+1371001357245,HM,466.72,Pancoran,1985,41,1,0,61.8,0,Hak Tanggungan,1,0,4,Sedang
+1371001358980,HGB,1882.3,Mampang Prapatan,1967,59,4,0,62.6,0,Hak Tanggungan,1,0,5,Sedang
+1371001359943,HM,1984.91,Mampang Prapatan,1985,41,3,0,54.0,0,PTSL,1,0,5,Sedang
+1371001360306,HGB,3258.57,Pasar Minggu,1994,32,6,0,62.0,0,Roya,5,0,5,Sedang
+1371001361637,HM,2321.77,Pasar Minggu,1996,30,2,0,79.1,0,PTSL,7,0,2,Rendah
+1371001362364,HGB,796.71,Pesanggrahan,1977,49,4,0,73.5,0,Roya,4,0,5,Sedang
+1371001363822,HM,2478.95,Mampang Prapatan,1961,65,5,1,89.6,1,Peralihan Hak,0,0,11,Tinggi
+1371001364718,HM,593.41,Mampang Prapatan,2018,8,3,0,87.3,0,Hak Tanggungan,5,0,3,Rendah
+1371001365490,HM,319.84,Pancoran,2020,6,4,0,82.9,0,Peralihan Hak,4,0,3,Rendah
+1371001366936,HM,549.85,Pesanggrahan,2016,10,5,0,88.6,0,Hak Tanggungan,6,0,3,Rendah
+1371001367760,HM,2361.42,Tebet,1978,48,7,0,68.9,0,Pemecahan,3,0,6,Sedang
+1371001368236,HM,2745.8,Kebayoran Lama,1997,29,5,0,58.7,0,Roya,3,0,4,Sedang
+1371001369498,HM,2780.07,Jagakarsa,1968,58,6,0,57.0,1,Hak Tanggungan,5,0,9,Sedang
+1371001370845,HM,929.74,Pancoran,2017,9,3,0,95.0,0,Hak Tanggungan,5,0,2,Rendah
+1371001371584,HP,2529.01,Pasar Minggu,1960,66,5,0,39.1,0,Penggabungan,1,0,6,Sedang
+1371001372189,HM,1631.89,Kebayoran Lama,1989,37,3,0,82.7,0,Peralihan Hak,4,0,3,Rendah
+1371001373795,HGU,20501.92,Pancoran,2013,13,4,0,62.8,0,Peralihan Hak,7,1,7,Sedang
+1371001374532,HPL,1667.68,Pancoran,2005,21,4,1,83.0,0,Hak Tanggungan,0,0,7,Sedang
+1371001375314,HM,480.38,Jagakarsa,2014,12,5,0,65.9,0,Penggabungan,2,0,4,Rendah
+1371001376833,HGB,1352.58,Pasar Minggu,1991,35,4,0,73.8,1,Pengecekan Sertifikat,4,0,7,Sedang
+1371001377895,HP,2873.8,Cilandak,1966,60,3,0,45.6,0,Pemecahan,7,0,6,Sedang
+1371001378628,HGB,1160.36,Cilandak,1960,66,2,0,59.4,0,Balik Nama,7,0,4,Sedang
+1371001379743,HM,1084.04,Tebet,1969,57,6,0,73.2,1,PTSL,4,0,9,Tinggi
+1371001380316,HM,1101.09,Pancoran,1963,63,6,0,52.4,1,Balik Nama,4,0,9,Tinggi
+1371001381771,HM,1167.86,Kebayoran Baru,1988,38,5,0,48.5,0,PTSL,3,0,5,Sedang
+1371001382912,HM,2837.74,Kebayoran Baru,1963,63,3,0,77.3,0,Penggabungan,3,0,4,Sedang
+1371001383314,HPL,234.98,Pesanggrahan,1971,55,5,0,66.1,0,PTSL,5,0,5,Sedang
+1371001384947,HPL,401.23,Pasar Minggu,1986,40,0,0,61.2,0,Pemecahan,4,0,2,Rendah
+1371001385181,HM,2379.47,Cilandak,2006,20,0,0,83.2,0,PTSL,4,0,1,Rendah
+1371001386500,HGB,521.39,Mampang Prapatan,2002,24,4,0,59.0,0,Peralihan Hak,6,0,4,Sedang
+1371001387165,HM,429.18,Cilandak,1963,63,1,0,54.9,0,Balik Nama,1,0,4,Sedang
+1371001388502,HP,151.66,Pasar Minggu,2016,10,0,0,84.6,0,Pemecahan,7,0,1,Sedang
+1371001389681,HM,711.49,Pancoran,1994,32,4,1,40.8,1,PTSL,5,0,12,Tinggi
+1371001390882,HP,819.39,Kebayoran Baru,1981,45,4,0,63.3,0,Hak Tanggungan,4,0,5,Sedang
+1371001391234,HGU,71370.19,Kebayoran Lama,1984,42,2,1,63.3,1,Peralihan Hak,4,1,14,Tinggi
+1371001392897,HM,687.47,Jagakarsa,2013,13,2,0,94.2,0,Roya,4,0,1,Rendah
+1371001393998,HM,2228.04,Pasar Minggu,1989,37,4,0,74.8,0,Hak Tanggungan,4,0,4,Sedang
+1371001394159,HGU,75342.31,Kebayoran Lama,1975,51,2,0,57.0,0,Penggabungan,2,1,7,Sedang
+1371001395963,HM,2699.8,Pesanggrahan,1986,40,4,0,68.5,0,Balik Nama,5,0,4,Sedang
+1371001396914,HM,1200.25,Kebayoran Baru,1964,62,3,0,92.8,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371001397126,HP,992.27,Pasar Minggu,1969,57,7,0,52.4,0,Pemecahan,5,0,6,Sedang
+1371001398156,HGB,3470.4,Jagakarsa,1979,47,0,0,82.4,0,Peralihan Hak,4,0,2,Rendah
+1371001399751,HM,2319.55,Pasar Minggu,1973,53,7,0,62.2,0,Penggabungan,2,0,6,Sedang
+1371001400477,HM,1635.19,Kebayoran Lama,1982,44,2,0,54.8,0,Peralihan Hak,6,0,4,Sedang
+1371001401334,HM,801.58,Jagakarsa,1964,62,5,0,46.2,0,Pengecekan Sertifikat,2,0,6,Sedang
+1371001402463,HPL,997.85,Jagakarsa,1998,28,4,0,55.1,0,Balik Nama,5,0,4,Sedang
+1371001403406,HM,1570.32,Kebayoran Baru,1967,59,4,0,74.5,0,Peralihan Hak,2,0,5,Sedang
+1371001404976,HM,1649.14,Kebayoran Lama,1973,53,3,0,76.5,0,Pemecahan,1,0,4,Sedang
+1371001405316,HM,90.35,Jagakarsa,2021,5,0,0,95.8,0,Pemecahan,4,0,0,Rendah
+1371001406179,HPL,2880.23,Mampang Prapatan,1960,66,4,0,52.4,0,Pemecahan,7,0,5,Sedang
+1371001407846,HM,1748.04,Pesanggrahan,1977,49,5,0,57.6,1,PTSL,2,0,8,Tinggi
+1371001408854,HP,1788.02,Pesanggrahan,1991,35,4,0,46.3,0,PTSL,0,0,5,Sedang
+1371001409903,HGB,4108.75,Kebayoran Lama,1979,47,1,0,51.3,0,PTSL,0,0,4,Sedang
+1371001410973,HGU,67590.38,Pasar Minggu,1980,46,2,1,83.1,1,Balik Nama,3,1,13,Tinggi
+1371001411136,HPL,2224.93,Kebayoran Lama,1968,58,4,0,67.7,0,Penggabungan,6,0,5,Sedang
+1371001412791,HGU,53561.43,Kebayoran Baru,1986,40,3,0,91.7,0,Hak Tanggungan,5,1,5,Sedang
+1371001413342,HP,1805.23,Pasar Minggu,2007,19,5,0,82.1,0,Hak Tanggungan,1,0,3,Rendah
+1371001414479,HM,1991.67,Kebayoran Baru,1997,29,4,0,65.8,0,Penggabungan,6,0,4,Sedang
+1371001415503,HGB,2395.87,Cilandak,2018,8,3,0,65.6,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371001416986,HM,657.97,Mampang Prapatan,2004,22,3,0,77.2,0,Hak Tanggungan,4,0,3,Rendah
+1371001417569,HM,2639.02,Cilandak,2009,17,3,0,93.2,0,Balik Nama,6,0,2,Rendah
+1371001418300,HP,1411.37,Pasar Minggu,1987,39,4,0,67.2,0,Peralihan Hak,6,0,4,Sedang
+1371001419178,HPL,334.74,Pesanggrahan,1998,28,4,0,47.5,1,Pengecekan Sertifikat,5,0,8,Tinggi
+1371001420629,HGB,1985.49,Mampang Prapatan,1996,30,1,0,86.4,1,Pemecahan,2,0,5,Sedang
+1371001421846,HM,633.52,Pancoran,2011,15,4,0,55.8,0,Hak Tanggungan,6,0,4,Sedang
+1371001422738,HM,884.11,Kebayoran Lama,1991,35,7,1,61.7,1,Pemecahan,3,0,12,Sedang
+1371001423939,HM,1514.4,Pasar Minggu,1985,41,2,0,60.1,0,Penggabungan,2,0,4,Sedang
+1371001424137,HM,2258.82,Pesanggrahan,1964,62,4,0,55.2,0,Pemecahan,4,0,5,Sedang
+1371001425462,HM,600.84,Pancoran,2014,12,2,0,75.7,0,Balik Nama,4,0,2,Rendah
+1371001426649,HM,2978.32,Cilandak,1987,39,5,1,73.6,1,Peralihan Hak,1,0,11,Tinggi
+1371001427870,HM,526.49,Pancoran,2010,16,1,0,88.9,0,Peralihan Hak,7,0,2,Rendah
+1371001428381,HGB,4646.41,Pesanggrahan,2002,24,2,0,61.4,1,PTSL,6,0,6,Sedang
+1371001429708,HM,2790.37,Cilandak,1960,66,5,1,70.6,1,PTSL,2,0,12,Tinggi
+1371001430286,HP,2505.9,Mampang Prapatan,2001,25,4,1,86.6,1,Hak Tanggungan,1,0,10,Tinggi
+1371001431631,HGB,2270.28,Cilandak,1990,36,3,0,83.2,0,Hak Tanggungan,0,0,3,Rendah
+1371001432796,HM,2160.7,Pesanggrahan,1975,51,2,0,93.6,0,Roya,3,0,2,Rendah
+1371001433836,HM,445.91,Pasar Minggu,1976,50,3,0,85.5,0,PTSL,1,0,4,Sedang
+1371001434506,HM,78.51,Kebayoran Baru,2000,26,3,0,68.8,0,Pemecahan,7,0,4,Sedang
+1371001435525,HPL,1330.74,Cilandak,1965,61,6,0,47.1,1,Peralihan Hak,7,0,10,Tinggi
+1371001436892,HM,314.08,Cilandak,1998,28,0,0,74.0,0,PTSL,6,0,2,Rendah
+1371001437592,HM,1105.37,Kebayoran Baru,2013,13,0,0,80.2,0,Pengecekan Sertifikat,2,0,1,Rendah
+1371001438414,HP,710.04,Setiabudi,1965,61,3,0,95.2,0,Roya,5,0,3,Rendah
+1371001439346,HPL,2753.22,Cilandak,1960,66,5,0,63.9,0,Peralihan Hak,3,0,5,Sedang
+1371001440739,HM,2646.17,Kebayoran Lama,1963,63,0,0,71.4,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371001441740,HM,2465.88,Tebet,2006,20,1,0,97.7,0,Peralihan Hak,4,0,1,Rendah
+1371001442583,HM,2156.14,Jagakarsa,2013,13,2,0,88.0,0,Hak Tanggungan,1,0,2,Rendah
+1371001443242,HM,504.51,Kebayoran Lama,2022,4,1,0,70.6,0,PTSL,7,0,3,Rendah
+1371001444245,HM,192.68,Tebet,1961,65,5,0,78.3,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371001445318,HGB,1425.64,Pancoran,1990,36,1,0,65.6,0,Pemecahan,2,0,3,Rendah
+1371001446110,HP,1944.66,Jagakarsa,1963,63,5,1,69.8,1,Balik Nama,1,0,12,Tinggi
+1371001447531,HM,1139.8,Pancoran,1983,43,1,0,73.4,0,Peralihan Hak,4,0,4,Sedang
+1371001448472,HGB,2733.25,Mampang Prapatan,1979,47,3,0,85.6,0,Penggabungan,5,0,4,Sedang
+1371001449446,HM,1492.99,Kebayoran Baru,1998,28,5,0,55.7,0,Penggabungan,7,0,4,Sedang
+1371001450940,HGU,70728.57,Kebayoran Lama,2017,9,3,0,73.3,0,Hak Tanggungan,3,1,7,Sedang
+1371001451315,HGB,2914.86,Setiabudi,2010,16,5,0,85.6,0,Hak Tanggungan,1,0,3,Rendah
+1371001452827,HP,1284.25,Tebet,1964,62,2,0,76.5,0,Hak Tanggungan,0,0,3,Rendah
+1371001453272,HP,1829.38,Setiabudi,1975,51,5,0,60.7,0,Pemecahan,4,0,5,Sedang
+1371001454649,HM,2869.67,Mampang Prapatan,1977,49,2,0,63.0,0,Peralihan Hak,7,0,4,Sedang
+1371001455873,HM,1638.53,Pesanggrahan,1975,51,5,0,66.1,1,Penggabungan,0,0,8,Tinggi
+1371001456853,HM,2206.93,Pasar Minggu,1982,44,2,0,76.4,0,Hak Tanggungan,7,0,3,Rendah
+1371001457631,HM,2430.65,Pasar Minggu,1998,28,4,0,59.9,1,Pemecahan,2,0,7,Sedang
+1371001458286,HP,384.85,Setiabudi,2006,20,0,0,74.3,0,Balik Nama,7,0,2,Rendah
+1371001459439,HM,1976.72,Pesanggrahan,2019,7,5,0,74.3,0,Roya,0,0,4,Sedang
+1371001460481,HGB,3458.04,Pasar Minggu,2004,22,2,0,87.0,0,Penggabungan,7,0,2,Rendah
+1371001461860,HM,1738.67,Jagakarsa,1978,48,5,0,65.2,1,Balik Nama,2,0,8,Tinggi
+1371001462439,HM,163.33,Cilandak,1971,55,5,0,65.0,0,Peralihan Hak,2,0,5,Sedang
+1371001463841,HM,2723.34,Kebayoran Baru,1983,43,1,0,57.5,1,Roya,1,0,7,Sedang
+1371001464955,HGB,370.49,Kebayoran Baru,2010,16,1,0,92.8,0,Pengecekan Sertifikat,1,0,1,Rendah
+1371001465199,HGB,4067.87,Pesanggrahan,2022,4,4,0,47.8,0,Pemecahan,6,0,5,Sedang
+1371001466941,HM,677.74,Pancoran,1984,42,6,0,88.7,0,Peralihan Hak,0,0,5,Sedang
+1371001467609,HM,581.57,Kebayoran Lama,1971,55,5,0,40.0,1,Peralihan Hak,3,0,9,Tinggi
+1371001468640,HGB,2640.07,Setiabudi,1960,66,3,0,49.5,1,Peralihan Hak,7,0,9,Tinggi
+1371001469374,HM,1814.34,Pancoran,1964,62,3,0,63.0,0,Penggabungan,3,0,5,Sedang
+1371001470400,HP,573.13,Cilandak,2000,26,2,0,68.9,0,Penggabungan,6,0,3,Rendah
+1371001471586,HM,2451.21,Jagakarsa,1997,29,2,0,76.1,0,Hak Tanggungan,5,0,2,Tinggi
+1371001472278,HM,1092.75,Pancoran,2000,26,2,0,86.2,0,Balik Nama,6,0,2,Sedang
+1371001473745,HM,1409.53,Kebayoran Baru,1961,65,4,0,82.2,0,Pengecekan Sertifikat,7,0,4,Sedang
+1371001474699,HM,1192.55,Pancoran,1987,39,5,0,68.1,0,Pemecahan,0,0,4,Sedang
+1371001475107,HM,1588.07,Pesanggrahan,1971,55,4,0,55.3,0,Balik Nama,2,0,5,Sedang
+1371001476289,HM,1466.42,Cilandak,1981,45,2,0,57.9,0,Peralihan Hak,2,0,4,Rendah
+1371001477561,HPL,860.02,Pancoran,1999,27,4,0,84.5,0,Balik Nama,0,0,3,Rendah
+1371001478767,HM,1302.44,Pancoran,1977,49,3,0,53.2,1,Hak Tanggungan,0,0,8,Tinggi
+1371001479362,HM,2729.59,Mampang Prapatan,2001,25,2,1,72.0,0,Pengecekan Sertifikat,0,0,7,Sedang
+1371001480897,HM,1533.54,Kebayoran Lama,1978,48,3,0,55.8,0,PTSL,7,0,5,Sedang
+1371001481580,HM,2753.34,Cilandak,1992,34,6,0,65.9,0,Hak Tanggungan,6,0,5,Sedang
+1371001482584,HGB,1816.8,Pancoran,1988,38,5,0,65.3,0,Penggabungan,4,0,4,Sedang
+1371001483198,HM,2318.01,Mampang Prapatan,1984,42,5,0,40.0,0,Peralihan Hak,6,0,6,Sedang
+1371001484664,HGB,4430.8,Mampang Prapatan,1967,59,5,0,40.7,0,Pemecahan,2,0,6,Sedang
+1371001485834,HM,2381.72,Pasar Minggu,1996,30,0,0,93.0,0,Penggabungan,3,0,0,Rendah
+1371001486290,HPL,829.75,Pancoran,2022,4,3,0,64.7,0,Pengecekan Sertifikat,7,0,4,Sedang
+1371001487588,HM,107.67,Pancoran,2000,26,4,0,74.3,0,Roya,1,0,4,Rendah
+1371001488105,HP,524.15,Tebet,2006,20,5,0,72.0,0,Roya,1,0,4,Sedang
+1371001489289,HM,113.88,Kebayoran Baru,2010,16,4,1,82.3,1,Penggabungan,4,0,10,Tinggi
+1371001490163,HM,2843.83,Pancoran,1962,64,5,0,66.8,0,PTSL,2,0,5,Sedang
+1371001491791,HGU,5235.4,Kebayoran Lama,2009,17,3,0,62.4,0,Hak Tanggungan,5,0,5,Sedang
+1371001492995,HGB,1262.0,Mampang Prapatan,1975,51,2,0,80.2,0,Peralihan Hak,5,0,3,Rendah
+1371001493133,HGB,1684.75,Mampang Prapatan,2001,25,2,0,76.6,0,Peralihan Hak,2,0,2,Rendah
+1371001494731,HM,2701.89,Pancoran,2021,5,1,0,71.9,0,Roya,0,0,3,Rendah
+1371001495632,HGB,1327.49,Tebet,2016,10,5,0,79.5,0,Hak Tanggungan,0,0,3,Rendah
+1371001496731,HP,1030.12,Cilandak,1986,40,5,0,69.4,0,Balik Nama,3,0,4,Sedang
+1371001497551,HGB,1600.67,Pancoran,2012,14,2,0,72.1,0,Pengecekan Sertifikat,2,0,3,Tinggi
+1371001498991,HM,2002.19,Pancoran,1998,28,2,0,74.1,0,Penggabungan,0,0,3,Rendah
+1371001499135,HGB,1349.01,Kebayoran Baru,1968,58,2,0,61.4,0,Pemecahan,5,0,4,Sedang
+1371001500234,HGB,938.9,Kebayoran Baru,1975,51,0,0,74.6,0,Peralihan Hak,7,0,3,Rendah
+1371001501324,HPL,2210.57,Pancoran,2020,6,1,0,98.3,0,Roya,7,0,1,Rendah
+1371001502803,HM,605.26,Kebayoran Lama,2017,9,1,0,76.7,0,Pengecekan Sertifikat,0,0,2,Rendah
+1371001503169,HM,1359.18,Kebayoran Lama,2016,10,1,0,99.8,0,PTSL,1,0,1,Rendah
+1371001504211,HGU,73226.7,Tebet,1984,42,7,0,46.3,0,Roya,3,1,10,Tinggi
+1371001505758,HM,2219.92,Pancoran,1980,46,5,0,71.0,0,Pengecekan Sertifikat,7,0,5,Sedang
+1371001506476,HGB,925.61,Jagakarsa,2010,16,3,0,97.1,0,Penggabungan,4,0,2,Rendah
+1371001507734,HM,2552.41,Tebet,1961,65,2,0,82.7,0,Peralihan Hak,3,0,3,Rendah
+1371001508429,HM,1883.48,Pesanggrahan,2016,10,5,0,61.3,0,Pengecekan Sertifikat,7,0,4,Sedang
+1371001509180,HGB,2998.29,Pasar Minggu,1998,28,3,0,73.1,0,Pemecahan,5,0,4,Sedang
+1371001510636,HM,1829.4,Tebet,1999,27,3,0,63.4,1,Pengecekan Sertifikat,7,0,7,Sedang
+1371001511198,HM,1658.28,Jagakarsa,1987,39,4,0,74.8,0,Hak Tanggungan,6,0,4,Sedang
+1371001512530,HGB,2393.62,Jagakarsa,2021,5,3,0,99.9,0,Pemecahan,7,0,2,Rendah
+1371001513891,HGB,1702.85,Jagakarsa,2007,19,5,0,62.2,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371001514264,HP,2163.19,Kebayoran Lama,1963,63,4,0,50.7,0,PTSL,2,0,5,Sedang
+1371001515280,HM,1561.82,Pasar Minggu,1993,33,3,0,65.4,0,Penggabungan,0,0,4,Sedang
+1371001516952,HM,2617.64,Pasar Minggu,2014,12,4,0,82.7,0,PTSL,5,0,3,Rendah
+1371001517372,HPL,2033.69,Pesanggrahan,1964,62,5,0,80.3,0,Hak Tanggungan,2,0,4,Sedang
+1371001518434,HM,1119.86,Jagakarsa,2006,20,1,0,69.2,0,PTSL,0,0,3,Rendah
+1371001519715,HM,108.1,Pasar Minggu,1975,51,6,0,67.0,1,Peralihan Hak,6,0,9,Tinggi
+1371001520215,HM,224.53,Setiabudi,1991,35,5,0,51.3,1,Pengecekan Sertifikat,3,0,7,Rendah
+1371001521154,HM,1087.8,Kebayoran Baru,2015,11,1,0,84.9,0,PTSL,4,0,2,Tinggi
+1371001522858,HP,1413.21,Cilandak,1991,35,7,0,64.2,0,Pemecahan,6,0,5,Sedang
+1371001523951,HGB,3400.26,Pasar Minggu,1962,64,5,0,49.1,1,Penggabungan,2,0,9,Tinggi
+1371001524987,HGB,1480.33,Tebet,1961,65,3,0,68.0,0,Peralihan Hak,6,0,5,Sedang
+1371001525120,HM,729.12,Jagakarsa,2006,20,1,0,86.9,0,Roya,4,0,2,Rendah
+1371001526576,HM,2352.51,Pasar Minggu,2018,8,5,0,74.8,0,Balik Nama,4,0,4,Sedang
+1371001527863,HM,2325.3,Mampang Prapatan,1978,48,4,0,63.8,0,Peralihan Hak,2,0,5,Sedang
+1371001528859,HM,1179.67,Tebet,2018,8,0,0,80.4,0,Peralihan Hak,6,0,1,Rendah
+1371001529424,HM,558.47,Pesanggrahan,1988,38,5,0,54.0,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371001530540,HM,377.18,Pancoran,1963,63,1,0,84.6,1,Hak Tanggungan,4,0,6,Sedang
+1371001531234,HM,307.03,Kebayoran Lama,1993,33,1,0,82.7,0,PTSL,6,0,2,Rendah
+1371001532225,HGB,2642.19,Pasar Minggu,2021,5,3,0,63.8,0,Penggabungan,0,0,4,Sedang
+1371001533439,HGB,1799.09,Pancoran,1975,51,2,0,93.0,0,Roya,3,0,2,Sedang
+1371001534307,HM,1034.22,Setiabudi,2020,6,3,0,91.0,0,Pemecahan,5,0,2,Rendah
+1371001535974,HM,2886.52,Setiabudi,2001,25,2,0,64.3,0,Penggabungan,2,0,3,Rendah
+1371001536172,HGB,1559.59,Pasar Minggu,1984,42,5,0,54.7,0,Peralihan Hak,0,0,5,Sedang
+1371001537575,HGB,3072.72,Kebayoran Baru,2003,23,4,0,57.1,0,Peralihan Hak,3,0,4,Sedang
+1371001538600,HGU,19672.24,Mampang Prapatan,1985,41,1,0,72.8,0,Balik Nama,3,1,7,Sedang
+1371001539153,HM,840.83,Cilandak,1965,61,4,0,73.4,0,PTSL,7,0,5,Sedang
+1371001540496,HGU,89435.57,Setiabudi,2014,12,1,0,74.7,0,Penggabungan,6,1,6,Sedang
+1371001541946,HM,1181.48,Pasar Minggu,1983,43,1,1,76.8,0,Pengecekan Sertifikat,1,0,7,Sedang
+1371001542198,HM,1962.8,Jagakarsa,1995,31,2,0,63.0,0,Roya,2,0,3,Rendah
+1371001543229,HM,2929.57,Setiabudi,2006,20,1,0,81.6,0,Balik Nama,1,0,2,Rendah
+1371001544248,HM,1674.82,Kebayoran Baru,1965,61,2,0,79.6,0,Penggabungan,7,0,3,Rendah
+1371001545149,HM,950.77,Mampang Prapatan,2005,21,2,0,68.6,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371001546895,HM,1619.25,Kebayoran Lama,1983,43,7,1,69.3,0,Peralihan Hak,7,0,10,Tinggi
+1371001547140,HGB,3146.18,Pancoran,1994,32,4,0,50.9,0,Balik Nama,0,0,4,Sedang
+1371001548352,HM,381.49,Cilandak,1988,38,5,0,70.6,0,Penggabungan,4,0,4,Sedang
+1371001549842,HM,71.15,Mampang Prapatan,2008,18,0,0,88.1,0,Hak Tanggungan,0,0,1,Rendah
+1371001550994,HM,2658.42,Cilandak,1971,55,1,0,80.2,0,Penggabungan,4,0,3,Rendah
+1371001551237,HM,2030.28,Pasar Minggu,1966,60,2,0,72.4,0,Pengecekan Sertifikat,0,0,4,Sedang
+1371001552423,HM,930.07,Kebayoran Baru,1985,41,6,0,68.0,1,Balik Nama,1,0,9,Tinggi
+1371001553260,HM,702.43,Kebayoran Lama,1967,59,5,1,75.5,1,PTSL,1,0,11,Tinggi
+1371001554272,HM,2065.08,Pasar Minggu,1975,51,2,0,85.0,0,Pemecahan,5,0,3,Rendah
+1371001555948,HGB,4407.12,Pancoran,2001,25,2,0,83.0,0,Hak Tanggungan,5,0,2,Rendah
+1371001556403,HP,932.46,Pesanggrahan,2011,15,2,0,94.7,0,Balik Nama,4,0,1,Rendah
+1371001557649,HM,998.6,Tebet,2003,23,4,1,56.6,1,Pemecahan,1,0,11,Tinggi
+1371001558240,HGB,3384.79,Cilandak,1980,46,1,0,62.2,0,PTSL,2,0,4,Sedang
+1371001559356,HP,2685.46,Jagakarsa,2011,15,2,0,98.5,0,PTSL,3,0,1,Rendah
+1371001560424,HPL,2746.41,Jagakarsa,1985,41,7,0,59.7,0,Pemecahan,7,0,6,Sedang
+1371001561627,HGB,1882.85,Kebayoran Baru,1971,55,2,0,79.9,0,Pemecahan,5,0,3,Rendah
+1371001562909,HP,404.92,Kebayoran Lama,2007,19,4,0,84.4,0,Roya,0,0,3,Rendah
+1371001563318,HP,1347.99,Pasar Minggu,1992,34,4,0,77.4,0,Balik Nama,0,0,3,Rendah
+1371001564679,HGB,4670.46,Kebayoran Baru,1983,43,5,0,68.7,0,Pemecahan,2,0,5,Sedang
+1371001565544,HM,2657.41,Setiabudi,2001,25,1,0,92.8,0,Penggabungan,1,0,1,Rendah
+1371001566814,HM,158.07,Pasar Minggu,2005,21,5,0,73.9,0,Hak Tanggungan,3,0,4,Sedang
+1371001567400,HM,1919.95,Jagakarsa,1974,52,3,0,71.0,0,Balik Nama,7,0,5,Sedang
+1371001568480,HM,2723.24,Kebayoran Lama,1967,59,6,0,57.5,0,Penggabungan,1,0,6,Sedang
+1371001569659,HM,2931.18,Pancoran,1992,34,6,0,33.7,1,Pengecekan Sertifikat,4,0,9,Tinggi
+1371001570498,HM,1967.89,Pasar Minggu,1963,63,4,0,45.8,0,PTSL,3,0,6,Sedang
+1371001571782,HGB,191.88,Jagakarsa,2000,26,5,0,86.6,0,PTSL,5,0,3,Rendah
+1371001572112,HGB,2556.04,Jagakarsa,1987,39,4,1,46.4,0,Pengecekan Sertifikat,4,0,9,Tinggi
+1371001573413,HGU,47344.6,Mampang Prapatan,1973,53,5,0,65.2,0,Pengecekan Sertifikat,4,1,8,Tinggi
+1371001574256,HM,75.71,Cilandak,1997,29,0,0,80.3,0,Hak Tanggungan,2,0,1,Rendah
+1371001575229,HM,2944.49,Mampang Prapatan,1983,43,0,0,61.7,0,Peralihan Hak,7,0,3,Rendah
+1371001576147,HGB,4912.93,Kebayoran Lama,1984,42,0,0,82.7,0,Pemecahan,2,0,2,Rendah
+1371001577419,HGU,29384.21,Pesanggrahan,1973,53,2,1,61.7,1,PTSL,1,1,14,Tinggi
+1371001578295,HPL,103.49,Tebet,2002,24,5,0,82.4,0,PTSL,0,0,3,Rendah
+1371001579781,HP,1132.56,Tebet,2016,10,1,0,78.5,0,Hak Tanggungan,0,0,2,Rendah
+1371001580551,HP,812.69,Tebet,1998,28,0,0,63.1,0,PTSL,2,0,2,Rendah
+1371001581807,HM,2548.45,Tebet,1974,52,7,0,42.9,1,Hak Tanggungan,6,0,10,Tinggi
+1371001582895,HM,523.43,Jagakarsa,2012,14,1,0,87.8,1,Penggabungan,1,0,5,Sedang
+1371001583806,HM,2382.42,Tebet,1967,59,5,0,53.5,0,Penggabungan,0,0,5,Sedang
+1371001584478,HGB,3611.89,Pasar Minggu,1978,48,7,0,84.2,0,Penggabungan,4,0,5,Tinggi
+1371001585976,HP,1163.31,Pesanggrahan,1962,64,4,1,56.0,1,Balik Nama,4,0,12,Tinggi
+1371001586446,HM,479.87,Kebayoran Baru,2013,13,5,0,62.0,0,Balik Nama,4,0,4,Sedang
+1371001587841,HGB,1543.64,Pancoran,1962,64,5,0,66.5,0,Peralihan Hak,0,0,5,Sedang
+1371001588255,HM,1873.06,Kebayoran Baru,1994,32,0,0,54.2,1,PTSL,1,0,5,Sedang
+1371001589970,HM,1346.18,Kebayoran Baru,1972,54,2,0,89.0,0,Pemecahan,2,0,3,Rendah
+1371001590372,HM,1144.83,Pesanggrahan,1973,53,4,0,66.4,0,Balik Nama,5,0,5,Sedang
+1371001591663,HM,2721.9,Kebayoran Baru,1998,28,3,0,60.1,0,Balik Nama,5,0,4,Sedang
+1371001592418,HP,2472.52,Kebayoran Lama,2010,16,4,0,77.2,0,Hak Tanggungan,6,0,3,Rendah
+1371001593306,HM,2443.0,Kebayoran Lama,1961,65,2,0,68.2,0,Penggabungan,4,0,4,Sedang
+1371001594396,HGU,9217.74,Kebayoran Baru,1969,57,1,0,67.5,0,Peralihan Hak,3,1,7,Sedang
+1371001595646,HGB,3204.66,Mampang Prapatan,1978,48,2,0,54.6,0,PTSL,4,0,4,Sedang
+1371001596200,HM,932.87,Pesanggrahan,2019,7,1,0,61.4,0,Balik Nama,3,0,3,Rendah
+1371001597277,HM,2125.93,Pasar Minggu,1963,63,5,0,51.3,0,Pemecahan,1,0,5,Sedang
+1371001598926,HGU,95371.6,Jagakarsa,1971,55,3,0,84.7,0,PTSL,4,1,7,Sedang
+1371001599176,HM,1820.0,Kebayoran Lama,1985,41,5,0,69.9,1,Peralihan Hak,2,0,8,Tinggi
+1371001600749,HP,2994.55,Pasar Minggu,1980,46,1,0,60.2,0,Balik Nama,2,0,4,Sedang
+1371001601370,HM,2954.35,Pasar Minggu,1963,63,2,0,63.9,0,Pemecahan,5,0,4,Sedang
+1371001602387,HGB,4496.69,Setiabudi,1994,32,6,0,68.8,1,Roya,0,0,8,Rendah
+1371001603426,HGU,25904.59,Jagakarsa,1998,28,1,0,61.1,0,PTSL,0,1,6,Sedang
+1371001604444,HM,2697.1,Pancoran,1971,55,2,0,80.9,0,Roya,2,0,3,Rendah
+1371001605737,HM,2957.63,Pasar Minggu,2003,23,3,0,77.0,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371001606823,HPL,2346.89,Setiabudi,1963,63,2,0,52.7,0,Penggabungan,6,0,4,Sedang
+1371001607426,HM,242.29,Jagakarsa,2006,20,0,1,80.8,1,Penggabungan,4,0,8,Tinggi
+1371001608254,HM,1001.79,Pesanggrahan,1976,50,3,0,54.7,0,Pengecekan Sertifikat,2,0,5,Sedang
+1371001609102,HM,2694.86,Pancoran,1974,52,5,0,71.5,0,Pemecahan,2,0,5,Sedang
+1371001610751,HM,2316.64,Jagakarsa,1972,54,3,0,65.3,0,Penggabungan,3,0,5,Sedang
+1371001611924,HGB,3583.35,Kebayoran Baru,2014,12,3,0,76.2,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371001612130,HGB,1505.78,Pancoran,1991,35,2,0,75.4,0,Peralihan Hak,5,0,2,Rendah
+1371001613629,HM,1275.03,Cilandak,2003,23,1,0,61.3,0,Penggabungan,6,0,3,Rendah
+1371001614296,HGU,62242.89,Cilandak,1972,54,2,1,77.4,0,Pengecekan Sertifikat,5,1,10,Tinggi
+1371001615289,HM,2436.35,Pancoran,1963,63,2,0,76.7,0,Penggabungan,3,0,3,Rendah
+1371001616844,HM,916.65,Jagakarsa,1962,64,5,0,66.6,0,Pemecahan,2,0,5,Sedang
+1371001617326,HGB,4194.6,Setiabudi,1987,39,1,1,63.2,0,Pengecekan Sertifikat,0,0,7,Sedang
+1371001618373,HPL,2192.32,Setiabudi,1980,46,5,0,45.9,0,Peralihan Hak,6,0,6,Sedang
+1371001619211,HM,2541.44,Tebet,2008,18,5,0,61.5,0,Peralihan Hak,7,0,4,Sedang
+1371001620912,HM,993.66,Setiabudi,2009,17,3,0,95.6,0,Pemecahan,0,0,2,Tinggi
+1371001621914,HM,2238.57,Tebet,1979,47,4,0,61.7,0,Penggabungan,1,0,5,Sedang
+1371001622920,HGU,47836.95,Pesanggrahan,1987,39,4,0,43.4,0,PTSL,1,1,8,Tinggi
+1371001623306,HM,457.28,Setiabudi,1984,42,4,1,74.6,1,PTSL,6,0,12,Tinggi
+1371001624268,HM,1281.14,Pesanggrahan,2002,24,4,0,61.5,0,PTSL,1,0,4,Sedang
+1371001625945,HGB,3077.71,Kebayoran Baru,1999,27,1,0,82.0,0,PTSL,0,0,2,Rendah
+1371001626651,HM,2845.71,Cilandak,2001,25,0,0,78.0,0,PTSL,2,0,1,Rendah
+1371001627337,HM,2710.59,Setiabudi,1963,63,6,0,53.1,1,PTSL,2,0,9,Tinggi
+1371001628141,HM,194.35,Kebayoran Baru,1981,45,3,0,70.1,0,PTSL,3,0,5,Rendah
+1371001629818,HM,2523.02,Setiabudi,2020,6,0,0,73.0,0,Penggabungan,4,0,2,Rendah
+1371001630821,HM,1551.18,Pesanggrahan,1981,45,5,0,63.4,0,Pemecahan,1,0,5,Sedang
+1371001631109,HP,2120.79,Pesanggrahan,1970,56,2,0,64.5,0,Hak Tanggungan,0,0,4,Sedang
+1371001632529,HGB,2161.6,Kebayoran Baru,1972,54,3,1,61.8,1,Pemecahan,0,0,12,Tinggi
+1371001633534,HGB,448.53,Tebet,1961,65,5,0,74.8,0,Pemecahan,5,0,5,Sedang
+1371001634517,HPL,393.16,Kebayoran Baru,2009,17,0,0,90.2,0,Penggabungan,5,0,0,Rendah
+1371001635431,HM,57.61,Pancoran,1960,66,4,0,71.3,0,Peralihan Hak,2,0,5,Sedang
+1371001636395,HM,1515.92,Jagakarsa,1997,29,0,0,88.8,0,PTSL,7,0,1,Rendah
+1371001637400,HP,2850.23,Pancoran,1985,41,1,0,66.9,0,PTSL,4,0,4,Sedang
+1371001638927,HM,1739.23,Pancoran,1965,61,6,0,52.5,1,Balik Nama,6,0,9,Tinggi
+1371001639991,HGB,2857.24,Tebet,2015,11,2,0,75.5,0,Peralihan Hak,6,0,2,Rendah
+1371001640200,HGB,2018.1,Cilandak,2006,20,5,0,57.5,1,Pemecahan,2,0,7,Sedang
+1371001641748,HM,2749.19,Pesanggrahan,2011,15,5,0,69.7,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371001642615,HM,1015.11,Cilandak,2019,7,5,0,70.2,0,Pemecahan,4,0,4,Sedang
+1371001643329,HM,2129.09,Kebayoran Lama,2017,9,0,0,60.2,0,PTSL,3,0,2,Rendah
+1371001644267,HM,2098.0,Pancoran,2004,22,1,0,93.9,0,Pemecahan,5,0,1,Rendah
+1371001645776,HM,798.96,Mampang Prapatan,1993,33,3,0,62.1,0,Peralihan Hak,2,0,4,Sedang
+1371001646427,HM,238.14,Pancoran,2003,23,3,0,80.0,0,Pengecekan Sertifikat,0,0,3,Rendah
+1371001647216,HGB,498.2,Pancoran,1988,38,3,0,84.7,0,Penggabungan,0,0,3,Rendah
+1371001648971,HP,985.54,Setiabudi,1971,55,4,0,69.1,0,Roya,3,0,5,Sedang
+1371001649932,HGU,86621.96,Tebet,1984,42,3,0,50.8,1,Pengecekan Sertifikat,7,1,11,Tinggi
+1371001650476,HM,2468.36,Kebayoran Baru,1989,37,3,0,83.7,0,Pengecekan Sertifikat,1,0,3,Rendah
+1371001651483,HM,706.21,Tebet,1962,64,3,0,75.9,0,PTSL,4,0,4,Sedang
+1371001652478,HM,1608.28,Cilandak,2013,13,3,0,94.2,0,PTSL,1,0,2,Rendah
+1371001653271,HM,169.79,Pancoran,2017,9,4,0,59.1,0,Hak Tanggungan,5,0,4,Tinggi
+1371001654194,HP,682.05,Kebayoran Baru,1986,40,3,0,57.3,0,Balik Nama,1,0,4,Sedang
+1371001655345,HM,2297.2,Setiabudi,1991,35,3,0,69.6,0,Balik Nama,3,0,4,Sedang
+1371001656447,HM,2390.53,Kebayoran Baru,2012,14,5,1,58.4,1,PTSL,6,0,11,Tinggi
+1371001657239,HGU,44620.02,Pasar Minggu,1988,38,3,0,83.5,0,Peralihan Hak,2,1,6,Sedang
+1371001658131,HM,470.04,Pancoran,2003,23,5,0,82.0,0,Roya,7,0,3,Rendah
+1371001659936,HM,1675.55,Setiabudi,1992,34,2,0,89.8,0,Balik Nama,0,0,2,Rendah
+1371001660888,HM,1296.99,Cilandak,1977,49,0,0,91.6,0,Pemecahan,0,0,1,Rendah
+1371001661374,HGB,175.44,Cilandak,2010,16,4,0,70.1,1,Roya,1,0,7,Sedang
+1371001662652,HGB,2689.0,Mampang Prapatan,1972,54,4,1,86.2,1,Penggabungan,1,0,11,Tinggi
+1371001663228,HM,2808.85,Kebayoran Baru,1974,52,0,0,70.9,0,PTSL,3,0,3,Rendah
+1371001664933,HP,478.78,Kebayoran Baru,2003,23,0,0,67.3,0,Balik Nama,7,0,2,Rendah
+1371001665830,HP,1380.08,Cilandak,2004,22,1,0,92.0,0,Balik Nama,1,0,1,Rendah
+1371001666258,HGU,25065.99,Kebayoran Baru,2020,6,1,0,87.7,0,Penggabungan,2,1,5,Sedang
+1371001667291,HM,1135.18,Kebayoran Baru,2004,22,4,0,94.6,0,Peralihan Hak,0,0,2,Rendah
+1371001668399,HM,1915.9,Tebet,1961,65,4,0,48.5,0,Peralihan Hak,5,0,6,Sedang
+1371001669184,HP,1559.52,Pesanggrahan,2013,13,1,0,73.3,0,Penggabungan,4,0,3,Rendah
+1371001670411,HM,2976.19,Pesanggrahan,1986,40,1,0,81.1,0,Pemecahan,0,0,2,Rendah
+1371001671700,HGB,4357.36,Cilandak,1960,66,2,0,52.9,0,Pengecekan Sertifikat,3,0,4,Sedang
+1371001672752,HGB,1872.25,Kebayoran Baru,1996,30,5,0,71.8,0,PTSL,1,0,4,Sedang
+1371001673106,HM,1234.63,Mampang Prapatan,1970,56,3,0,76.1,0,Penggabungan,3,0,4,Sedang
+1371001674416,HGB,2627.86,Jagakarsa,1986,40,2,0,52.6,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371001675848,HP,1609.38,Pancoran,1989,37,6,1,57.7,0,Pemecahan,6,0,9,Tinggi
+1371001676882,HGB,908.09,Setiabudi,1964,62,5,0,66.2,1,Balik Nama,0,0,8,Tinggi
+1371001677605,HM,2892.79,Pasar Minggu,2013,13,0,0,60.6,0,Balik Nama,4,0,2,Rendah
+1371001678761,HP,2738.89,Kebayoran Baru,1992,34,7,0,67.9,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371001679321,HM,2920.07,Mampang Prapatan,2020,6,4,0,85.0,0,Hak Tanggungan,0,0,3,Tinggi
+1371001680880,HGB,4351.15,Cilandak,1989,37,2,0,67.4,0,Peralihan Hak,7,0,3,Rendah
+1371001681525,HGU,21245.33,Pasar Minggu,1997,29,4,0,63.1,0,Pemecahan,6,1,7,Sedang
+1371001682721,HGB,949.21,Pesanggrahan,2011,15,2,0,61.1,0,PTSL,2,0,3,Rendah
+1371001683335,HM,2559.67,Pasar Minggu,1973,53,5,0,71.0,1,Penggabungan,3,0,8,Tinggi
+1371001684255,HM,120.22,Pesanggrahan,2017,9,0,0,65.0,0,Pemecahan,5,0,2,Rendah
+1371001685579,HM,2511.49,Pasar Minggu,1971,55,2,0,62.2,1,PTSL,4,0,7,Sedang
+1371001686569,HM,1516.99,Tebet,2022,4,4,0,90.7,0,Hak Tanggungan,6,0,2,Rendah
+1371001687613,HM,2036.0,Kebayoran Baru,2000,26,4,0,65.7,0,PTSL,7,0,4,Sedang
+1371001688826,HGB,3869.72,Pesanggrahan,1992,34,1,0,54.2,1,Balik Nama,2,0,6,Sedang
+1371001689793,HM,1137.44,Pancoran,1973,53,2,0,93.3,0,PTSL,0,0,2,Rendah
+1371001690371,HGB,2773.64,Cilandak,1995,31,4,0,53.7,0,PTSL,3,0,4,Sedang
+1371001691519,HP,1300.18,Kebayoran Baru,1994,32,6,0,52.1,0,PTSL,4,0,5,Sedang
+1371001692176,HM,1254.64,Mampang Prapatan,2021,5,4,0,67.0,0,Roya,6,0,4,Sedang
+1371001693807,HGB,4292.47,Tebet,2012,14,4,0,84.0,0,PTSL,2,0,3,Rendah
+1371001694221,HGB,3772.44,Jagakarsa,1990,36,3,0,85.6,0,Penggabungan,7,0,3,Rendah
+1371001695162,HM,1773.21,Kebayoran Baru,1984,42,1,0,71.9,0,PTSL,0,0,4,Sedang
+1371001696567,HM,987.43,Pancoran,1984,42,4,0,82.0,0,Peralihan Hak,4,0,4,Sedang
+1371001697928,HGB,4513.34,Pancoran,1983,43,4,0,44.7,0,Roya,3,0,6,Sedang
+1371001698438,HPL,378.59,Pasar Minggu,1960,66,3,0,70.3,0,PTSL,5,0,5,Sedang
+1371001699266,HGB,363.21,Setiabudi,1962,64,3,0,55.1,0,Hak Tanggungan,2,0,5,Sedang
+1371001700265,HP,522.13,Jagakarsa,2007,19,1,0,96.4,0,Hak Tanggungan,7,0,1,Rendah
+1371001701852,HPL,1608.31,Pesanggrahan,1976,50,2,0,78.1,0,Pengecekan Sertifikat,0,0,3,Rendah
+1371001702693,HM,1680.01,Pasar Minggu,1985,41,1,0,68.1,0,Hak Tanggungan,6,0,4,Sedang
+1371001703544,HGB,3817.14,Pasar Minggu,2003,23,2,0,93.1,0,Peralihan Hak,3,0,1,Rendah
+1371001704933,HM,1310.9,Jagakarsa,1998,28,0,0,85.2,0,Pemecahan,4,0,1,Rendah
+1371001705194,HPL,1552.95,Pasar Minggu,1982,44,4,0,46.8,0,Peralihan Hak,2,0,6,Sedang
+1371001706654,HM,583.81,Pancoran,2007,19,1,0,84.1,0,Penggabungan,3,0,2,Rendah
+1371001707423,HM,1415.9,Kebayoran Baru,1969,57,6,0,82.4,1,Pengecekan Sertifikat,3,0,8,Tinggi
+1371001708309,HP,1150.44,Pesanggrahan,1989,37,3,1,55.5,1,PTSL,2,0,11,Tinggi
+1371001709925,HM,2015.09,Kebayoran Baru,1966,60,5,0,33.1,1,Peralihan Hak,0,0,9,Tinggi
+1371001710960,HGB,3884.11,Mampang Prapatan,1993,33,2,0,80.0,0,Pengecekan Sertifikat,3,0,2,Rendah
+1371001711850,HM,2349.06,Pasar Minggu,1965,61,1,0,67.1,0,Peralihan Hak,3,0,4,Sedang
+1371001712233,HPL,1306.68,Jagakarsa,2019,7,1,1,77.2,1,Penggabungan,5,0,9,Tinggi
+1371001713749,HP,745.52,Tebet,2001,25,3,0,88.5,0,Balik Nama,3,0,3,Rendah
+1371001714422,HM,857.38,Cilandak,1975,51,1,0,71.7,0,PTSL,4,0,4,Sedang
+1371001715441,HGB,1071.66,Setiabudi,1998,28,4,0,68.2,0,Roya,3,0,4,Sedang
+1371001716274,HM,1642.76,Setiabudi,1982,44,5,0,41.8,0,Pemecahan,3,0,6,Sedang
+1371001717629,HGB,4984.11,Jagakarsa,1992,34,5,0,68.1,0,Roya,5,0,4,Sedang
+1371001718870,HGB,581.86,Pesanggrahan,1970,56,2,0,74.9,0,PTSL,5,0,4,Sedang
+1371001719308,HGU,50144.7,Jagakarsa,1991,35,3,0,79.7,0,Pengecekan Sertifikat,7,1,6,Sedang
+1371001720583,HM,628.56,Kebayoran Baru,1966,60,4,0,73.5,0,Pemecahan,3,0,5,Sedang
+1371001721682,HM,2597.28,Jagakarsa,1969,57,4,0,47.9,0,Penggabungan,0,0,6,Sedang
+1371001722666,HGB,435.94,Pancoran,1996,30,2,0,94.4,0,Pemecahan,4,0,1,Rendah
+1371001723334,HGB,4455.2,Pesanggrahan,1991,35,6,0,78.2,1,Penggabungan,3,0,7,Sedang
+1371001724125,HM,2577.01,Setiabudi,1978,48,5,0,88.9,0,PTSL,0,0,4,Sedang
+1371001725845,HM,1209.87,Tebet,1963,63,3,1,55.5,1,Roya,6,0,12,Tinggi
+1371001726636,HM,397.73,Kebayoran Lama,1986,40,3,0,68.6,0,Pengecekan Sertifikat,5,0,4,Sedang
+1371001727733,HP,834.55,Kebayoran Baru,2018,8,1,0,86.5,1,Balik Nama,5,0,5,Sedang
+1371001728578,HM,1820.09,Cilandak,2004,22,2,0,97.0,0,PTSL,5,0,1,Rendah
+1371001729447,HM,498.51,Cilandak,1963,63,4,0,79.5,0,Pengecekan Sertifikat,7,0,4,Sedang
+1371001730326,HP,1982.06,Kebayoran Baru,2019,7,4,0,67.4,0,Hak Tanggungan,5,0,4,Sedang
+1371001731692,HM,1342.58,Kebayoran Lama,1986,40,2,0,80.0,0,Peralihan Hak,5,0,2,Rendah
+1371001732847,HGB,3436.03,Pesanggrahan,1996,30,1,0,66.8,0,Pengecekan Sertifikat,6,0,3,Rendah
+1371001733392,HM,760.73,Cilandak,1960,66,1,0,84.5,0,PTSL,5,0,3,Rendah
+1371001734121,HP,2478.82,Tebet,1979,47,2,0,74.8,0,Hak Tanggungan,5,0,4,Sedang
+1371001735239,HGB,4766.25,Kebayoran Lama,2009,17,0,0,91.9,0,PTSL,0,0,0,Sedang
+1371001736620,HP,2228.51,Kebayoran Lama,1980,46,3,0,71.4,0,PTSL,3,0,5,Sedang
+1371001737311,HM,1349.05,Kebayoran Lama,1970,56,4,0,70.6,0,PTSL,2,0,5,Sedang
+1371001738831,HM,321.01,Kebayoran Lama,1965,61,6,1,50.4,1,Pengecekan Sertifikat,7,0,13,Tinggi
+1371001739344,HGB,1965.69,Mampang Prapatan,2018,8,5,0,75.5,1,Roya,4,0,6,Sedang
+1371001740543,HM,1547.68,Pancoran,2011,15,3,0,82.2,0,Pemecahan,4,0,3,Rendah
+1371001741303,HM,1400.63,Kebayoran Baru,1962,64,2,0,67.0,0,Penggabungan,4,0,4,Sedang
+1371001742508,HM,2457.91,Pasar Minggu,2018,8,5,0,88.5,0,Roya,5,0,3,Rendah
+1371001743709,HPL,2737.01,Tebet,2011,15,0,0,84.4,0,Hak Tanggungan,6,0,1,Rendah
+1371001744815,HGB,3432.3,Jagakarsa,1982,44,4,0,50.6,0,Pemecahan,1,0,5,Sedang
+1371001745764,HGB,431.43,Cilandak,2001,25,4,0,57.6,1,Penggabungan,7,0,7,Sedang
+1371001746556,HGB,997.39,Cilandak,1976,50,4,0,53.2,0,Hak Tanggungan,6,0,5,Sedang
+1371001747510,HM,1951.62,Pancoran,1975,51,1,0,73.0,0,Roya,1,0,4,Sedang
+1371001748392,HM,899.1,Pesanggrahan,2005,21,3,0,80.6,0,Balik Nama,4,0,3,Rendah
+1371001749988,HM,2444.95,Cilandak,1972,54,6,0,54.8,0,Pengecekan Sertifikat,3,0,6,Sedang
+1371001750759,HGB,280.32,Tebet,1982,44,2,0,52.8,1,Pengecekan Sertifikat,3,0,7,Sedang
+1371001751901,HM,838.29,Pesanggrahan,1982,44,4,0,73.5,0,Roya,6,0,5,Sedang
+1371001752764,HP,2713.31,Setiabudi,1969,57,2,0,61.0,0,Peralihan Hak,2,0,4,Sedang
+1371001753178,HGU,76374.65,Tebet,2012,14,1,0,81.6,0,Balik Nama,6,1,5,Sedang
+1371001754338,HM,1302.24,Cilandak,2002,24,4,0,72.6,0,Hak Tanggungan,5,0,4,Sedang
+1371001755513,HGB,3086.5,Mampang Prapatan,2014,12,2,0,70.6,0,Pemecahan,6,0,3,Rendah
+1371001756382,HM,405.3,Mampang Prapatan,1993,33,1,1,63.8,1,Peralihan Hak,5,0,10,Tinggi
+1371001757916,HPL,132.56,Pasar Minggu,1971,55,2,0,44.8,0,Penggabungan,4,0,5,Rendah
+1371001758542,HP,1076.21,Pesanggrahan,1977,49,2,0,83.4,0,Peralihan Hak,1,0,3,Rendah
+1371001759298,HP,1718.04,Kebayoran Lama,1982,44,5,0,62.0,1,Peralihan Hak,7,0,8,Tinggi
+1371001760637,HM,1086.76,Pasar Minggu,2019,7,5,0,60.4,0,Balik Nama,5,0,4,Sedang
+1371001761440,HM,2829.1,Pancoran,1974,52,1,0,89.6,0,Peralihan Hak,2,0,3,Rendah
+1371001762215,HM,801.4,Jagakarsa,2003,23,1,0,75.4,0,Penggabungan,2,0,2,Rendah
+1371001763951,HM,879.58,Setiabudi,1967,59,7,0,59.1,0,Penggabungan,0,0,6,Sedang
+1371001764949,HM,1922.74,Tebet,2020,6,5,0,69.1,0,Penggabungan,2,0,4,Sedang
+1371001765797,HM,61.4,Mampang Prapatan,2000,26,4,0,58.2,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371001766382,HPL,2196.29,Pasar Minggu,1987,39,5,0,46.8,0,Balik Nama,7,0,5,Sedang
+1371001767848,HM,1163.53,Cilandak,1981,45,7,0,77.6,0,Pemecahan,3,0,5,Sedang
+1371001768359,HM,2934.36,Pasar Minggu,1982,44,4,0,61.7,1,Pemecahan,5,0,8,Tinggi
+1371001769890,HGU,64911.42,Kebayoran Lama,1974,52,5,0,77.6,0,Balik Nama,6,1,7,Sedang
+1371001770894,HGB,4026.45,Pancoran,1997,29,5,1,95.8,0,PTSL,7,0,6,Sedang
+1371001771253,HGB,4391.64,Pasar Minggu,2014,12,1,0,60.1,0,Hak Tanggungan,3,0,3,Rendah
+1371001772383,HGB,1289.72,Pancoran,1975,51,2,0,74.0,0,PTSL,0,0,4,Sedang
+1371001773728,HP,2860.24,Cilandak,2007,19,3,0,64.7,0,Pemecahan,4,0,4,Sedang
+1371001774310,HGB,1194.88,Jagakarsa,1995,31,6,0,62.1,0,PTSL,7,0,5,Sedang
+1371001775821,HM,1311.44,Kebayoran Baru,2008,18,5,0,91.4,0,Balik Nama,2,0,2,Rendah
+1371001776710,HGB,3568.34,Tebet,2008,18,0,0,62.9,0,PTSL,0,0,2,Rendah
+1371001777303,HM,2627.24,Pancoran,1962,64,4,0,89.2,0,Roya,5,0,4,Sedang
+1371001778797,HM,644.59,Kebayoran Baru,1961,65,4,0,80.4,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371001779138,HM,2134.7,Cilandak,2017,9,0,0,75.8,0,Pengecekan Sertifikat,1,0,1,Rendah
+1371001780445,HM,2301.81,Jagakarsa,1969,57,4,0,43.8,0,Peralihan Hak,0,0,6,Sedang
+1371001781260,HGB,4972.31,Pancoran,1996,30,1,1,83.5,0,Hak Tanggungan,4,0,6,Sedang
+1371001782100,HM,1539.5,Cilandak,2007,19,0,0,79.8,0,Hak Tanggungan,1,0,1,Rendah
+1371001783766,HM,707.82,Pancoran,1991,35,1,0,49.1,0,Balik Nama,1,0,4,Sedang
+1371001784237,HM,1167.84,Pancoran,1960,66,5,0,68.6,1,Peralihan Hak,2,0,8,Tinggi
+1371001785724,HGU,93146.53,Pancoran,1960,66,6,0,50.9,1,Hak Tanggungan,3,1,12,Tinggi
+1371001786167,HM,2094.76,Jagakarsa,2002,24,0,0,100.0,0,Hak Tanggungan,6,0,0,Rendah
+1371001787901,HGB,4091.86,Jagakarsa,2016,10,2,0,73.3,0,PTSL,3,0,3,Rendah
+1371001788979,HP,1644.77,Pasar Minggu,1981,45,3,0,62.5,0,PTSL,6,0,5,Sedang
+1371001789384,HM,755.17,Pesanggrahan,1994,32,4,0,81.8,0,Peralihan Hak,4,0,3,Rendah
+1371001790537,HGB,4117.95,Kebayoran Baru,2018,8,4,0,86.5,0,Hak Tanggungan,3,0,3,Rendah
+1371001791658,HM,1526.68,Pasar Minggu,2011,15,5,0,85.7,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371001792630,HM,571.7,Kebayoran Baru,1994,32,3,0,91.7,0,Pengecekan Sertifikat,1,0,2,Rendah
+1371001793124,HGB,659.5,Jagakarsa,2001,25,1,0,67.6,1,Pengecekan Sertifikat,7,0,6,Sedang
+1371001794980,HP,1922.78,Kebayoran Baru,2020,6,1,0,75.6,0,Peralihan Hak,2,0,2,Rendah
+1371001795940,HM,2219.23,Pesanggrahan,2010,16,4,0,84.8,0,Balik Nama,7,0,3,Rendah
+1371001796537,HGB,2644.94,Setiabudi,1986,40,4,0,32.5,0,Pemecahan,5,0,5,Sedang
+1371001797598,HM,2634.19,Pesanggrahan,2003,23,0,0,88.7,0,Balik Nama,2,0,1,Rendah
+1371001798252,HGB,3331.99,Tebet,1980,46,7,0,50.4,0,Peralihan Hak,3,0,6,Sedang
+1371001799772,HGB,2041.12,Pasar Minggu,2018,8,0,0,96.6,0,Peralihan Hak,0,0,0,Tinggi
+1371001800562,HGB,2128.27,Cilandak,1965,61,6,0,69.0,0,Pemecahan,4,0,6,Sedang
+1371001801355,HGB,3065.7,Pasar Minggu,1974,52,0,0,66.1,0,Pemecahan,0,0,3,Sedang
+1371001802376,HM,1094.79,Kebayoran Lama,1981,45,5,0,59.4,1,Hak Tanggungan,5,0,8,Tinggi
+1371001803173,HGB,2865.33,Setiabudi,1972,54,2,0,84.8,0,Pemecahan,1,0,3,Rendah
+1371001804809,HGB,2592.93,Pasar Minggu,1997,29,4,0,88.4,0,Roya,1,0,3,Rendah
+1371001805156,HGB,3661.81,Pancoran,2004,22,2,0,92.3,0,Pemecahan,1,0,1,Rendah
+1371001806606,HM,2354.05,Mampang Prapatan,2016,10,2,0,93.0,0,Peralihan Hak,0,0,1,Rendah
+1371001807832,HM,1051.3,Pesanggrahan,1991,35,2,0,44.3,0,Roya,7,0,4,Sedang
+1371001808147,HM,2837.98,Pesanggrahan,1999,27,5,0,60.3,0,Balik Nama,7,0,4,Sedang
+1371001809236,HM,140.3,Setiabudi,1997,29,1,1,67.9,0,Peralihan Hak,7,0,7,Sedang
+1371001810785,HM,442.18,Pancoran,1960,66,2,0,69.0,0,Peralihan Hak,5,0,4,Sedang
+1371001811840,HM,1786.92,Jagakarsa,2004,22,0,0,85.0,0,Hak Tanggungan,1,0,1,Rendah
+1371001812172,HGB,3427.15,Setiabudi,1961,65,4,0,54.0,0,Penggabungan,6,0,5,Sedang
+1371001813338,HM,789.51,Kebayoran Lama,1994,32,5,0,89.0,0,Hak Tanggungan,6,0,3,Rendah
+1371001814645,HGU,45934.07,Cilandak,2022,4,3,0,63.7,0,Peralihan Hak,1,1,7,Sedang
+1371001815586,HM,989.24,Tebet,2009,17,0,1,91.1,1,Peralihan Hak,6,0,7,Sedang
+1371001816564,HGB,1571.22,Tebet,1991,35,4,0,62.5,0,Hak Tanggungan,7,0,4,Sedang
+1371001817335,HM,1995.02,Kebayoran Lama,1980,46,5,0,66.4,1,Pengecekan Sertifikat,3,0,8,Tinggi
+1371001818584,HM,2919.78,Pancoran,2012,14,5,0,49.4,0,PTSL,4,0,5,Sedang
+1371001819145,HGB,2109.25,Jagakarsa,2014,12,5,0,75.0,1,Peralihan Hak,6,0,6,Sedang
+1371001820884,HP,1962.24,Tebet,1983,43,1,1,77.6,0,Balik Nama,2,0,7,Sedang
+1371001821587,HM,1755.22,Pesanggrahan,1966,60,6,0,66.3,0,Hak Tanggungan,7,0,6,Sedang
+1371001822435,HM,986.79,Jagakarsa,1996,30,2,0,80.7,0,Pengecekan Sertifikat,2,0,2,Rendah
+1371001823430,HGB,952.54,Kebayoran Baru,1999,27,3,0,84.3,0,Pengecekan Sertifikat,7,0,3,Rendah
+1371001824432,HGB,1894.46,Jagakarsa,2018,8,1,0,74.7,0,Pengecekan Sertifikat,1,0,3,Rendah
+1371001825491,HM,660.21,Mampang Prapatan,2016,10,3,0,84.6,0,Pemecahan,5,0,3,Rendah
+1371001826273,HM,2381.31,Pancoran,1974,52,5,0,58.0,0,Pengecekan Sertifikat,4,0,5,Sedang
+1371001827640,HM,482.43,Kebayoran Lama,1975,51,3,0,86.3,0,Penggabungan,2,0,4,Rendah
+1371001828265,HP,2422.84,Pancoran,2022,4,5,0,83.1,0,Pengecekan Sertifikat,3,0,3,Rendah
+1371001829381,HM,597.9,Kebayoran Lama,1980,46,7,0,43.4,0,PTSL,1,0,7,Sedang
+1371001830882,HM,2903.11,Setiabudi,1988,38,2,0,78.3,0,Peralihan Hak,5,0,2,Rendah
+1371001831606,HPL,2073.66,Jagakarsa,1979,47,7,0,56.5,1,Balik Nama,7,0,9,Tinggi
+1371001832911,HM,315.85,Pancoran,1984,42,5,0,77.6,0,Roya,4,0,4,Sedang
+1371001833691,HM,2094.87,Kebayoran Baru,1995,31,4,0,76.8,0,Penggabungan,2,0,3,Rendah
+1371001834804,HM,1830.68,Setiabudi,1978,48,4,0,36.4,0,Pemecahan,5,0,6,Sedang
+1371001835180,HM,1045.76,Jagakarsa,1986,40,5,0,61.4,0,Pemecahan,3,0,4,Sedang
+1371001836553,HM,819.17,Pasar Minggu,1982,44,6,0,50.8,0,Penggabungan,7,0,6,Sedang
+1371001837414,HM,2170.34,Tebet,1966,60,6,0,78.8,1,Balik Nama,2,0,8,Tinggi
+1371001838115,HGB,2419.47,Setiabudi,2009,17,0,0,97.9,0,Penggabungan,4,0,0,Rendah
+1371001839180,HGB,1072.35,Pancoran,2016,10,0,0,87.8,1,Pemecahan,3,0,4,Sedang
+1371001840270,HM,2634.87,Kebayoran Lama,1990,36,2,0,79.8,0,Roya,7,0,2,Rendah
+1371001841106,HGB,1730.84,Kebayoran Lama,1972,54,5,0,61.0,1,Penggabungan,0,0,8,Tinggi
+1371001842493,HM,256.1,Mampang Prapatan,2000,26,5,0,62.5,0,Pemecahan,4,0,4,Sedang
+1371001843146,HP,1819.61,Pancoran,1993,33,5,0,44.8,0,Pemecahan,6,0,5,Sedang
+1371001844841,HM,365.86,Jagakarsa,1994,32,2,0,82.2,0,Balik Nama,2,0,2,Rendah
+1371001845632,HGB,4457.07,Cilandak,1997,29,4,0,67.8,0,Roya,4,0,4,Sedang
+1371001846965,HM,1546.2,Cilandak,2005,21,2,0,72.5,0,Pengecekan Sertifikat,2,0,3,Rendah
+1371001847175,HGB,1175.42,Pesanggrahan,1962,64,4,0,56.6,0,PTSL,3,0,5,Sedang
+1371001848171,HM,684.24,Mampang Prapatan,1966,60,6,0,87.1,0,Hak Tanggungan,7,0,5,Sedang
+1371001849880,HGB,3948.15,Kebayoran Lama,1966,60,1,0,87.1,0,Hak Tanggungan,2,0,3,Rendah
+1371001850452,HM,1663.65,Mampang Prapatan,1969,57,5,0,55.0,1,Pemecahan,1,0,8,Tinggi
+1371001851782,HP,2527.3,Kebayoran Lama,2021,5,1,0,70.4,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371001852270,HM,1764.66,Jagakarsa,2005,21,2,0,92.2,0,Hak Tanggungan,3,0,1,Rendah
+1371001853107,HGB,1331.19,Pancoran,2001,25,3,0,76.9,0,Balik Nama,6,0,3,Rendah
+1371001854547,HGU,62367.13,Pancoran,2004,22,3,0,98.7,0,Peralihan Hak,0,1,5,Sedang
+1371001855615,HPL,2386.59,Setiabudi,1962,64,7,0,87.2,1,PTSL,7,0,8,Tinggi
+1371001856200,HM,630.77,Tebet,1973,53,2,0,75.8,0,Peralihan Hak,5,0,3,Rendah
+1371001857109,HM,764.57,Pesanggrahan,2010,16,5,0,52.3,0,Peralihan Hak,6,0,4,Sedang
+1371001858290,HM,2532.69,Pancoran,1989,37,4,0,72.9,0,Roya,3,0,4,Sedang
+1371001859198,HM,2236.52,Pesanggrahan,1992,34,4,0,81.1,1,Hak Tanggungan,3,0,6,Sedang
+1371001860995,HGB,3048.03,Tebet,2007,19,0,0,74.9,0,PTSL,2,0,2,Rendah
+1371001861988,HPL,164.82,Mampang Prapatan,1964,62,3,0,78.9,0,Balik Nama,6,0,4,Sedang
+1371001862114,HPL,425.41,Tebet,2010,16,3,0,76.3,0,Penggabungan,0,0,3,Rendah
+1371001863510,HM,1524.87,Jagakarsa,2002,24,4,0,84.3,0,Roya,4,0,3,Rendah
+1371001864445,HGB,3397.83,Cilandak,1985,41,4,0,55.0,0,Roya,2,0,5,Sedang
+1371001865124,HP,1419.1,Pasar Minggu,1991,35,4,0,44.5,0,PTSL,5,0,5,Sedang
+1371001866699,HP,101.01,Kebayoran Baru,1964,62,1,0,73.4,0,Hak Tanggungan,7,0,4,Sedang
+1371001867864,HM,593.6,Setiabudi,1972,54,4,0,54.9,0,Hak Tanggungan,5,0,5,Sedang
+1371001868649,HM,1786.86,Mampang Prapatan,1975,51,7,0,48.3,0,Hak Tanggungan,0,0,7,Sedang
+1371001869924,HGU,49369.02,Tebet,2015,11,2,1,96.6,0,Peralihan Hak,3,1,8,Tinggi
+1371001870673,HM,148.61,Kebayoran Lama,1967,59,6,0,45.2,1,PTSL,0,0,10,Tinggi
+1371001871592,HM,177.83,Setiabudi,1978,48,1,0,79.9,0,Pengecekan Sertifikat,3,0,3,Rendah
+1371001872952,HPL,820.86,Setiabudi,1968,58,5,0,45.5,0,Roya,1,0,6,Sedang
+1371001873734,HPL,296.33,Jagakarsa,1977,49,6,0,70.9,0,Pengecekan Sertifikat,5,0,6,Sedang
+1371001874787,HP,1648.74,Tebet,1960,66,5,0,95.1,0,Peralihan Hak,4,0,3,Rendah
+1371001875801,HGB,2441.18,Cilandak,1977,49,5,0,73.3,1,Balik Nama,2,0,8,Tinggi
+1371001876128,HM,1962.25,Kebayoran Baru,2005,21,5,0,81.7,0,Penggabungan,6,0,3,Rendah
+1371001877760,HM,2342.81,Kebayoran Lama,2008,18,2,0,99.6,0,PTSL,5,0,1,Rendah
+1371001878772,HM,2913.02,Pesanggrahan,1983,43,2,0,82.6,0,Pemecahan,5,0,3,Rendah
+1371001879544,HGB,1476.96,Setiabudi,2004,22,5,0,81.6,0,Balik Nama,2,0,3,Rendah
+1371001880607,HM,856.43,Mampang Prapatan,1998,28,0,0,61.3,0,Roya,2,0,2,Rendah
+1371001881848,HGB,1195.14,Pasar Minggu,2016,10,3,0,77.1,0,Balik Nama,4,0,3,Rendah
+1371001882227,HM,1021.77,Pasar Minggu,2010,16,1,0,71.5,0,Peralihan Hak,6,0,3,Rendah
+1371001883574,HGB,4803.09,Pasar Minggu,1974,52,6,0,85.6,1,Balik Nama,6,0,8,Tinggi
+1371001884792,HM,226.41,Pesanggrahan,1997,29,5,0,82.3,0,PTSL,6,0,3,Sedang
+1371001885333,HM,1111.15,Cilandak,2009,17,2,0,84.6,0,Pemecahan,0,0,2,Rendah
+1371001886337,HM,929.2,Jagakarsa,1979,47,4,1,76.6,1,Peralihan Hak,7,0,11,Tinggi
+1371001887103,HM,697.07,Pancoran,1996,30,2,0,63.6,0,Hak Tanggungan,1,0,3,Rendah
+1371001888380,HP,2133.09,Tebet,1985,41,2,0,81.2,0,Pengecekan Sertifikat,0,0,3,Rendah
+1371001889422,HM,1994.34,Pancoran,1979,47,5,0,54.4,1,PTSL,4,0,8,Tinggi
+1371001890956,HM,1629.71,Kebayoran Lama,1972,54,2,0,71.1,0,Hak Tanggungan,3,0,4,Sedang
+1371001891174,HGB,2983.72,Mampang Prapatan,1962,64,6,0,65.9,1,Peralihan Hak,0,0,9,Tinggi
+1371001892681,HGB,2636.92,Setiabudi,2007,19,3,0,73.7,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371001893156,HM,491.58,Cilandak,2011,15,5,0,80.2,0,Peralihan Hak,1,0,3,Rendah
+1371001894818,HM,1181.18,Setiabudi,2001,25,3,0,91.0,1,Pengecekan Sertifikat,3,0,5,Sedang
+1371001895521,HM,1984.85,Pancoran,1975,51,5,0,61.8,0,Hak Tanggungan,5,0,5,Sedang
+1371001896482,HGB,671.36,Pesanggrahan,1961,65,3,0,48.2,0,Roya,5,0,6,Sedang
+1371001897948,HM,268.43,Kebayoran Lama,1999,27,2,0,67.3,0,Hak Tanggungan,0,0,3,Rendah
+1371001898773,HM,2877.35,Kebayoran Lama,1972,54,2,0,46.7,1,Balik Nama,1,0,8,Tinggi
+1371001899194,HM,949.94,Pasar Minggu,1994,32,2,0,71.0,0,Roya,4,0,3,Rendah
+1371001900339,HGB,4182.9,Jagakarsa,2021,5,0,0,65.5,0,Roya,6,0,2,Rendah
+1371001901346,HM,1889.71,Jagakarsa,1960,66,4,0,56.8,0,Roya,0,0,5,Sedang
+1371001902648,HGU,71962.98,Cilandak,1996,30,5,0,79.4,0,Balik Nama,2,1,6,Sedang
+1371001903846,HM,2004.93,Kebayoran Baru,2022,4,5,0,94.8,1,Roya,0,0,5,Sedang
+1371001904673,HGB,2377.87,Kebayoran Lama,1981,45,5,0,69.3,0,Peralihan Hak,3,0,5,Sedang
+1371001905461,HM,603.39,Pesanggrahan,2011,15,2,1,60.0,0,Roya,3,0,7,Sedang
+1371001906771,HM,1875.49,Pasar Minggu,2012,14,3,0,82.7,0,Roya,1,0,3,Rendah
+1371001907782,HM,2495.19,Setiabudi,1990,36,6,0,50.5,0,Penggabungan,7,0,5,Sedang
+1371001908172,HGU,56966.54,Mampang Prapatan,1979,47,0,0,60.0,0,Balik Nama,6,1,6,Rendah
+1371001909587,HP,1118.41,Kebayoran Lama,2002,24,5,0,72.1,0,Hak Tanggungan,4,0,4,Sedang
+1371001910738,HM,2955.04,Pancoran,1999,27,5,0,97.0,0,PTSL,6,0,2,Rendah
+1371001911642,HM,465.91,Pesanggrahan,1990,36,6,0,64.2,0,Hak Tanggungan,2,0,5,Sedang
+1371001912320,HP,1262.24,Jagakarsa,1972,54,1,0,65.6,0,Roya,7,0,4,Sedang
+1371001913244,HM,2626.45,Mampang Prapatan,2006,20,5,0,73.4,1,PTSL,3,0,7,Sedang
+1371001914361,HM,2706.42,Pancoran,1973,53,3,1,88.7,0,Balik Nama,3,0,8,Tinggi
+1371001915416,HM,2942.13,Mampang Prapatan,1968,58,3,0,54.0,0,Pemecahan,4,0,5,Sedang
+1371001916928,HGB,4009.88,Kebayoran Baru,1964,62,1,0,82.6,0,PTSL,4,0,3,Rendah
+1371001917658,HGB,3908.18,Cilandak,1988,38,4,0,46.9,0,Pengecekan Sertifikat,4,0,5,Sedang
+1371001918851,HGB,4357.13,Mampang Prapatan,1967,59,3,0,54.3,0,Pengecekan Sertifikat,6,0,5,Sedang
+1371001919124,HPL,1313.09,Mampang Prapatan,1981,45,5,1,74.9,0,Penggabungan,2,0,9,Rendah
+1371001920804,HM,1972.28,Kebayoran Lama,1975,51,2,0,55.3,0,Balik Nama,5,0,4,Sedang
+1371001921269,HM,1213.11,Jagakarsa,1988,38,2,0,71.1,0,Hak Tanggungan,1,0,3,Rendah
+1371001922608,HM,2450.32,Setiabudi,2008,18,5,0,51.0,1,Pengecekan Sertifikat,1,0,7,Sedang
+1371001923447,HM,1748.96,Pesanggrahan,1988,38,1,1,74.8,1,Balik Nama,3,0,10,Tinggi
+1371001924876,HM,2544.36,Jagakarsa,1995,31,5,0,65.1,0,Pengecekan Sertifikat,4,0,4,Sedang
+1371001925706,HM,621.63,Pancoran,1969,57,7,0,76.9,0,Peralihan Hak,5,0,5,Sedang
+1371001926513,HM,595.7,Kebayoran Lama,1967,59,3,0,85.2,0,Peralihan Hak,1,0,4,Sedang
+1371001927558,HGB,4104.63,Kebayoran Baru,2021,5,4,0,79.0,0,Pemecahan,6,0,3,Rendah
+1371001928735,HM,64.02,Mampang Prapatan,1999,27,4,0,65.7,0,PTSL,4,0,4,Sedang
+1371001929746,HM,2093.92,Pesanggrahan,1960,66,3,0,51.4,0,Pengecekan Sertifikat,4,0,5,Sedang
+1371001930615,HGB,4963.05,Pasar Minggu,1995,31,5,0,62.2,0,Hak Tanggungan,5,0,4,Sedang
+1371001931753,HGB,1314.12,Pasar Minggu,1960,66,0,0,71.7,0,Hak Tanggungan,5,0,3,Rendah
+1371001932809,HGB,1616.23,Setiabudi,1964,62,5,0,60.1,0,Hak Tanggungan,3,0,5,Sedang
+1371001933127,HGU,8422.37,Kebayoran Baru,1983,43,5,0,76.9,0,Hak Tanggungan,3,1,7,Sedang
+1371001934429,HGB,1410.91,Kebayoran Lama,2001,25,3,0,72.6,0,Pengecekan Sertifikat,1,0,4,Sedang
+1371001935910,HM,951.7,Pesanggrahan,1999,27,5,0,45.4,1,Peralihan Hak,4,0,8,Tinggi
+1371001936388,HM,683.43,Pancoran,2009,17,4,0,89.5,0,Hak Tanggungan,1,0,3,Rendah
+1371001937840,HGB,2029.48,Setiabudi,1971,55,4,0,68.7,0,Balik Nama,5,0,5,Sedang
+1371001938593,HM,683.72,Pancoran,1972,54,2,0,81.5,0,PTSL,3,0,3,Rendah
+1371001939343,HM,1887.41,Kebayoran Baru,1993,33,2,0,50.8,0,Peralihan Hak,1,0,3,Rendah
+1371001940414,HM,544.69,Kebayoran Lama,2014,12,0,0,76.2,0,Pengecekan Sertifikat,3,0,1,Rendah
+1371001941535,HM,1119.98,Tebet,2005,21,3,0,85.8,0,Balik Nama,7,0,3,Rendah
+1371001942212,HM,2079.27,Tebet,2002,24,1,0,70.0,0,Pengecekan Sertifikat,4,0,3,Rendah
+1371001943377,HM,1565.33,Pesanggrahan,1965,61,5,0,78.8,0,Peralihan Hak,2,0,4,Sedang
+1371001944712,HGU,21892.37,Setiabudi,2015,11,4,0,68.6,0,Roya,3,1,7,Sedang
+1371001945915,HP,790.18,Tebet,2022,4,5,0,58.6,1,PTSL,4,0,7,Sedang
+1371001946954,HM,2801.51,Tebet,1996,30,5,0,50.4,1,Peralihan Hak,1,0,7,Sedang
+1371001947444,HP,1270.94,Cilandak,1981,45,2,0,60.6,0,Pemecahan,4,0,4,Sedang
+1371001948813,HM,896.54,Pasar Minggu,2001,25,2,1,69.9,0,Pengecekan Sertifikat,0,0,7,Sedang
+1371001949456,HP,2717.76,Jagakarsa,2000,26,3,0,90.6,0,Penggabungan,6,0,2,Rendah
+1371001950825,HPL,1983.1,Pancoran,2018,8,2,0,82.8,0,Pemecahan,4,0,2,Rendah
+1371001951919,HM,1861.14,Cilandak,1966,60,1,0,52.1,0,PTSL,0,0,4,Sedang
+1371001952500,HGB,2344.01,Cilandak,1992,34,4,0,73.7,0,Hak Tanggungan,3,0,4,Sedang
+1371001953640,HPL,222.69,Cilandak,2004,22,2,0,69.0,0,Pemecahan,7,0,3,Rendah
+1371001954879,HP,2521.15,Pasar Minggu,1981,45,7,1,46.4,1,Roya,7,0,14,Tinggi
+1371001955223,HPL,2049.7,Setiabudi,2012,14,1,0,95.5,0,Peralihan Hak,1,0,1,Rendah
+1371001956321,HGB,2775.66,Pancoran,1964,62,4,0,74.3,0,PTSL,2,0,5,Sedang
+1371001957662,HM,806.24,Pancoran,1966,60,3,0,67.3,0,Balik Nama,1,0,5,Sedang
+1371001958260,HGU,15070.24,Jagakarsa,2009,17,5,0,70.8,0,Penggabungan,2,1,7,Sedang
+1371001959814,HGB,1613.43,Mampang Prapatan,1967,59,5,0,39.8,1,Balik Nama,6,0,9,Tinggi
+1371001960339,HGB,170.73,Pancoran,1986,40,2,0,80.0,0,Pengecekan Sertifikat,5,0,2,Rendah
+1371001961403,HM,815.34,Kebayoran Baru,1977,49,3,0,64.1,0,Penggabungan,2,0,5,Rendah
+1371001962828,HGB,2538.04,Tebet,2003,23,5,0,70.3,0,PTSL,2,0,4,Sedang
+1371001963573,HM,2144.95,Kebayoran Baru,1960,66,1,0,81.0,0,PTSL,4,0,3,Rendah
+1371001964810,HGB,3502.48,Pesanggrahan,1982,44,3,0,65.3,0,Pengecekan Sertifikat,4,0,5,Sedang
+1371001965663,HM,2451.69,Mampang Prapatan,2022,4,0,1,92.0,0,Roya,3,0,4,Sedang
+1371001966562,HGB,3886.7,Setiabudi,1983,43,4,0,54.0,0,Penggabungan,3,0,5,Sedang
+1371001967558,HGU,20025.95,Tebet,1997,29,0,0,69.4,0,Hak Tanggungan,7,1,5,Sedang
+1371001968821,HM,307.49,Kebayoran Lama,2022,4,2,0,62.1,0,Pemecahan,4,0,3,Rendah
+1371001969998,HM,176.35,Kebayoran Baru,1998,28,4,0,81.3,0,Penggabungan,6,0,3,Rendah
+1371001970121,HM,1929.12,Setiabudi,2007,19,5,0,58.4,0,Balik Nama,7,0,4,Sedang
+1371001971555,HPL,492.57,Pancoran,2020,6,1,0,87.8,0,Penggabungan,2,0,2,Rendah
+1371001972804,HGB,2723.68,Kebayoran Baru,1998,28,1,0,88.0,0,Balik Nama,6,0,2,Rendah
+1371001973678,HM,91.62,Jagakarsa,2012,14,0,0,78.2,0,Balik Nama,6,0,1,Rendah
+1371001974535,HM,2350.79,Setiabudi,1992,34,3,0,63.0,0,Balik Nama,1,0,4,Sedang
+1371001975813,HM,2703.61,Setiabudi,2011,15,5,0,79.7,0,Pemecahan,1,0,3,Rendah
+1371001976520,HM,2524.7,Cilandak,2000,26,1,0,78.7,0,PTSL,1,0,2,Rendah
+1371001977222,HP,2877.14,Cilandak,1981,45,3,1,75.6,0,Peralihan Hak,4,0,8,Tinggi
+1371001978344,HGB,885.34,Pasar Minggu,1995,31,4,1,34.9,1,Balik Nama,6,0,12,Tinggi
+1371001979139,HM,1359.85,Pesanggrahan,1981,45,7,0,92.1,0,Pengecekan Sertifikat,6,0,4,Sedang
+1371001980731,HP,1225.13,Pasar Minggu,1985,41,5,0,39.0,0,Penggabungan,3,0,6,Sedang
+1371001981974,HM,2693.74,Tebet,1978,48,5,0,49.6,0,Hak Tanggungan,5,0,6,Sedang
+1371001982441,HP,2784.47,Setiabudi,1990,36,6,0,59.6,1,PTSL,0,0,8,Tinggi
+1371001983758,HM,2919.87,Pasar Minggu,1981,45,4,0,40.4,0,Pengecekan Sertifikat,5,0,6,Sedang
+1371001984983,HGB,3368.76,Tebet,1999,27,3,1,70.5,0,Hak Tanggungan,3,0,8,Tinggi
+1371001985453,HP,645.87,Pasar Minggu,1983,43,5,0,53.1,0,Roya,6,0,5,Sedang
+1371001986893,HM,2837.61,Pancoran,1990,36,5,0,76.7,0,PTSL,7,0,3,Rendah
+1371001987115,HGB,1952.27,Pesanggrahan,1968,58,2,1,77.6,0,Balik Nama,4,0,7,Sedang
+1371001988709,HPL,2015.09,Cilandak,1984,42,2,0,48.9,0,Hak Tanggungan,4,0,5,Sedang
+1371001989249,HM,2578.98,Kebayoran Lama,1982,44,5,0,54.6,0,Roya,7,0,5,Sedang
+1371001990802,HM,1705.47,Tebet,2020,6,0,0,68.3,0,Pemecahan,2,0,2,Rendah
+1371001991108,HGB,3470.35,Setiabudi,1988,38,6,0,93.8,0,Peralihan Hak,1,0,3,Rendah
+1371001992848,HM,327.11,Pasar Minggu,1961,65,4,0,40.9,0,PTSL,4,0,6,Sedang
+1371001993456,HM,2598.69,Tebet,1979,47,2,0,78.2,0,Balik Nama,2,0,3,Rendah
+1371001994313,HM,213.74,Jagakarsa,2005,21,0,0,79.3,1,PTSL,5,0,4,Sedang
+1371001995598,HGB,1943.78,Kebayoran Lama,1970,56,5,0,69.3,0,Roya,6,0,5,Sedang
+1371001996989,HM,449.21,Pasar Minggu,1970,56,1,0,85.5,0,Hak Tanggungan,4,0,3,Rendah
+1371001997244,HM,1463.45,Setiabudi,1983,43,5,0,49.0,0,Peralihan Hak,2,0,6,Sedang
+1371001998378,HGU,37267.93,Pancoran,1982,44,1,0,72.8,0,Balik Nama,4,1,7,Sedang
+1371001999675,HM,2858.61,Mampang Prapatan,1990,36,6,0,69.5,0,PTSL,3,0,5,Sedang

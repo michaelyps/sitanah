@@ -1,0 +1,128 @@
+{
+  "confusion": {
+    "Decision Tree": [
+      [
+        136,
+        14,
+        1
+      ],
+      [
+        6,
+        180,
+        10
+      ],
+      [
+        6,
+        5,
+        42
+      ]
+    ],
+    "Random Forest": [
+      [
+        141,
+        8,
+        2
+      ],
+      [
+        3,
+        185,
+        8
+      ],
+      [
+        4,
+        6,
+        43
+      ]
+    ],
+    "XGBoost": [
+      [
+        140,
+        9,
+        2
+      ],
+      [
+        3,
+        184,
+        9
+      ],
+      [
+        4,
+        8,
+        41
+      ]
+    ],
+    "LightGBM": [
+      [
+        141,
+        8,
+        2
+      ],
+      [
+        4,
+        183,
+        9
+      ],
+      [
+        5,
+        9,
+        39
+      ]
+    ]
+  },
+  "roc_macro": {
+    "Decision Tree": 0.9051,
+    "Random Forest": 0.9518,
+    "XGBoost": 0.9518,
+    "LightGBM": 0.9489
+  },
+  "kalibrasi_selisih": {
+    "Decision Tree": -0.0373,
+    "Random Forest": -0.0188,
+    "XGBoost": -0.0002,
+    "LightGBM": 0.007
+  },
+  "shap_top3": {
+    "Decision Tree": [
+      "riwayat_pengaduan",
+      "kelengkapan_dokumen",
+      "jumlah_peralihan"
+    ],
+    "Random Forest": [
+      "riwayat_pengaduan",
+      "jumlah_peralihan",
+      "kelengkapan_dokumen"
+    ],
+    "XGBoost": [
+      "jumlah_peralihan",
+      "kelengkapan_dokumen",
+      "riwayat_pengaduan"
+    ],
+    "LightGBM": [
+      "jumlah_peralihan",
+      "riwayat_pengaduan",
+      "kelengkapan_dokumen"
+    ]
+  },
+  "learning": {
+    "Decision Tree": {
+      "train": 0.9602,
+      "test": 0.8712,
+      "gap": 0.089
+    },
+    "Random Forest": {
+      "train": 0.9996,
+      "test": 0.8971,
+      "gap": 0.1025
+    },
+    "XGBoost": {
+      "train": 1.0,
+      "test": 0.8825,
+      "gap": 0.1175
+    },
+    "LightGBM": {
+      "train": 1.0,
+      "test": 0.8728,
+      "gap": 0.1272
+    }
+  }
+}

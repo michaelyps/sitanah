@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Output runtime aplikasi
+history/predictions.csv
+results/
+
+# Data mentah kuesioner - responden tidak menyetujui publikasi permanen.
+# Hasil agregat tersedia pada Tabel 4, 5, 6, 48, dan 49 naskah skripsi.
+data/kuesioner/
